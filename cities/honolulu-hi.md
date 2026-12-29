@@ -1,0 +1,22 @@
+---
+title: "Respiratory Therapist and Surgical Tech Jobs in Honolulu, HI (2027)"
+description: "7 open respiratory therapist and surgical tech jobs in Honolulu, Hawaii, with the pay each posting states. Updated every day."
+---
+
+# Respiratory Therapist and Surgical Tech Jobs in Honolulu, HI (2027)
+
+**7 open respiratory therapist and surgical tech jobs in Honolulu, HI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Hawaii: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/hawaii?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/hawaii?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/hawaii?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in Hawaii](../states/hawaii.md) · [All respiratory therapist and surgical tech jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| Kaiser Permanente | [Sterile Processing Technician I](https://carejobs.now/jobs/kaiser-permanente/sterile-processing-technician-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $26.74-$32.86/hr | Dec 23 |
+| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Honolulu, HI](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-honolulu-hi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2580/wk | Dec 14 |
+| Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Tech - Honolulu, HI](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-tech-honolulu-hi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2406/wk | Dec 9 |
+| Kaiser Permanente | [Surgical Technologist I](https://carejobs.now/jobs/kaiser-permanente/surgical-technologist-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $40.63-$48.08/hr | Oct 16 |
+| Kaiser Permanente | [Sterile Processing Technician Lead](https://carejobs.now/jobs/kaiser-permanente/sterile-processing-technician-lead?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $28.31-$31.46/hr | Sep 30 |
+| Shriners Children's | [Sterile Process Technician I - Per Diem](https://carejobs.now/jobs/shriners-childrens/sterile-process-technician-i-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $19.56 - $24.45/hour | Sep 15 |
+| Kaiser Permanente | [Sterile Processing Technician I Honolulu - FT Evening Shift](https://carejobs.now/jobs/kaiser-permanente/sterile-processing-technician-i-honolulu-ft-evening-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $26.74-$29.71/hr | Jul 14 |

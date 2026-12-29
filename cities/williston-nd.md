@@ -1,0 +1,22 @@
+---
+title: "Respiratory Therapist and Surgical Tech Jobs in Williston, ND (2027)"
+description: "7 open respiratory therapist and surgical tech jobs in Williston, North Dakota, with the pay each posting states. Updated every day."
+---
+
+# Respiratory Therapist and Surgical Tech Jobs in Williston, ND (2027)
+
+**7 open respiratory therapist and surgical tech jobs in Williston, ND, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in North Dakota: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/north-dakota?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/north-dakota?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/north-dakota?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in North Dakota](../states/north-dakota.md) · [All respiratory therapist and surgical tech jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Williston, ND](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-williston-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1808/wk | Dec 28 |
+| TRS Healthcare | [Travel Surgical Tech - OR - Operating Room - Williston, ND](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-operating-room-williston-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1687.26/wk | Dec 28 |
+| CommonSpirit Health | [Respiratory Therapist](https://carejobs.now/jobs/commonspirit-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $24.27-$58.77/hr | Dec 16 |
+| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Williston, ND](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-williston-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2230/wk | Dec 12 |
+| CommonSpirit Health | [Surgical Technician Cert](https://carejobs.now/jobs/commonspirit-health/surgical-technician-cert?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $23.69-$38/hr | Dec 4 |
+| Advantis Medical | [Travel Surgical Tech - Williston, ND](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-williston-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1843/wk | Nov 26 |
+| CommonSpirit Health | [Respiratory Therapist PRN](https://carejobs.now/jobs/commonspirit-health/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $29.44-$43.79/hr | Nov 2 |

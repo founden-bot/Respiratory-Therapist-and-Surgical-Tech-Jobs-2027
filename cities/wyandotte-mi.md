@@ -1,0 +1,20 @@
+---
+title: "Respiratory Therapist and Surgical Tech Jobs in Wyandotte, MI (2027)"
+description: "5 open respiratory therapist and surgical tech jobs in Wyandotte, Michigan, with the pay each posting states. Updated every day."
+---
+
+# Respiratory Therapist and Surgical Tech Jobs in Wyandotte, MI (2027)
+
+**5 open respiratory therapist and surgical tech jobs in Wyandotte, MI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Michigan: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/michigan?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/michigan?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/michigan?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in Michigan](../states/michigan.md) · [All respiratory therapist and surgical tech jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| Select Medical | [Respiratory Therapist - Per Diem Dayshift](https://carejobs.now/jobs/select-medical/respiratory-therapist-per-diem-dayshift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $35-$43/hr | Dec 16 |
+| Ventura MedStaff | [Travel Respiratory Therapist - Wyandotte, MI](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-wyandotte-mi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,877-$1,919/wk | Dec 16 |
+| Henry Ford Health | [Respiratory Therapist- Reg](https://carejobs.now/jobs/henry-ford-health/respiratory-therapist-reg?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 14 |
+| Henry Ford Health | [Registered Respiratory Therapist](https://carejobs.now/jobs/henry-ford-health/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 10 |
+| ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Wyandotte, MI - $1917 Est. Wkly - Wyandotte, MI](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-wyandotte-mi-1917-est-wkly-wyandotte-mi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1917.8/wk | Dec 5 |

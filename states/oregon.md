@@ -1,0 +1,138 @@
+---
+title: "Respiratory Therapist and Surgical Tech Jobs in Oregon (2027)"
+description: "158 open respiratory therapist and surgical tech jobs in Oregon, at Providence, Legacy Health, Adventist Health and others, with the pay each posting states. Updated every day."
+---
+
+# Respiratory Therapist and Surgical Tech Jobs in Oregon (2027)
+
+Jobs whose page sends you on to that same job come first, then the newest.
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Portland](../cities/portland-or.md) (31), [Hermiston](../cities/hermiston-or.md) (10), [Hillsboro](../cities/hillsboro-or.md) (6), [Bend](../cities/bend-or.md) (5), [Clackamas](../cities/clackamas-or.md) (5), [McMinnville](../cities/mcminnville-or.md) (5)
+
+Jump to: [Respiratory therapists](#respiratory-therapists) (70), [Surgical technologists](#surgical-technologists) (60), [Sterile processing technicians](#sterile-processing-technicians) (28)
+
+## Respiratory therapists
+
+**70 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $46.44 and $50.06, with $48.67 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/oregon?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| Providence | [Respiratory Care Practitioner](https://carejobs.now/jobs/providence/respiratory-care-practitioner?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, Milwaukie and 4 more, OR | $31.58-$73.44/hr | Dec 28 |
+| AdaptHealth | [Field Respiratory Therapist](https://carejobs.now/jobs/adapthealth/field-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hillsboro and Eugene, OR |  | Dec 28 |
+| Ventura MedStaff | [Travel Respiratory Therapist - Portland, OR](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-portland-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $2,038-$2,377/wk | Dec 28 |
+| TRS Healthcare | [Travel Registered Respiratory Therapist - NICU - Portland, OR](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-nicu-portland-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $2,045-$2,380/wk | Dec 26 |
+| Ventura MedStaff | [Travel Respiratory Therapist - Newport, OR](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-newport-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newport, OR | $2109/wk | Dec 24 |
+| Advantis Medical | [Travel Registered Respiratory Therapist - Newport, OR](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-newport-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newport, OR | $2291/wk | Dec 23 |
+| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Newport, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-newport-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newport, OR | $2125/wk | Dec 23 |
+| TRS Healthcare | [Travel Registered Respiratory Therapist - General - Newport, OR](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-newport-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newport, OR | $2190.96/wk | Dec 23 |
+| Harney District Hospital | [Respiratory Therapist](https://carejobs.now/jobs/harney-district-hospital/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Burns, OR | $29.46-$39.59/hr | Dec 22 |
+| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Grants Pass, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-grants-pass-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grants Pass, OR | $1848/wk | Dec 20 |
+| Ventura MedStaff | [Travel Respiratory Therapist - Medford, OR](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-medford-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Medford, OR | $2723/wk | Dec 19 |
+| Trinity Health | [Travel Registered Respiratory Therapist, RRT](https://carejobs.now/jobs/trinity-health/travel-registered-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ontario, OR |  | Dec 18 |
+| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Portland, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-portland-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $2,003-$2,973/wk | Dec 17 |
+| Trinity Health | [Registered Respiratory Therapist](https://carejobs.now/jobs/trinity-health/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ontario, OR |  | Dec 17 |
+| Legacy Health | [Respiratory Care Practitioner](https://carejobs.now/jobs/legacy-health/respiratory-care-practitioner?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gresham and Silverton, OR | $40.06-$57.28/hr | Dec 16 |
+| CommonSpirit Health | [Respiratory Therapist](https://carejobs.now/jobs/commonspirit-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Roseburg, OR | $24.27-$58.77/hr | Dec 16 |
+| Rotech Healthcare | [Respiratory Therapist](https://carejobs.now/jobs/rotech-healthcare/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Beaverton and Eugene, OR |  | Dec 15 |
+| Adventist Health | [Registered Respiratory Care Practitioner, Per Diem, Variable Shift](https://carejobs.now/jobs/adventist-health/registered-respiratory-care-practitioner-per-diem-variable-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $35.37-$58.69/hr | Dec 14 |
+| TRS Healthcare | [Travel Registered Respiratory Therapist - General - Pendleton, OR](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-pendleton-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pendleton, OR | $2055.6/wk | Dec 12 |
+| Hillsboro Medical Center | [Respiratory Therapist / 10% Per Diem Differential](https://carejobs.now/jobs/hillsboro-medical-center/respiratory-therapist-10-per-diem-differential?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hillsboro, OR | $40.79-$59.17/hr | Dec 12 |
+| Hillsboro Medical Center | [Respiratory Therapist / Nights](https://carejobs.now/jobs/hillsboro-medical-center/respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hillsboro, OR | $40.79-$59.17/hr | Dec 12 |
+| Kaiser Permanente | [Respiratory Care Practitioner, Part Time Nights - Clackamas](https://carejobs.now/jobs/kaiser-permanente/respiratory-care-practitioner-part-time-nights-clackamas?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Clackamas, OR | $40.02-$55.76/hr | Dec 12 |
+| LifePoint Health | [Respiratory Therapist, Registered RRT](https://carejobs.now/jobs/lifepoint-health/respiratory-therapist-registered-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | McMinnville, OR |  | Dec 10 |
+| Legacy Health | [Respiratory Care Practitioner Transport - KIDS transport team](https://carejobs.now/jobs/legacy-health/respiratory-care-practitioner-transport-kids-transport-team?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $42.06-$60.14/hr | Dec 10 |
+| Samaritan Health Services | [Respiratory Therapist-Reg](https://carejobs.now/jobs/samaritan-health-services/respiratory-therapist-reg?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lincoln City, Lebanon and 3 more, OR | $37.41-$57.36/hr | Dec 10 |
+| Advantis Medical | [Travel Registered Respiratory Therapist - Pendleton, OR](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-pendleton-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pendleton, OR | $1981/wk | Dec 8 |
+| Advantis Medical | [Travel Registered Respiratory Therapist - Medford, OR](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-medford-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Medford, OR | $2072/wk | Dec 4 |
+| PACS Group | [Respiratory Therapist](https://carejobs.now/jobs/pacs-group/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland and McMinnville, OR |  | Dec 4 |
+| LifePoint Health | [Respiratory Therapist, RRT, PRN](https://carejobs.now/jobs/lifepoint-health/respiratory-therapist-rrt-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | McMinnville, OR |  | Dec 3 |
+| Quipt Home Medical | [Respiratory Therapist--- $5000 Sign on Bonus](https://carejobs.now/jobs/quipt-home-medical/respiratory-therapist-5000-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Beaverton and Clackamas, OR |  | Nov 30 |
+| St. Charles Health System | [Registered Respiratory Therapist](https://carejobs.now/jobs/st-charles-health-system/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Redmond, OR | $40.75 - $61.14/hour | Nov 24 |
+| Legacy Health | [Respiratory Care Practitioner - Full-time day shift adult/pediatric float](https://carejobs.now/jobs/legacy-health/respiratory-care-practitioner-full-time-day-shift-adult-pediatric-float?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $40.06-$57.28/hr | Nov 19 |
+| PACS Group | [Respiratory Therapist pt](https://carejobs.now/jobs/pacs-group/respiratory-therapist-pt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hood River, OR |  | Nov 18 |
+| Providence | [Lead Respiratory Care Practitioner](https://carejobs.now/jobs/providence/lead-respiratory-care-practitioner?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seaside, OR | $41.13-$63.86/hr | Nov 10 |
+| OHSU | [Respiratory Care Practitioner 2 - Adult Nights - Relief](https://carejobs.now/jobs/ohsu/respiratory-care-practitioner-2-adult-nights-relief?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR |  | Nov 7 |
+| Providence | [Respiratory Care Practitioner - On-call](https://carejobs.now/jobs/providence/respiratory-care-practitioner-on-call?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $39.22-$60.9/hr | Nov 5 |
+| Adventist Health | [Registered Respiratory Care Practitioner, Full Time, Night Shift](https://carejobs.now/jobs/adventist-health/registered-respiratory-care-practitioner-full-time-night-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $35.37-$53.01/hr | Nov 4 |
+| Kaiser Permanente | [Respiratory Care Practitioner, Clackamas](https://carejobs.now/jobs/kaiser-permanente/respiratory-care-practitioner-clackamas?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Clackamas, OR | $40.02-$55.76/hr | Oct 20 |
+| Kalesta Healthcare Group | [Respiratory Therapist (Relocation to Seattle)](https://carejobs.now/jobs/kalesta-healthcare-group/respiratory-therapist-relocation-to-seattle?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $60/hr | Oct 18 |
+| OHSU | [Respiratory Care Practitioner 2 - Adults and Pediatrics](https://carejobs.now/jobs/ohsu/respiratory-care-practitioner-2-adults-and-pediatrics?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR |  | Oct 14 |
+
+## Surgical technologists
+
+**60 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.53 and $44.86, with $40.82 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/oregon?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| Cross Country Healthcare | [Travel Operating Room Tech - Labor And Delivery Department - Portland, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-labor-and-delivery-department-portland-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $1972/wk | Dec 28 |
+| Adventist Health | [Surgical Technologist (Surgery) Ful-time, Day shift](https://carejobs.now/jobs/adventist-health/surgical-technologist-surgery-ful-time-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tillamook, OR | $32.5-$44.57/hr | Dec 28 |
+| Cross Country Healthcare | [Travel Operating Room Tech - Hermiston, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-hermiston-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hermiston, OR | $1997/wk | Dec 27 |
+| TRS Healthcare | [Travel OB Surgical Tech - Labor & Delivery - Hermiston, OR](https://carejobs.now/jobs/trs-healthcare/travel-ob-surgical-tech-labor-delivery-hermiston-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hermiston, OR | $2100.24/wk | Dec 27 |
+| Advantis Medical | [Travel Certified Surgical Tech - Oregon City, OR](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-oregon-city-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oregon City, OR | $2105/wk | Dec 26 |
+| Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Tech - Hermiston, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-tech-hermiston-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hermiston, OR | $1511/wk | Dec 24 |
+| Providence | [Surgical Technician - Operating Room](https://carejobs.now/jobs/providence/surgical-technician-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hood River, OR | $30.92-$58.87/hr | Dec 22 |
+| Advantis Medical | [Travel Certified Surgical Tech - Portland, OR](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-portland-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $2082/wk | Dec 18 |
+| Legacy Health | [Surgical Technologist](https://carejobs.now/jobs/legacy-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, Gresham and 2 more, OR | $34.6-$49.48/hr | Dec 16 |
+| CommonSpirit Health | [Surgical Tech](https://carejobs.now/jobs/commonspirit-health/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Roseburg and Pendleton, OR | $23.11-$49.44/hr | Dec 8 |
+| Good Shepherd Health Care System | [Surgical/OR Technician](https://carejobs.now/jobs/good-shepherd-health-care-system/surgical-or-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hermiston, OR | $29.83/Hr | Dec 5 |
+| TRS Healthcare | [Travel Certified Surgical Tech - OR - Operating Room - Hermiston, OR](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-operating-room-hermiston-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hermiston, OR | $2,100-$2,212/wk | Dec 4 |
+| Adventist Health | [Surgical Technologist (Surgery) Full time, Day Shift](https://carejobs.now/jobs/adventist-health/surgical-technologist-surgery-full-time-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tillamook, OR | $32.5-$44.57/hr | Dec 3 |
+| Providence | [Surgical Technician - Labor and Delivery](https://carejobs.now/jobs/providence/surgical-technician-labor-and-delivery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $25.30-$50.74/hr | Dec 3 |
+| Providence | [Senior Surgical Technician](https://carejobs.now/jobs/providence/senior-surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $36.99-$57.44/hr | Dec 2 |
+| Kaiser Permanente | [Certified Surgical Technologist II, Westside Hospital (40hrs, Days)](https://carejobs.now/jobs/kaiser-permanente/certified-surgical-technologist-ii-westside-hospital-40hrs-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hillsboro, OR | $38.4-$51.33/hr | Dec 2 |
+| Kaiser Permanente | [Technician, Operating Room II](https://carejobs.now/jobs/kaiser-permanente/technician-operating-room-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Clackamas, OR | $38.4-$51.33/hr | Nov 30 |
+| Salem Health | [Surgical Technologist - Operating Room](https://carejobs.now/jobs/salem-health/surgical-technologist-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Salem, OR |  | Nov 30 |
+| Hillsboro Medical Center | [Surgical Technologist / Operating Room](https://carejobs.now/jobs/hillsboro-medical-center/surgical-technologist-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hillsboro, OR | $40.79-$59.17/hr | Nov 25 |
+| Kaiser Permanente | [Surgical Tech - CVOR](https://carejobs.now/jobs/kaiser-permanente/surgical-tech-cvor?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Clackamas, OR | $38.4-$51.33/hr | Nov 21 |
+| Adventist Health | [Surgical Technologist (Full-Time, Day Shift)](https://carejobs.now/jobs/adventist-health/surgical-technologist-full-time-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland and Tillamook, OR | $32.50-$58.69/hr | Nov 17 |
+| Good Shepherd Health Care System | [Surgical/Operating Room Technician - Scrub Tech 14](https://carejobs.now/jobs/good-shepherd-health-care-system/surgical-operating-room-technician-scrub-tech-14?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hermiston, OR | $29.83 - $49.95/hour | Nov 13 |
+| Good Shepherd Health Care System | [Surgical Tech Vascular Coordinator - Scrub Tech 7](https://carejobs.now/jobs/good-shepherd-health-care-system/surgical-tech-vascular-coordinator-scrub-tech-7?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hermiston, OR | $32.56/Hr | Nov 13 |
+| Bay Area Hospital | [Surgical Tech - FT](https://carejobs.now/jobs/bay-area-hospital/surgical-tech-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Coos Bay, OR | $31.73 - $47.10/hour | Nov 4 |
+| LifePoint Health | [Certified Surgical Technician (CST)](https://carejobs.now/jobs/lifepoint-health/certified-surgical-technician-cst?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | McMinnville, OR |  | Nov 2 |
+| St. Charles Health System | [Certified Surgical Technologist](https://carejobs.now/jobs/st-charles-health-system/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bend, OR | $10/hr | Oct 30 |
+| St. Charles Health System | [Certified Surgical Technologist in Operating Room](https://carejobs.now/jobs/st-charles-health-system/certified-surgical-technologist-in-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bend, OR | $10/hr | Oct 30 |
+| Legacy Health | [Surgical Technologist - Women's Services](https://carejobs.now/jobs/legacy-health/surgical-technologist-women-s-services?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tualatin, OR | $34.6-$49.48/hr | Oct 29 |
+| Trinity Health | [Travel Certified Surgical Technician, ST, CST](https://carejobs.now/jobs/trinity-health/travel-certified-surgical-technician-st-cst?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baker City, OR |  | Oct 21 |
+| Trinity Health | [Travel Certified Surgical Technologist, ST, CST](https://carejobs.now/jobs/trinity-health/travel-certified-surgical-technologist-st-cst?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ontario, OR |  | Oct 21 |
+| Shriners Children's | [Surgical Technologist - Full Time](https://carejobs.now/jobs/shriners-childrens/surgical-technologist-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR |  | Oct 20 |
+| St. Charles Health System | [Certified Surgical Technician](https://carejobs.now/jobs/st-charles-health-system/certified-surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bend, OR | $10/hr | Oct 20 |
+| Samaritan Health Services | [Surgical Technologist](https://carejobs.now/jobs/samaritan-health-services/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Corvallis, OR | $32.1-$47.14/hr | Oct 16 |
+| Shriners Children's | [Surgical Technician I](https://carejobs.now/jobs/shriners-childrens/surgical-technician-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR |  | Oct 13 |
+| Columbia Memorial Hospital | [Certified Surgical Tech](https://carejobs.now/jobs/columbia-memorial-hospital/certified-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Astoria, OR | $34.34 - $51.22/hour | Sep 25 |
+| LifePoint Health | [Certified Surgical Technician (CST) PRN](https://carejobs.now/jobs/lifepoint-health/certified-surgical-technician-cst-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | McMinnville, OR | $26.95 - $38.80/hour | Sep 18 |
+| Trinity Health | [Certified Surgical Tech - Baker City](https://carejobs.now/jobs/trinity-health/certified-surgical-tech-baker-city?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baker City, OR |  | Sep 1 |
+
+## Sterile processing technicians
+
+**28 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $24.50 and $29.88, with $26.77 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/oregon?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| Providence | [Sterile Processing Technician - Sterile Processing](https://carejobs.now/jobs/providence/sterile-processing-technician-sterile-processing?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hood River, OR | $20-$42.12/hr | Dec 24 |
+| OHSU | [Central Sterile Processing Tech I](https://carejobs.now/jobs/ohsu/central-sterile-processing-tech-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $25.38-$34.35/hr | Dec 17 |
+| OHSU | [Sterile Processing Technician 1](https://carejobs.now/jobs/ohsu/sterile-processing-technician-1?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $25.38-$34.35/hr | Dec 17 |
+| Hillsboro Medical Center | [Sterile Processing Technician (Certified)](https://carejobs.now/jobs/hillsboro-medical-center/sterile-processing-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hillsboro, OR | $25.87-$36.22/hr | Dec 12 |
+| Shriners Children's | [Sterile Process Technician II](https://carejobs.now/jobs/shriners-childrens/sterile-process-technician-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR |  | Dec 11 |
+| St. Charles Health System | [Sterile Processing Technician](https://carejobs.now/jobs/st-charles-health-system/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bend and Redmond, OR | $22.30 - $30.11/hour | Dec 9 |
+| Providence | [Sterile Processing Technician and Sr. Sterile Processing Technician](https://carejobs.now/jobs/providence/sterile-processing-technician-and-sr-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $21.16 - $32.37/hour | Dec 4 |
+| Good Shepherd Health Care System | [Sterile Processing Tech I (Per Diem 01)](https://carejobs.now/jobs/good-shepherd-health-care-system/sterile-processing-tech-i-per-diem-01?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hermiston, OR | $19.39/Hr | Dec 3 |
+| MB2 Dental | [Sterile Technician](https://carejobs.now/jobs/mb2-dental/sterile-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tualatin, OR | $18-$22/hr | Dec 3 |
+| Providence | [Lead Sterile Processing Technician](https://carejobs.now/jobs/providence/lead-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $25.23-$38.61/hr | Nov 30 |
+| Legacy Health | [Central Sterile Technician I](https://carejobs.now/jobs/legacy-health/central-sterile-technician-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $20.07-$27.18/hr | Nov 19 |
+| Legacy Health | [Central Sterile Technician Certified](https://carejobs.now/jobs/legacy-health/central-sterile-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gresham, OR | $24.60-$35.17/hr | Nov 12 |
+| Good Shepherd Health Care System | [Sterile Processing Tech I - CS Tech 15](https://carejobs.now/jobs/good-shepherd-health-care-system/sterile-processing-tech-i-cs-tech-15?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hermiston, OR | $19.39/Hr | Nov 9 |
+| Good Shepherd Health Care System | [Sterile Processing Tech - CS Tech 12](https://carejobs.now/jobs/good-shepherd-health-care-system/sterile-processing-tech-cs-tech-12?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hermiston, OR | $19.39/Hr | Nov 9 |
+| Salem Health | [Sterile Processing Tech Lead](https://carejobs.now/jobs/salem-health/sterile-processing-tech-lead?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Salem, OR |  | Nov 3 |
+| Salem Health | [Sterile Processing Tech II - Evening Shift](https://carejobs.now/jobs/salem-health/sterile-processing-tech-ii-evening-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Salem, OR |  | Oct 29 |
+| Salem Health | [Sterile Processing Tech III - Evening Shift](https://carejobs.now/jobs/salem-health/sterile-processing-tech-iii-evening-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Salem, OR |  | Oct 29 |
+| OHSU | [Central Sterile Processing Tech 2](https://carejobs.now/jobs/ohsu/central-sterile-processing-tech-2?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR |  | Oct 28 |
+| Legacy Health | [Central Sterile Technician II](https://carejobs.now/jobs/legacy-health/central-sterile-technician-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $22.57-$30.57/hr | Oct 7 |
+| Shriners Children's | [Sterile Processing Tech II](https://carejobs.now/jobs/shriners-childrens/sterile-processing-tech-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR |  | Sep 23 |
+| Adventist Health | [Certified Sterile Processing Technician, Full time, Dayshift](https://carejobs.now/jobs/adventist-health/certified-sterile-processing-technician-full-time-dayshift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, OR | $20.31-$30.45/hr | Sep 15 |
+| St. Charles Health System | [Lead Sterile Processing Technician](https://carejobs.now/jobs/st-charles-health-system/lead-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bend, OR | $29.96 - $44.93/hour | Aug 10 |
+| Southern Coos Hospital & Health Center | [Sterile Processing Technologist](https://carejobs.now/jobs/southern-coos-hospital-and-health-center/sterile-processing-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bandon, OR | $22.75-$29.54/hr | Apr 22 |
+
