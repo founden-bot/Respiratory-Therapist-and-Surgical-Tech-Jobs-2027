@@ -13,8 +13,8 @@ description: "Open respiratory therapist and surgical tech jobs at The Universit
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Surgical Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, Olathe and 1 more, KS |  | Dec 15 |
 | [Sterile Processing Technician](https://carejobs.now/jobs/the-university-of-kansas-health-system/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, KS |  | Dec 18 |
+| [Surgical Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, Olathe and 1 more, KS |  | Dec 15 |
 | [Respiratory Therapist RRT](https://carejobs.now/jobs/the-university-of-kansas-health-system/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Olathe, KS |  | Dec 13 |
 | [Surgical Tech](https://carejobs.now/jobs/the-university-of-kansas-health-system/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Topeka, KS |  | Dec 9 |
 | [Sterile Processing Tech](https://carejobs.now/jobs/the-university-of-kansas-health-system/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Topeka, KS |  | Dec 1 |

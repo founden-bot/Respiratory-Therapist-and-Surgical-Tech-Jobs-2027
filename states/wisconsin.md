@@ -64,11 +64,10 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (123), [Surgical tech
 
 ## Surgical technologists
 
-**111 open in Wisconsin. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $30.04 and $36.90, with $33.20 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/wisconsin?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**111 open in Wisconsin. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $30.04 and $36.90, with $33.20 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/wisconsin?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| ThedaCare | [Surgical Technologist, Trauma OR](https://carejobs.now/jobs/thedacare/surgical-technologist-trauma-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Neenah, WI |  | Oct 14 |
 | ThedaCare | [Trauma OR Surgical Technologist](https://carejobs.now/jobs/thedacare/trauma-or-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Neenah, WI |  | Oct 14 |
 | ThedaCare | [Surgical Technologist - Full Time](https://carejobs.now/jobs/thedacare/surgical-technologist-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Appleton, WI |  | Jul 29 |
 | ThedaCare | [Surgical Technologist - Part Time](https://carejobs.now/jobs/thedacare/surgical-technologist-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Appleton, WI |  | Jul 29 |

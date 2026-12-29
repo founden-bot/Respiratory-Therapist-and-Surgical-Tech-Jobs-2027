@@ -68,8 +68,8 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (46), [Surgical techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| The University of Kansas Health System | [Surgical Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, Olathe and 1 more, KS |  | Dec 15 |
 | Susan B. Allen Memorial Hospital | [Surgery - Surgical Technologist](https://carejobs.now/jobs/susan-b-allen-memorial-hospital/surgery-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | El Dorado, KS |  | Dec 18 |
+| The University of Kansas Health System | [Surgical Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, Olathe and 1 more, KS |  | Dec 15 |
 | Prime Healthcare | [Certified Surgical Technologist](https://carejobs.now/jobs/prime-healthcare/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, KS |  | Dec 15 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Labor And Delivery Department - Wichita, KS](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-labor-and-delivery-department-wichita-ks?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wichita, KS | $1479/wk | Dec 14 |
 | AdventHealth | [Certified Surgical Technologist II Part Time- Prairie Star Ambulatory Surgery Center](https://carejobs.now/jobs/adventhealth/certified-surgical-technologist-ii-part-time-prairie-star-ambulatory-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lenexa, KS | $24.24 - $45.09/hour | Dec 11 |

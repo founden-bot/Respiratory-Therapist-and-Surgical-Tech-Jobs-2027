@@ -5,7 +5,7 @@ description: "Open respiratory therapist and surgical tech jobs at ThedaCare, wi
 
 # ThedaCare: respiratory therapist and surgical tech jobs (2027)
 
-**10 open respiratory therapist and surgical tech jobs at ThedaCare on this list. Updated Dec 29, 2026.** [ThedaCare on CareJobs.Now](https://carejobs.now/employers/thedacare?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**9 open respiratory therapist and surgical tech jobs at ThedaCare on this list. Updated Dec 29, 2026.** [ThedaCare on CareJobs.Now](https://carejobs.now/employers/thedacare?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -13,7 +13,6 @@ description: "Open respiratory therapist and surgical tech jobs at ThedaCare, wi
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Surgical Technologist, Trauma OR](https://carejobs.now/jobs/thedacare/surgical-technologist-trauma-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Neenah, WI |  | Oct 14 |
 | [Trauma OR Surgical Technologist](https://carejobs.now/jobs/thedacare/trauma-or-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Neenah, WI |  | Oct 14 |
 | [Surgical Technologist - Full Time](https://carejobs.now/jobs/thedacare/surgical-technologist-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Appleton, WI |  | Jul 29 |
 | [Surgical Technologist - Part Time](https://carejobs.now/jobs/thedacare/surgical-technologist-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Appleton, WI |  | Jul 29 |
