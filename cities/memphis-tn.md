@@ -1,13 +1,13 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Memphis, TN (2027)"
-description: "10 open respiratory therapist and surgical tech jobs in Memphis, Tennessee, with the pay each posting states. Updated every day."
+description: "11 open respiratory therapist and surgical tech jobs in Memphis, Tennessee, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Memphis, TN (2027)
 
-**10 open respiratory therapist and surgical tech jobs in Memphis, TN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Tennessee: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**11 open respiratory therapist and surgical tech jobs in Memphis, TN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Tennessee: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Tennessee](../states/tennessee.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -23,3 +23,4 @@ description: "10 open respiratory therapist and surgical tech jobs in Memphis, T
 | Baptist Memorial Health Care | [Technologist-Surgical I](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-surgical-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 4 |
 | Methodist Le Bonheur Healthcare | [Surgical Tech I PRN I Days I LeBonheur](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/surgical-tech-i-prn-i-days-i-lebonheur?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Nov 16 |
 | Baptist Memorial Health Care | [Technologist-Surgical II](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-surgical-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Nov 13 |
+| Semmes Murphey Clinic | [Certified Surgical Technologist](https://carejobs.now/jobs/semmes-murphey-clinic/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jun 15 |

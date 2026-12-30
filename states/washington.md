@@ -1,41 +1,43 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Washington (2027)"
-description: "212 open respiratory therapist and surgical tech jobs in Washington, at MultiCare Health System, ARMStaffing, CommonSpirit Health and others, with the pay each posting states. Updated every day."
+description: "208 open respiratory therapist and surgical tech jobs in Washington, at MultiCare Health System, ARMStaffing, CommonSpirit Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Washington (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Seattle](../cities/seattle-wa.md) (27), [Spokane](../cities/spokane-wa.md) (12), [Tacoma](../cities/tacoma-wa.md) (9), [Bellevue](../cities/bellevue-wa.md) (6), [Silverdale](../cities/silverdale-wa.md) (5), [Vancouver](../cities/vancouver-wa.md) (5)
+By city: [Seattle](../cities/seattle-wa.md) (27), [Spokane](../cities/spokane-wa.md) (10), [Tacoma](../cities/tacoma-wa.md) (10), [Bellevue](../cities/bellevue-wa.md) (6), [Vancouver](../cities/vancouver-wa.md) (6), [Olympia](../cities/olympia-wa.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (91), [Surgical technologists](#surgical-technologists) (88), [Sterile processing technicians](#sterile-processing-technicians) (33)
+Jump to: [Respiratory therapists](#respiratory-therapists) (92), [Surgical technologists](#surgical-technologists) (84), [Sterile processing technicians](#sterile-processing-technicians) (32)
 
 ## Respiratory therapists
 
-**91 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $45.69 and $54.97, with $49.38 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/washington?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**92 open in Washington. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $45.69 and $54.97, with $49.54 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/washington?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Providence | [Respiratory Care Practitioner](https://carejobs.now/jobs/providence/respiratory-care-practitioner?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spokane, Edmonds and 2 more, WA | $31.58-$73.44/hr | Dec 28 |
+| Providence | [Respiratory Care Practitioner](https://carejobs.now/jobs/providence/respiratory-care-practitioner?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spokane, Edmonds and 2 more, WA | $31.58-$73.44/hr | Dec 30 |
+| Providence | [Respiratory Care Practitioner - Respiratory Therapy](https://carejobs.now/jobs/providence/respiratory-care-practitioner-respiratory-therapy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Walla Walla, Seattle and 3 more, WA | $29.92-$67.61/hr | Dec 29 |
+| MultiCare Health System | [Respiratory Care Practitioner Registered](https://carejobs.now/jobs/multicare-health-system/respiratory-care-practitioner-registered?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tacoma and Spokane, WA | $35.94-$67.48/hr | Dec 29 |
+| MultiCare Health System | [Respiratory Care Practitioner Registered PRN](https://carejobs.now/jobs/multicare-health-system/respiratory-care-practitioner-registered-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spokane Valley, WA | $35.94 - $55.43/hour | Dec 29 |
+| Ventura MedStaff | [Travel Respiratory Therapist - Seattle, WA](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-seattle-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle, WA | $2,010-$2,402/wk | Dec 29 |
+| Ventura MedStaff | [Travel Respiratory Therapist - Vancouver, WA](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-vancouver-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vancouver, WA | $2143/wk | Dec 29 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Spokane, WA](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-spokane-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spokane, WA | $2233.08/wk | Dec 28 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Walla, WA - $2141 Est. Wkly - Walla Walla, WA](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-walla-wa-2141-est-wkly-walla-walla-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Walla Walla, WA | $2141.8/wk | Dec 27 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - Pediatric Intensive Care Unit - Tacoma, WA](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-pediatric-intensive-care-unit-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tacoma, WA | $2752.2/wk | Dec 26 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Walla Walla, WA](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-walla-walla-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Walla Walla, WA | $2,072-$2,135/wk | Dec 26 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Walla Walla, WA](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-walla-walla-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Walla Walla, WA | $2025/wk | Dec 26 |
-| Providence | [Respiratory Care Practitioner - Respiratory Therapy](https://carejobs.now/jobs/providence/respiratory-care-practitioner-respiratory-therapy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle, Colville and 2 more, WA | $29.92-$67.61/hr | Dec 25 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Spokane, WA - $2106 Est. Wkly - Spokane, WA](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-spokane-wa-2106-est-wkly-spokane-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spokane, WA | $2106.8/wk | Dec 25 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Silverdale, WA](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-silverdale-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Silverdale, WA | $1950/wk | Dec 24 |
-| Ventura MedStaff | [Travel Respiratory Therapist - Seattle, WA](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-seattle-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle, WA | $2,010-$2,402/wk | Dec 24 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Seattle, WA - $2092 Est. Wkly - Seattle, WA](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-seattle-wa-2092-est-wkly-seattle-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle, WA | $2092.8/wk | Dec 24 |
-| Ventura MedStaff | [Travel Respiratory Therapist - Silverdale, WA](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-silverdale-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Silverdale, WA | $1915/wk | Dec 24 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Tacoma, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tacoma, WA | $2,678-$2,680/wk | Dec 23 |
 | Advantis Medical | [Travel NICU Respiratory Therapist - Seattle, WA](https://carejobs.now/jobs/advantis-medical/travel-nicu-respiratory-therapist-seattle-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle, WA | $2,247-$2,979/wk | Dec 23 |
-| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Vancouver, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-vancouver-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vancouver, WA | $2,155-$2,345/wk | Dec 23 |
+| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Vancouver, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-vancouver-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vancouver, WA | $2,155-$2,265/wk | Dec 23 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Bellingham, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-bellingham-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bellingham, WA | $2131/wk | Dec 23 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - NICU - Seattle, WA](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-nicu-seattle-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle, WA | $2455.2/wk | Dec 23 |
 | MultiCare Health System | [PFT Respiratory Care Practitioner Registered PRN](https://carejobs.now/jobs/multicare-health-system/pft-respiratory-care-practitioner-registered-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Auburn, WA | $41.44 - $68.50/hour | Dec 23 |
@@ -44,10 +46,8 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (91), [Surgical techn
 | Legacy Health | [Respiratory Care Practitioner](https://carejobs.now/jobs/legacy-health/respiratory-care-practitioner?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vancouver, WA | $40.06-$57.28/hr | Dec 16 |
 | LifePoint Health | [Respiratory Therapist (RT)](https://carejobs.now/jobs/lifepoint-health/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kennewick, WA |  | Dec 15 |
 | LifePoint Health | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/lifepoint-health/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lynnwood, WA |  | Dec 15 |
-| MultiCare Health System | [Respiratory Therapist](https://carejobs.now/jobs/multicare-health-system/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spokane, WA | $29.28 - $42.14/hour | Dec 15 |
 | EvergreenHealth Monroe | [Registered Respiratory Therapist](https://carejobs.now/jobs/evergreenhealth-monroe/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Monroe, WA | $42.26 - $67.92 per hour | Dec 9 |
 | CommonSpirit Health | [Respiratory Therapist Registered](https://carejobs.now/jobs/commonspirit-health/respiratory-therapist-registered?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle, WA | $27.97-$67.36/hr | Dec 7 |
-| MultiCare Health System | [Respiratory Care Practitioner Registered - Float](https://carejobs.now/jobs/multicare-health-system/respiratory-care-practitioner-registered-float?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Auburn, WA | $41.44 - $68.50/hour | Dec 1 |
 | CommonSpirit Health | [Respiratory Care Assistant](https://carejobs.now/jobs/commonspirit-health/respiratory-care-assistant?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle, WA | $28.8-$40.22/hr | Nov 24 |
 | Seattle Children's | [Respiratory Care Therapist I](https://carejobs.now/jobs/seattle-childrens/respiratory-care-therapist-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle, WA | $43.01 - $69.61 per hour | Nov 13 |
 | Jefferson Healthcare | [Respiratory Care Practitioner - Temporary](https://carejobs.now/jobs/jefferson-healthcare/respiratory-care-practitioner-temporary?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Port Townsend, WA | $40.94-$61.46/hr | Nov 10 |
@@ -64,16 +64,17 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (91), [Surgical techn
 
 ## Surgical technologists
 
-**88 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.91 and $47.88, with $42.71 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/washington?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**84 open in Washington. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $40.91 and $48.62, with $42.71 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/washington?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| MultiCare Health System | [Certified Surgical Technologist](https://carejobs.now/jobs/multicare-health-system/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Olympia, Covington and 3 more, WA | $32.11-$65.76/hr | Dec 29 |
+| UnitedHealth Group | [Surgical Technologist](https://carejobs.now/jobs/unitedhealth-group/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Everett, WA | $20-$37/hr | Dec 29 |
 | Jefferson Healthcare | [Surgical Tech](https://carejobs.now/jobs/jefferson-healthcare/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Port Townsend, WA | $32.91-$48.92/hr | Dec 28 |
 | Providence | [Surgical Technician - General Surgery](https://carejobs.now/jobs/providence/surgical-technician-general-surgery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spokane, WA | $29.52-$47.04/hr | Dec 27 |
 | Proliance Surgeons | [Surgical Technologist (Ortho Scrub Tech)](https://carejobs.now/jobs/proliance-surgeons/surgical-technologist-ortho-scrub-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle, WA | $29.95-$53.92/hr | Dec 27 |
 | ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Olympia, WA - $2064 Est. Wkly - Olympia, WA](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-olympia-wa-2064-est-wkly-olympia-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Olympia, WA | $2064.8/wk | Dec 24 |
 | Providence | [Surgical Technician - Neuro Spine Surgery](https://carejobs.now/jobs/providence/surgical-technician-neuro-spine-surgery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle, WA | $38.56-$58.87/hr | Dec 23 |
-| MultiCare Health System | [Certified Surgical Technologist](https://carejobs.now/jobs/multicare-health-system/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Covington, Tacoma and 2 more, WA | $32.21-$65.76/hr | Dec 23 |
 | Providence | [Surgical Technician - Operating Room](https://carejobs.now/jobs/providence/surgical-technician-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle, WA | $30.92-$58.87/hr | Dec 22 |
 | Advantis Medical | [Travel Surgical Tech - Olympia, WA](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-olympia-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Olympia, WA | $2,198-$2,415/wk | Dec 22 |
 | TRS Healthcare | [Travel Surgical Tech - OR - Operating Room - Tacoma, WA](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-operating-room-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tacoma, WA | $1,852-$2,244/wk | Dec 22 |
@@ -106,23 +107,23 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (91), [Surgical techn
 | SharpeVision Modern LASIK & Lens | [Surgical Technologist](https://carejobs.now/jobs/sharpevision-modern-lasik-and-lens/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bellevue, WA |  | Nov 21 |
 | EnvisionAge | [Surgical Technologist Government Contract](https://carejobs.now/jobs/envisionage/surgical-technologist-government-contract?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Joint Base Lewis-McChord, WA |  | Nov 11 |
 | EvergreenHealth Monroe | [Surgical Technologist (non certified)-Per Diem](https://carejobs.now/jobs/evergreenhealth-monroe/surgical-technologist-non-certified-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Monroe, WA | $36.58 - $61.56 per hour | Nov 11 |
-| Jefferson Healthcare | [Per Diem Surgical Tech](https://carejobs.now/jobs/jefferson-healthcare/per-diem-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Port Townsend, WA | $32.91-$48.92/hr | Nov 10 |
 | Snoqualmie Valley Health | [Surgical Technologist](https://carejobs.now/jobs/snoqualmie-valley-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Snoqualmie, WA | $34.05-$52.56/hr | Nov 10 |
 
 ## Sterile processing technicians
 
-**33 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.39 and $37.03, with $32.22 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/washington?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**32 open in Washington. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $29.96 and $37.55, with $32.22 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/washington?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | LifePoint Health | [Central Sterile Technician](https://carejobs.now/jobs/lifepoint-health/central-sterile-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kennewick, WA |  | Dec 29 |
-| Providence | [Sterile Processing Technician](https://carejobs.now/jobs/providence/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Olympia and Centralia, WA | $17.03-$36.58/hr | Dec 28 |
+| MultiCare Health System | [Sterile Processing Technician](https://carejobs.now/jobs/multicare-health-system/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tacoma, WA | $26.67 - $44.05/hour | Dec 29 |
+| Providence | [Sterile Processing Technician](https://carejobs.now/jobs/providence/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Olympia and Centralia, WA | $23.59-$36.58/hr | Dec 28 |
 | ARMStaffing | [Travel Sterile Processing Tech Sterile Processing Tech - Centralia, WA - $1283 Est. Wkly - Centralia, WA](https://carejobs.now/jobs/armstaffing/travel-sterile-processing-tech-sterile-processing-tech-centralia-wa-1283-est-wkly?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Centralia, WA | $1283/wk | Dec 25 |
 | Pullman Regional Hospital | [Central Sterile Technician 1](https://carejobs.now/jobs/pullman-regional-hospital/central-sterile-technician-1?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pullman, WA | $21.00-$31.50 Hourly | Dec 24 |
 | MultiCare Health System | [Certified Central Service Technician](https://carejobs.now/jobs/multicare-health-system/certified-central-service-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Auburn and Tacoma, WA | $26.67-$45.30/hr | Dec 23 |
 | ARMStaffing | [Travel Sterile Processing Tech Sterile Processing Tech - Moses Lake, WA - $1309 Est. Wkly - Moses Lake, WA](https://carejobs.now/jobs/armstaffing/travel-sterile-processing-tech-sterile-processing-tech-moses-lake-wa-1309-est-wkly-moses?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Moses Lake, WA | $1309/wk | Dec 22 |
 | ARMStaffing | [Travel Sterile Processing Tech Sterile Processing Tech - Pasco, WA - $1277 Est. Wkly - Pasco, WA](https://carejobs.now/jobs/armstaffing/travel-sterile-processing-tech-sterile-processing-tech-pasco-wa-1277-est-wkly-pasco-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pasco, WA | $1277.5/wk | Dec 19 |
-| CommonSpirit Health | [Sterile Processing Tech](https://carejobs.now/jobs/commonspirit-health/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gig Harbor and Silverdale, WA | $15-$45.34/hr | Dec 16 |
+| CommonSpirit Health | [Sterile Processing Tech](https://carejobs.now/jobs/commonspirit-health/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gig Harbor and Silverdale, WA | $18.51-$45.34/hr | Dec 16 |
 | Kaiser Permanente | [Central Service Technician II-Sterile Processing-Full Time-Evening-Bellevue](https://carejobs.now/jobs/kaiser-permanente/central-service-technician-ii-sterile-processing-full-time-evening-bellevue?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bellevue, WA | $26.32-$38.12/hr | Dec 16 |
 | Kaiser Permanente | [Central Service Technician II-Sterile Processing-Full Time-Evening](https://carejobs.now/jobs/kaiser-permanente/central-service-technician-ii-sterile-processing-full-time-evening?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle, WA | $26.32-$38.12/hr | Dec 15 |
 | Proliance Surgeons | [Sterile Processing Tech](https://carejobs.now/jobs/proliance-surgeons/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Puyallup, WA | $22.19-$37.72/hr | Dec 11 |
@@ -130,7 +131,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (91), [Surgical techn
 | Pullman Regional Hospital | [Central Sterile Technician - Registered](https://carejobs.now/jobs/pullman-regional-hospital/central-sterile-technician-registered?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pullman, WA | $21.00-$31.50 Hourly | Dec 10 |
 | UW Medicine | [Sterile Processing Technician 2 - Harborview (100% FTE, Nights)](https://carejobs.now/jobs/uw-medicine/sterile-processing-technician-2-harborview-100-fte-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle, WA | $40.05 hourly | Dec 9 |
 | Confluence Health | [Sterile Processing Technician](https://carejobs.now/jobs/confluence-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wenatchee, WA | $21.47 - $34.31/hour | Dec 8 |
-| MultiCare Health System | [Central Service Technician II](https://carejobs.now/jobs/multicare-health-system/central-service-technician-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spokane, WA | $22.03 - $32.94/hour | Dec 2 |
 | Proliance Surgeons | [Sterile Processing Tech (day shift)](https://carejobs.now/jobs/proliance-surgeons/sterile-processing-tech-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bellingham, WA | $22.19-$37.72/hr | Dec 1 |
 | CommonSpirit Health | [CS/Sterile Processing Technician](https://carejobs.now/jobs/commonspirit-health/cs-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle and Bellevue, WA | $31.35-$46.16/hr | Nov 30 |
 | Shriners Children's | [Sterile Process Technician I, PRN](https://carejobs.now/jobs/shriners-childrens/sterile-process-technician-i-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spokane, WA | $20.18-$30.27/hourly | Nov 17 |
@@ -141,5 +141,4 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (91), [Surgical techn
 | Legacy Health | [Central Sterile Technician - Uncertified or Certified](https://carejobs.now/jobs/legacy-health/central-sterile-technician-uncertified-or-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vancouver, WA | $24.6-$35.17/hr | Oct 7 |
 | UW Medicine | [Hospital Central Services Technician 2](https://carejobs.now/jobs/uw-medicine/hospital-central-services-technician-2?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle, WA | $40.64 hourly | Oct 7 |
 | UW Medicine | [Hospital Central Services Technician Days](https://carejobs.now/jobs/uw-medicine/hospital-central-services-technician-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle, WA | $40.05 hourly | Sep 25 |
-| MultiCare Health System | [Central Service Technician II - Evenings](https://carejobs.now/jobs/multicare-health-system/central-service-technician-ii-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spokane, WA | $22.03 - $32.94/hour | Sep 21 |
 

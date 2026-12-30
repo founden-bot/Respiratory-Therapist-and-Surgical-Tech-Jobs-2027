@@ -1,13 +1,13 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Birmingham, AL (2027)"
-description: "21 open respiratory therapist and surgical tech jobs in Birmingham, Alabama, with the pay each posting states. Updated every day."
+description: "20 open respiratory therapist and surgical tech jobs in Birmingham, Alabama, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Birmingham, AL (2027)
 
-**21 open respiratory therapist and surgical tech jobs in Birmingham, AL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Alabama: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/alabama?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/alabama?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/alabama?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**20 open respiratory therapist and surgical tech jobs in Birmingham, AL, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Alabama: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/alabama?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/alabama?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/alabama?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Alabama](../states/alabama.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -29,7 +29,6 @@ description: "21 open respiratory therapist and surgical tech jobs in Birmingham
 | Children's of Alabama | [Flexi Respiratory Therapist Acute Care](https://carejobs.now/jobs/childrens-of-alabama/flexi-respiratory-therapist-acute-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 1 |
 | Children's of Alabama | [Respiratory Therapist CVICU and CCU](https://carejobs.now/jobs/childrens-of-alabama/respiratory-therapist-cvicu-and-ccu?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 1 |
 | UAB Medicine | [Scope Reprocessing Tech - Central Sterile Supply - Main -Multiple Shifts Available](https://carejobs.now/jobs/uab-medicine/scope-reprocessing-tech-central-sterile-supply-main-multiple-shifts-available?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $16.25 - $26.45 / hour | Nov 10 |
-| AdaptHealth | [Respiratory Therapist - Ventilator](https://carejobs.now/jobs/adapthealth/respiratory-therapist-ventilator?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Nov 6 |
 | UAB Medicine | [Registered Respiratory Therapist - Regional Neonatal Intensive Care Unit - Flexi (870)](https://carejobs.now/jobs/uab-medicine/registered-respiratory-therapist-regional-neonatal-intensive-care-unit-flexi-870?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $27.85 - $45.25 / hour | Nov 6 |
 | Elite Nursing and Rehabilitation | [Respiratory Therapist](https://carejobs.now/jobs/elite-nursing-and-rehabilitation/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Oct 29 |
 | UAB Medicine | [Certified Respiratory Therapist - Regional Neonatal Intensive Care Unit - Flexi (871)](https://carejobs.now/jobs/uab-medicine/certified-respiratory-therapist-regional-neonatal-intensive-care-unit-flexi-871?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $25.25 - $41.05 / Hour | Oct 27 |

@@ -5,16 +5,16 @@ description: "Open respiratory therapist and surgical tech jobs at CommonSpirit 
 
 # CommonSpirit Health: respiratory therapist and surgical tech jobs (2027)
 
-**36 open respiratory therapist and surgical tech jobs at CommonSpirit Health on this list. Updated Dec 29, 2026.** [CommonSpirit Health on CareJobs.Now](https://carejobs.now/employers/commonspirit-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**37 open respiratory therapist and surgical tech jobs at CommonSpirit Health on this list. Updated Dec 30, 2026.** [CommonSpirit Health on CareJobs.Now](https://carejobs.now/employers/commonspirit-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Respiratory Therapist](https://carejobs.now/jobs/commonspirit-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Prescott, Phoenix and 1 more, AZ | $24.27-$58.77/hr | Dec 16 |
-| [Sterile Processing Tech](https://carejobs.now/jobs/commonspirit-health/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chandler, AZ | $15-$45.34/hr | Dec 16 |
+| [Sterile Processing Tech](https://carejobs.now/jobs/commonspirit-health/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chandler, AZ | $18.51-$45.34/hr | Dec 16 |
 | [Surgical Technician](https://carejobs.now/jobs/commonspirit-health/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, Prescott and 1 more, AZ | $22.51-$59.06/hr | Dec 16 |
 | [Sterile Processing Tech Certified](https://carejobs.now/jobs/commonspirit-health/sterile-processing-tech-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Colorado Springs, Westminster and 2 more, CO | $23-$37.44/hr | Dec 15 |
 | [Central Sterile Processing Technician](https://carejobs.now/jobs/commonspirit-health/central-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Garrison, ND | $15.51-$21.08/hr | Dec 14 |
@@ -41,6 +41,7 @@ description: "Open respiratory therapist and surgical tech jobs at CommonSpirit 
 | [CVOR Surgical Technician](https://carejobs.now/jobs/commonspirit-health/cvor-surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chandler and Prescott, AZ | $32.38-$50.58/hr | Nov 4 |
 | [Respiratory Therapist PRN](https://carejobs.now/jobs/commonspirit-health/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Williston, ND | $29.44-$43.79/hr | Nov 2 |
 | [Lead Central Sterile Processing Tech](https://carejobs.now/jobs/commonspirit-health/lead-central-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bismarck, ND | $16.42-$23.19/hr | Oct 29 |
+| [Central Sterile Technician Certified](https://carejobs.now/jobs/commonspirit-health/central-sterile-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bismarck, ND | $15-$21.09/hr | Oct 26 |
 | [Neuro Surgical Technician](https://carejobs.now/jobs/commonspirit-health/neuro-surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sherwood, AR | $24.27-$36.1/hr | Oct 12 |
 | [Internal Travel Respiratory Therapist](https://carejobs.now/jobs/commonspirit-health/internal-travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Omaha, NE |  | Oct 6 |
 | [Endovascular Surgical Technician](https://carejobs.now/jobs/commonspirit-health/endovascular-surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chattanooga, TN | $27.97-$41.6/hr | Oct 5 |

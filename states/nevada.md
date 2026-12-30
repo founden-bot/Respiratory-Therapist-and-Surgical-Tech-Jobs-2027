@@ -1,23 +1,23 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Nevada (2027)"
-description: "59 open respiratory therapist and surgical tech jobs in Nevada, at Universal Health Services, Renown Health, Prime Healthcare and others, with the pay each posting states. Updated every day."
+description: "60 open respiratory therapist and surgical tech jobs in Nevada, at Universal Health Services, Renown Health, Prime Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Nevada (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Reno](../cities/reno-nv.md) (18), [Las Vegas](../cities/las-vegas-nv.md) (10)
+By city: [Reno](../cities/reno-nv.md) (18), [Las Vegas](../cities/las-vegas-nv.md) (11)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (29), [Surgical technologists](#surgical-technologists) (20), [Sterile processing technicians](#sterile-processing-technicians) (10)
+Jump to: [Respiratory therapists](#respiratory-therapists) (29), [Surgical technologists](#surgical-technologists) (21), [Sterile processing technicians](#sterile-processing-technicians) (10)
 
 ## Respiratory therapists
 
-**29 open in Nevada. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.06 and $42.61, with $40.88 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**29 open in Nevada. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $38.06 and $42.61, with $40.88 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -47,10 +47,11 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (29), [Surgical techn
 
 ## Surgical technologists
 
-**20 open in Nevada. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.75 and $40.70, with $37.69 in the middle. The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**21 open in Nevada. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.75 and $40.70, with $37.69 in the middle. The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| UnitedHealth Group | [Surgical Technologist](https://carejobs.now/jobs/unitedhealth-group/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Las Vegas, NV | $20-$37/hr | Dec 29 |
 | Renown Health | [Surgical Technician](https://carejobs.now/jobs/renown-health/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV | $29.71-$40.39/hr | Dec 28 |
 | Renown Health | [Surgical Technologist-OR-Trauma](https://carejobs.now/jobs/renown-health/surgical-technologist-or-trauma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV | $31.19-$42.41/hr | Dec 28 |
 | Fresenius Medical Care | [Certified Surgical Tech Per Diem - Henderson, NV](https://carejobs.now/jobs/fresenius-medical-care/certified-surgical-tech-per-diem-henderson-nv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Henderson, NV |  | Dec 17 |
@@ -69,7 +70,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (29), [Surgical techn
 
 ## Sterile processing technicians
 
-**10 open in Nevada. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $23.86 and $26.72, with $25.00 in the middle. The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**10 open in Nevada. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.86 and $26.72, with $25.00 in the middle. The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

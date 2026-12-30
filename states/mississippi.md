@@ -1,23 +1,23 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Mississippi (2027)"
-description: "133 open respiratory therapist and surgical tech jobs in Mississippi, at Baptist Memorial Health Care, University of Mississippi Medical Center, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
+description: "132 open respiratory therapist and surgical tech jobs in Mississippi, at Baptist Memorial Health Care, University of Mississippi Medical Center, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Mississippi (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Jackson](../cities/jackson-ms.md) (23), [Flowood](../cities/flowood-ms.md) (9), [Gulfport](../cities/gulfport-ms.md) (6), [Hattiesburg](../cities/hattiesburg-ms.md) (6), [Vicksburg](../cities/vicksburg-ms.md) (5)
+By city: [Jackson](../cities/jackson-ms.md) (23), [Flowood](../cities/flowood-ms.md) (9), [Gulfport](../cities/gulfport-ms.md) (6), [Vicksburg](../cities/vicksburg-ms.md) (6), [Hattiesburg](../cities/hattiesburg-ms.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (83), [Surgical technologists](#surgical-technologists) (38), [Sterile processing technicians](#sterile-processing-technicians) (12)
+Jump to: [Respiratory therapists](#respiratory-therapists) (83), [Surgical technologists](#surgical-technologists) (37), [Sterile processing technicians](#sterile-processing-technicians) (12)
 
 ## Respiratory therapists
 
-**83 open in Mississippi. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.85 and $53.00, with $41.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/mississippi?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**83 open in Mississippi. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.85 and $53.00, with $41.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/mississippi?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -64,21 +64,20 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (83), [Surgical techn
 
 ## Surgical technologists
 
-**38 open in Mississippi. Updated Dec 29, 2026.** The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/mississippi?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**37 open in Mississippi. Updated Dec 30, 2026.** The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/mississippi?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| CHS (Community Health Systems) | [Surgical Tech](https://carejobs.now/jobs/chs-community-health-systems/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vicksburg and Flowood, MS |  | Dec 29 |
+| Cross Country Healthcare | [Travel Operating Room Tech - Operating Room Open Heart - Jackson, MS](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-operating-room-open-heart-jackson-ms?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS | $2,255-$2,668/wk | Dec 29 |
+| Forrest General Hospital | [Surgical Tech](https://carejobs.now/jobs/forrest-general-hospital/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hattiesburg, MS |  | Dec 29 |
 | CHS (Community Health Systems) | [Surgical Technologist - Advanced Surgical Care](https://carejobs.now/jobs/chs-community-health-systems/surgical-technologist-advanced-surgical-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Flowood, MS |  | Dec 28 |
 | North Mississippi Health Services | [CV Surgical Technologist](https://carejobs.now/jobs/north-mississippi-health-services/cv-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tupelo, MS | $25.78 - $32.23/hour | Dec 28 |
 | University of Mississippi Medical Center | [Surgical Tech I - Children's Operating Room - Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/surgical-tech-i-children-s-operating-room-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Dec 27 |
 | University of Mississippi Medical Center | [Surgical Tech-PRN - Wiser Operating Room - Rotating Shift](https://carejobs.now/jobs/university-of-mississippi-medical-center/surgical-tech-prn-wiser-operating-room-rotating-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Dec 27 |
 | University of Mississippi Medical Center | [Wiser Operating Room - Surgical Tech I - Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/wiser-operating-room-surgical-tech-i-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Dec 27 |
 | Surgery Partners | [Surgical Tech PRN- Baptist Surgery Center](https://carejobs.now/jobs/surgery-partners/surgical-tech-prn-baptist-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Madison, MS |  | Dec 22 |
-| CHS (Community Health Systems) | [Surgical Tech](https://carejobs.now/jobs/chs-community-health-systems/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Flowood, MS |  | Dec 21 |
-| CHS (Community Health Systems) | [OB Surgical Tech](https://carejobs.now/jobs/chs-community-health-systems/ob-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hattiesburg, MS |  | Dec 17 |
-| Baptist Memorial Health Care | [Surgical Technologist II](https://carejobs.now/jobs/baptist-memorial-health-care/surgical-technologist-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Brandon, MS |  | Dec 17 |
-| Cross Country Healthcare | [Travel Operating Room Tech - Operating Room Open Heart - Jackson, MS](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-operating-room-open-heart-jackson-ms?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS | $2668/wk | Dec 16 |
-| Forrest General Hospital | [Surgical Tech](https://carejobs.now/jobs/forrest-general-hospital/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hattiesburg, MS |  | Dec 14 |
+| Baptist Memorial Health Care | [Surgical Technologist II-PRN-BMH:RANKIN](https://carejobs.now/jobs/baptist-memorial-health-care/surgical-technologist-ii-prn-bmh-rankin?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Brandon, MS |  | Dec 17 |
 | North Mississippi Health Services | [Surgical Tech- Tupelo Urology](https://carejobs.now/jobs/north-mississippi-health-services/surgical-tech-tupelo-urology?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tupelo, MS | $22.27 - $27.84/hour | Dec 3 |
 | Baptist Memorial Health Care | [Technologist-Surgical II](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-surgical-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Starkville, Columbus and 1 more, MS |  | Nov 13 |
 | Baptist Memorial Health Care | [Technologist-Surgical II - L&D PRN](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-surgical-ii-l-d-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Starkville, MS |  | Nov 13 |
@@ -86,8 +85,8 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (83), [Surgical techn
 | North Mississippi Health Services | [Surgical Tech](https://carejobs.now/jobs/north-mississippi-health-services/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tupelo, MS | $24.55 - $30.69/hour | Nov 5 |
 | ScionHealth | [Certified Surgical Tech](https://carejobs.now/jobs/scionhealth/certified-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cleveland, MS |  | Nov 4 |
 | Singing River Health System | [Surgical Technologist](https://carejobs.now/jobs/singing-river-health-system/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gulfport, MS |  | Oct 20 |
+| Magnolia Regional Health Center | [OR TECH I - Surgery](https://carejobs.now/jobs/magnolia-regional-health-center/or-tech-i-surgery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Corinth, MS |  | Oct 19 |
 | Healthier Mississippi People | [Surgical Technician](https://carejobs.now/jobs/healthier-mississippi-people/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Canton and Jackson, MS |  | Sep 29 |
-| Magnolia Regional Health Center | [OR TECH I - Surgery](https://carejobs.now/jobs/magnolia-regional-health-center/or-tech-i-surgery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Corinth, MS |  | Sep 22 |
 | Healthier Mississippi People | [Surgical Technician - Specialty](https://carejobs.now/jobs/healthier-mississippi-people/surgical-technician-specialty?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Sep 14 |
 | Magnolia Regional Health Center | [CV-OR Tech, Level I](https://carejobs.now/jobs/magnolia-regional-health-center/cv-or-tech-level-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Corinth, MS |  | Sep 14 |
 | Singing River Health System | [Surgical Technologist / Full-Time / OR](https://carejobs.now/jobs/singing-river-health-system/surgical-technologist-full-time-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ocean Springs, MS |  | Jul 22 |
@@ -97,7 +96,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (83), [Surgical techn
 
 ## Sterile processing technicians
 
-**12 open in Mississippi. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/mississippi?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**12 open in Mississippi. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/mississippi?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

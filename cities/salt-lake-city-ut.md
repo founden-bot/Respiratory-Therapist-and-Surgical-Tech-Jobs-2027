@@ -5,9 +5,9 @@ description: "12 open respiratory therapist and surgical tech jobs in Salt Lake 
 
 # Respiratory Therapist and Surgical Tech Jobs in Salt Lake City, UT (2027)
 
-**12 open respiratory therapist and surgical tech jobs in Salt Lake City, UT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Utah: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/utah?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/utah?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/utah?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**12 open respiratory therapist and surgical tech jobs in Salt Lake City, UT, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Utah: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/utah?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/utah?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/utah?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Utah](../states/utah.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -15,7 +15,7 @@ description: "12 open respiratory therapist and surgical tech jobs in Salt Lake 
 |---|---|---|---|
 | AdaptHealth | [Field Respiratory Therapist](https://carejobs.now/jobs/adapthealth/field-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 28 |
 | CommonSpirit Health | [Respiratory Therapist](https://carejobs.now/jobs/commonspirit-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $24.27-$58.77/hr | Dec 16 |
-| CommonSpirit Health | [Sterile Processing Tech](https://carejobs.now/jobs/commonspirit-health/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $15-$45.34/hr | Dec 16 |
+| CommonSpirit Health | [Sterile Processing Tech](https://carejobs.now/jobs/commonspirit-health/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $18.51-$45.34/hr | Dec 16 |
 | University of Utah Health | [Sterile Processing Technician, Senior](https://carejobs.now/jobs/university-of-utah-health/sterile-processing-technician-senior?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 6 |
 | University of Utah Health | [Sterile Processing Technician](https://carejobs.now/jobs/university-of-utah-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 5 |
 | CommonSpirit Health | [Certified Surgical Technologist](https://carejobs.now/jobs/commonspirit-health/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $24.94-$53.81/hr | Dec 4 |

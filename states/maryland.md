@@ -1,26 +1,27 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Maryland (2027)"
-description: "168 open respiratory therapist and surgical tech jobs in Maryland, at Johns Hopkins Medicine, University of Maryland Medical System, Adventist HealthCare and others, with the pay each posting states. Updated every day."
+description: "166 open respiratory therapist and surgical tech jobs in Maryland, at Johns Hopkins Medicine, University of Maryland Medical System, Adventist HealthCare and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Maryland (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Baltimore](../cities/baltimore-md.md) (29), [Annapolis](../cities/annapolis-md.md) (10), [Rockville](../cities/rockville-md.md) (6), [Bethesda](../cities/bethesda-md.md) (5), [Columbia](../cities/columbia-md.md) (5), [Silver Spring](../cities/silver-spring-md.md) (5)
+By city: [Baltimore](../cities/baltimore-md.md) (30), [Annapolis](../cities/annapolis-md.md) (8), [Towson](../cities/towson-md.md) (7), [Rockville](../cities/rockville-md.md) (6), [Silver Spring](../cities/silver-spring-md.md) (6), [Bethesda](../cities/bethesda-md.md) (5), [Columbia](../cities/columbia-md.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (90), [Surgical technologists](#surgical-technologists) (55), [Sterile processing technicians](#sterile-processing-technicians) (23)
+Jump to: [Respiratory therapists](#respiratory-therapists) (86), [Surgical technologists](#surgical-technologists) (57), [Sterile processing technicians](#sterile-processing-technicians) (23)
 
 ## Respiratory therapists
 
-**90 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $41.00 and $47.50, with $42.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/maryland?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**86 open in Maryland. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $41.00 and $47.50, with $42.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/maryland?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Ascension | [Registered Respiratory Therapist](https://carejobs.now/jobs/ascension/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD | $21.36-$50.71/hr | Dec 29 |
 | AdaptHealth | [Field Respiratory Therapist](https://carejobs.now/jobs/adapthealth/field-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bowie, MD |  | Dec 28 |
 | Adventist HealthCare | [Registered Respiratory Therapist (RRT), Day Shift. Adult Acute Care](https://carejobs.now/jobs/adventist-healthcare/registered-respiratory-therapist-rrt-day-shift-adult-acute-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rockville, MD | $34.58 - $54.00/hour | Dec 28 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Baltimore, MD - $2127 Est. Wkly - Baltimore, MD](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-baltimore-md-2127-est-wkly-baltimore-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD | $2127.8/wk | Dec 25 |
@@ -33,13 +34,8 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (90), [Surgical techn
 | Johns Hopkins Medicine | [Respiratory Care Practitioner (WKND ALT) - Columbia, MD](https://carejobs.now/jobs/johns-hopkins-medicine/respiratory-care-practitioner-wknd-alt-columbia-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbia, MD |  | Dec 22 |
 | Johns Hopkins Medicine | [Certified Respiratory Therapist - Columbia, MD](https://carejobs.now/jobs/johns-hopkins-medicine/certified-respiratory-therapist-columbia-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbia, MD |  | Dec 21 |
 | University of Maryland Medical System | [Respiratory Care Practitioner II RRT Hyperbaric](https://carejobs.now/jobs/university-of-maryland-medical-system/respiratory-care-practitioner-ii-rrt-hyperbaric?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD |  | Dec 21 |
-| Ascension | [Registered Respiratory Therapist](https://carejobs.now/jobs/ascension/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD | $21.36-$50.71/hr | Dec 19 |
-| ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Annapolis, MD - $2236 Est. Wkly - Annapolis, MD](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-annapolis-md-2236-est-wkly-annapolis-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Annapolis, MD | $2236.8/wk | Dec 18 |
 | Marquis Health Consulting Services | [Respiratory Therapist (RT)](https://carejobs.now/jobs/marquis-health-consulting-services/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rockville, MD | $37-$50/hr | Dec 18 |
-| Ventura MedStaff | [Travel Respiratory Therapist - Annapolis, MD](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-annapolis-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Annapolis, MD | $2154/wk | Dec 18 |
-| TRS Healthcare | [Travel Registered Respiratory Therapist - NICU - Annapolis, MD](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-nicu-annapolis-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Annapolis, MD | $2269.44/wk | Dec 17 |
-| Advantis Medical | [Travel Registered Respiratory Therapist - Annapolis, MD](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-annapolis-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Annapolis, MD | $2185/wk | Dec 17 |
-| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Baltimore, MD](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-baltimore-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD | $2,033-$2,065/wk | Dec 17 |
+| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Baltimore, MD](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-baltimore-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD | $2065/wk | Dec 17 |
 | ChristianaCare | [Respiratory Therapist II - Night (6:30p - 7:00a)- Full Time Flex (36 hours weekly) - Wilmington](https://carejobs.now/jobs/christianacare/respiratory-therapist-ii-night-6-30p-7-00a-full-time-flex-36-hours-weekly-wilmington?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Elkton, MD |  | Dec 17 |
 | Rotech Healthcare | [Respiratory Therapist](https://carejobs.now/jobs/rotech-healthcare/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Glen Burnie, MD |  | Dec 15 |
 | Johns Hopkins Medicine | [Certified Respiratory Therapist II - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/certified-respiratory-therapist-ii-baltimore-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD |  | Dec 14 |
@@ -61,15 +57,23 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (90), [Surgical techn
 | Calvert Health System | [Respiratory Therapist](https://carejobs.now/jobs/calvert-health-system/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Prince Frederick, MD | $33-$48.8/hr | Nov 4 |
 | Trinity Health | [Registered Respiratory Therapist - Per Diem Rotating](https://carejobs.now/jobs/trinity-health/registered-respiratory-therapist-per-diem-rotating?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Silver Spring, MD | $33.73 - $50.59/hour | Nov 3 |
 | ChristianaCare | [Respiratory Therapist - (6:30p - 7a)- Full Time Flex (36 hours a week) - Newark](https://carejobs.now/jobs/christianacare/respiratory-therapist-6-30p-7a-full-time-flex-36-hours-a-week-newark?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Elkton, MD |  | Oct 23 |
+| FutureCare | [Respiratory Therapist - Day Shift Weekend - $5000 Sign on Bonus](https://carejobs.now/jobs/futurecare/respiratory-therapist-day-shift-weekend-5000-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD | $40.00-$45.00/HR | Oct 21 |
+| Luminis Health | [Respiratory Therapist - Registered - Float Pool](https://carejobs.now/jobs/luminis-health/respiratory-therapist-registered-float-pool?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Annapolis and Lanham, MD | $55 - $55/hour | Oct 18 |
+| Advantis Medical | [Travel NICU Respiratory Therapist - Annapolis, MD](https://carejobs.now/jobs/advantis-medical/travel-nicu-respiratory-therapist-annapolis-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Annapolis, MD | $2229/wk | Oct 18 |
+| Trinity Health | [Registered Respiratory Therapist - Nights](https://carejobs.now/jobs/trinity-health/registered-respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Silver Spring, MD |  | Oct 5 |
 
 ## Surgical technologists
 
-**55 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $32.78 and $37.45, with $35.63 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/maryland?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**57 open in Maryland. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $32.78 and $37.45, with $35.63 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/maryland?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Advantis Medical | [Travel Certified Surgical Tech - Towson, MD](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-towson-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Towson, MD | $1644/wk | Dec 30 |
+| ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Towson, MD - $1525 Est. Wkly - Towson, MD](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-towson-md-1525-est-wkly-towson-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Towson, MD | $1525/wk | Dec 30 |
+| Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Tech - Baltimore, MD](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-tech-baltimore-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD | $1,267-$1,331/wk | Dec 29 |
+| TRS Healthcare | [Travel Surgical Tech - OR - Operating Room - Towson, MD](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-operating-room-towson-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Towson, MD | $1399.98/wk | Dec 29 |
+| Trinity Health | [Travel Surgical Technologist, CST](https://carejobs.now/jobs/trinity-health/travel-surgical-technologist-cst?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Silver Spring, MD | $50-$55/hr | Dec 29 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Tech - Easton, MD](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-tech-easton-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Easton, MD | $1192/wk | Dec 26 |
-| TRS Healthcare | [Travel Certified Surgical Tech - OR - Operating Room - Leonardtown, MD](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-operating-room-leonardtown-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Leonardtown, MD | $1675.38/wk | Dec 25 |
 | Advantis Medical | [Travel Surgical Tech - Columbia, MD](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-columbia-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbia, MD | $1883/wk | Dec 23 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Columbia, MD](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-columbia-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbia, MD | $1778/wk | Dec 23 |
 | UPMC | [Surgical Technologist](https://carejobs.now/jobs/upmc/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cumberland, MD | $23.97-$42.89/hr | Dec 23 |
@@ -79,11 +83,9 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (90), [Surgical techn
 | Adventist HealthCare | [Certified Cardiac Surgical Technologist (CST), Day Shift, Operating Room](https://carejobs.now/jobs/adventist-healthcare/certified-cardiac-surgical-technologist-cst-day-shift-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Silver Spring, MD | $33.00 - $52.00/hour | Dec 15 |
 | Adventist HealthCare | [Certified Scrub Tech, Day Shift, Surgical Services](https://carejobs.now/jobs/adventist-healthcare/certified-scrub-tech-day-shift-surgical-services?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rockville, MD | $30.00 - $47.00/hour | Dec 15 |
 | Trinity Health | [Certified Surgical Technician](https://carejobs.now/jobs/trinity-health/certified-surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Germantown, MD | $26.62 - $41.31/hour | Dec 15 |
-| Trinity Health | [Travel Surgical Technologist, CST](https://carejobs.now/jobs/trinity-health/travel-surgical-technologist-cst?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Silver Spring, MD | $50-$55/hr | Dec 14 |
 | Luminis Health | [OB Surgical Tech II](https://carejobs.now/jobs/luminis-health/ob-surgical-tech-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Annapolis, MD | $24 - $36.68/hour | Dec 13 |
 | Luminis Health | [OB Surgical Tech III](https://carejobs.now/jobs/luminis-health/ob-surgical-tech-iii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Annapolis, MD | $26.25 - $38.24/hour | Dec 13 |
 | University of Maryland Medical System | [Surgical Technologist](https://carejobs.now/jobs/university-of-maryland-medical-system/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Upper Marlboro, MD | $28.50-$46.39 per hour | Dec 13 |
-| Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Tech - Baltimore, MD](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-tech-baltimore-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD | $1,267-$1,331/wk | Dec 12 |
 | GBMC HealthCare | [Surgical Technologist I - GOR - FT - SIGN-ON BONUS!](https://carejobs.now/jobs/gbmc-healthcare/surgical-technologist-i-gor-ft-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD | $21.91 - $37.08/hour | Dec 11 |
 | MedStar Health | [Surgical Tech II](https://carejobs.now/jobs/medstar-health/surgical-tech-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD | $29.73-$55.36/hr | Dec 10 |
 | Advantis Medical | [Travel Surgical Tech - Bethesda, MD](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-bethesda-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bethesda, MD | $1885/wk | Dec 9 |
@@ -96,11 +98,11 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (90), [Surgical techn
 | Mercy Medical Center Baltimore | [Surgical Tech](https://carejobs.now/jobs/mercy-medical-center-baltimore/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD | $26.13 - $43.11/Hr | Nov 13 |
 | GBMC HealthCare | [Surgical Technologist II Supplemental Tier B](https://carejobs.now/jobs/gbmc-healthcare/surgical-technologist-ii-supplemental-tier-b?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD | $24.84 - $40.72/hour | Nov 6 |
 | GBMC HealthCare | [PRN Certified Surgical Technologist II](https://carejobs.now/jobs/gbmc-healthcare/prn-certified-surgical-technologist-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD | $24.84 - $40.72/hour | Oct 30 |
-| Adventist HealthCare | [Certified Scrub Tech, Day Shift, Operating Room](https://carejobs.now/jobs/adventist-healthcare/certified-scrub-tech-day-shift-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rockville, MD | $29.08 - $42.17/hour | Oct 28 |
+| Adventist HealthCare | [Certified Scrub Tech, Day Shift, Operating Room](https://carejobs.now/jobs/adventist-healthcare/certified-scrub-tech-day-shift-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rockville, MD | $29.08 - $42.17/hour | Oct 29 |
 
 ## Sterile processing technicians
 
-**23 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $22.96 and $26.04, with $24.56 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/maryland?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**23 open in Maryland. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $22.96 and $26.04, with $24.56 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/maryland?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

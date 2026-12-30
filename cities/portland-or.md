@@ -5,20 +5,20 @@ description: "31 open respiratory therapist and surgical tech jobs in Portland, 
 
 # Respiratory Therapist and Surgical Tech Jobs in Portland, OR (2027)
 
-**31 open respiratory therapist and surgical tech jobs in Portland, OR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Oregon: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/oregon?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/oregon?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/oregon?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**31 open respiratory therapist and surgical tech jobs in Portland, OR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Oregon: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/oregon?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/oregon?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/oregon?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Oregon](../states/oregon.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Providence | [Respiratory Care Practitioner](https://carejobs.now/jobs/providence/respiratory-care-practitioner?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $31.58-$73.44/hr | Dec 30 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Labor And Delivery Department - Portland, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-labor-and-delivery-department-portland-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1972/wk | Dec 28 |
-| Providence | [Respiratory Care Practitioner](https://carejobs.now/jobs/providence/respiratory-care-practitioner?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $31.58-$73.44/hr | Dec 28 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Portland, OR](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-portland-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,038-$2,377/wk | Dec 28 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - NICU - Portland, OR](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-nicu-portland-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,045-$2,380/wk | Dec 26 |
 | Advantis Medical | [Travel Certified Surgical Tech - Portland, OR](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-portland-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2082/wk | Dec 18 |
-| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Portland, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-portland-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,003-$2,973/wk | Dec 17 |
+| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Portland, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-portland-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,195-$2,973/wk | Dec 17 |
 | OHSU | [Central Sterile Processing Tech I](https://carejobs.now/jobs/ohsu/central-sterile-processing-tech-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $25.38-$34.35/hr | Dec 17 |
 | OHSU | [Sterile Processing Technician 1](https://carejobs.now/jobs/ohsu/sterile-processing-technician-1?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $25.38-$34.35/hr | Dec 17 |
 | Legacy Health | [Surgical Technologist](https://carejobs.now/jobs/legacy-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $34.6-$49.48/hr | Dec 16 |

@@ -5,9 +5,9 @@ description: "Open respiratory therapist and surgical tech jobs at Geisinger, wi
 
 # Geisinger: respiratory therapist and surgical tech jobs (2027)
 
-**15 open respiratory therapist and surgical tech jobs at Geisinger on this list. Updated Dec 29, 2026.** [Geisinger on CareJobs.Now](https://carejobs.now/employers/geisinger?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**14 open respiratory therapist and surgical tech jobs at Geisinger on this list. Updated Dec 30, 2026.** [Geisinger on CareJobs.Now](https://carejobs.now/employers/geisinger?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -17,7 +17,6 @@ description: "Open respiratory therapist and surgical tech jobs at Geisinger, wi
 | [Surgical Technologist Days/Evenings - Labor & Delivery Unit](https://carejobs.now/jobs/geisinger/surgical-technologist-days-evenings-labor-delivery-unit?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilkes-Barre, PA |  | Dec 2 |
 | [Regional Surgical Technologist](https://carejobs.now/jobs/geisinger/regional-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Muncy, PA |  | Nov 23 |
 | [Surgical Technologist - CST - Days/Evenings - Operating Room](https://carejobs.now/jobs/geisinger/surgical-technologist-cst-days-evenings-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilkes-Barre, PA |  | Nov 3 |
-| [Ambulatory Surgical Technologist (12 Hour Days)](https://carejobs.now/jobs/geisinger/ambulatory-surgical-technologist-12-hour-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilkes-Barre, PA |  | Oct 27 |
 | [Surgical Technologist - CST - Days/Evenings Weekender – Operating Room](https://carejobs.now/jobs/geisinger/surgical-technologist-cst-days-evenings-weekender-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Scranton, PA |  | Aug 14 |
 | [Surgical Technologist - CST - Part Time Days/Evenings Weekender - Operating Room](https://carejobs.now/jobs/geisinger/surgical-technologist-cst-part-time-days-evenings-weekender-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Scranton, PA |  | Aug 14 |
 | [Surgical Technologist - Day Shift - Operating Room](https://carejobs.now/jobs/geisinger/surgical-technologist-day-shift-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Scranton, PA |  | Aug 14 |

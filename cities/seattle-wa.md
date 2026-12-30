@@ -5,18 +5,18 @@ description: "27 open respiratory therapist and surgical tech jobs in Seattle, W
 
 # Respiratory Therapist and Surgical Tech Jobs in Seattle, WA (2027)
 
-**27 open respiratory therapist and surgical tech jobs in Seattle, WA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Washington: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/washington?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/washington?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/washington?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**27 open respiratory therapist and surgical tech jobs in Seattle, WA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Washington: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/washington?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/washington?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/washington?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Washington](../states/washington.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Providence | [Respiratory Care Practitioner - Respiratory Therapy](https://carejobs.now/jobs/providence/respiratory-care-practitioner-respiratory-therapy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $29.92-$67.61/hr | Dec 29 |
+| Ventura MedStaff | [Travel Respiratory Therapist - Seattle, WA](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-seattle-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,010-$2,402/wk | Dec 29 |
 | Proliance Surgeons | [Surgical Technologist (Ortho Scrub Tech)](https://carejobs.now/jobs/proliance-surgeons/surgical-technologist-ortho-scrub-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $29.95-$53.92/hr | Dec 27 |
-| Providence | [Respiratory Care Practitioner - Respiratory Therapy](https://carejobs.now/jobs/providence/respiratory-care-practitioner-respiratory-therapy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $29.92-$67.61/hr | Dec 25 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Seattle, WA - $2092 Est. Wkly - Seattle, WA](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-seattle-wa-2092-est-wkly-seattle-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2092.8/wk | Dec 24 |
-| Ventura MedStaff | [Travel Respiratory Therapist - Seattle, WA](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-seattle-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,010-$2,402/wk | Dec 24 |
 | Advantis Medical | [Travel NICU Respiratory Therapist - Seattle, WA](https://carejobs.now/jobs/advantis-medical/travel-nicu-respiratory-therapist-seattle-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,247-$2,979/wk | Dec 23 |
 | Providence | [Surgical Technician - Neuro Spine Surgery](https://carejobs.now/jobs/providence/surgical-technician-neuro-spine-surgery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $38.56-$58.87/hr | Dec 23 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - NICU - Seattle, WA](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-nicu-seattle-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2455.2/wk | Dec 23 |

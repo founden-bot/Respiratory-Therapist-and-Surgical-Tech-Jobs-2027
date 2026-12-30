@@ -1,30 +1,32 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Arkansas (2027)"
-description: "133 open respiratory therapist and surgical tech jobs in Arkansas, at Mercy, Advantis Medical, Baptist Health (Arkansas) and others, with the pay each posting states. Updated every day."
+description: "132 open respiratory therapist and surgical tech jobs in Arkansas, at Mercy, Baptist Health (Arkansas), Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Arkansas (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Jonesboro](../cities/jonesboro-ar.md) (13), [Little Rock](../cities/little-rock-ar.md) (12), [Springdale](../cities/springdale-ar.md) (10), [Fort Smith](../cities/fort-smith-ar.md) (9), [Rogers](../cities/rogers-ar.md) (8), [Hot Springs](../cities/hot-springs-ar.md) (5), [Mountain Home](../cities/mountain-home-ar.md) (5)
+By city: [Little Rock](../cities/little-rock-ar.md) (14), [Jonesboro](../cities/jonesboro-ar.md) (11), [Springdale](../cities/springdale-ar.md) (10), [Fort Smith](../cities/fort-smith-ar.md) (9), [Rogers](../cities/rogers-ar.md) (7), [Mountain Home](../cities/mountain-home-ar.md) (6), [Hot Springs](../cities/hot-springs-ar.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (80), [Surgical technologists](#surgical-technologists) (43), [Sterile processing technicians](#sterile-processing-technicians) (10)
+Jump to: [Respiratory therapists](#respiratory-therapists) (79), [Surgical technologists](#surgical-technologists) (44), [Sterile processing technicians](#sterile-processing-technicians) (9)
 
 ## Respiratory therapists
 
-**80 open in Arkansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.55 and $42.39, with $38.63 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/arkansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**79 open in Arkansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.55 and $42.39, with $38.63 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/arkansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [Reg Respiratory Therapist - NICU](https://carejobs.now/jobs/mercy/reg-respiratory-therapist-nicu?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rogers and Fort Smith, AR |  | Dec 3 |
 | Mercy | [Certified Respiratory Therapist - Nights](https://carejobs.now/jobs/mercy/certified-respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Smith, AR |  | Nov 25 |
 | Mercy | [Certified Respiratory Therapist - PRN](https://carejobs.now/jobs/mercy/certified-respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Smith, AR |  | Nov 25 |
-| Mercy | [Reg Respiratory Therapist - Nights](https://carejobs.now/jobs/mercy/reg-respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Berryville, AR |  | Aug 28 |
+| Mercy | [Reg Respiratory Therapist - Nights](https://carejobs.now/jobs/mercy/reg-respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Berryville, AR |  | Oct 7 |
+| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Springdale, AR](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-springdale-ar?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springdale, AR | $2166/wk | Dec 29 |
+| Saint Bernards Medical Center | [CRT or RRT - SSS Travel at Home - 36 hr](https://carejobs.now/jobs/saint-bernards-medical-center/crt-or-rrt-sss-travel-at-home-36-hr?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jonesboro, AR |  | Dec 29 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Forrest City, AR](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-forrest-city-ar?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Forrest City, AR | $1723/wk | Dec 28 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Harrison, AR](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-harrison-ar?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Harrison, AR | $2109/wk | Dec 28 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Harrison, AR](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-harrison-ar?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Harrison, AR | $2225.16/wk | Dec 28 |
@@ -40,13 +42,10 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (80), [Surgical techn
 | White River Health | [Respiratory Therapist-Registered](https://carejobs.now/jobs/white-river-health/respiratory-therapist-registered?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mountain View, AR |  | Dec 16 |
 | Rotech Healthcare | [Respiratory Therapist (PRN)](https://carejobs.now/jobs/rotech-healthcare/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Conway, AR |  | Dec 16 |
 | CommonSpirit Health | [Respiratory Therapist](https://carejobs.now/jobs/commonspirit-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Little Rock, AR | $24.27-$58.77/hr | Dec 16 |
-| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Springdale, AR](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-springdale-ar?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springdale, AR | $2166/wk | Dec 15 |
 | Rotech Healthcare | [Respiratory Therapist](https://carejobs.now/jobs/rotech-healthcare/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mountain Home and Searcy, AR |  | Dec 15 |
 | Select Medical | [Respiratory Therapist - Full-time Day Shift](https://carejobs.now/jobs/select-medical/respiratory-therapist-full-time-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springdale, AR |  | Dec 15 |
 | Select Medical | [Respiratory Therapist - Full-time Night Shift](https://carejobs.now/jobs/select-medical/respiratory-therapist-full-time-night-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springdale, AR |  | Dec 15 |
 | Select Medical | [Respiratory Therapist - Per Diem](https://carejobs.now/jobs/select-medical/respiratory-therapist-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springdale, AR |  | Dec 15 |
-| Saint Bernards Medical Center | [CRT or RRT - 36 hr - SSS Travel at Home](https://carejobs.now/jobs/saint-bernards-medical-center/crt-or-rrt-36-hr-sss-travel-at-home?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jonesboro, AR |  | Dec 10 |
-| Saint Bernards Medical Center | [CRT or RRT - 36 hr WEO - SSS Travel at Home](https://carejobs.now/jobs/saint-bernards-medical-center/crt-or-rrt-36-hr-weo-sss-travel-at-home?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jonesboro, AR |  | Dec 10 |
 | Saint Bernards Medical Center | [CRT or RRT - WEO](https://carejobs.now/jobs/saint-bernards-medical-center/crt-or-rrt-weo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jonesboro, AR |  | Dec 10 |
 | LifePoint Health | [Respiratory Therapist (CRT), Acute, PRN](https://carejobs.now/jobs/lifepoint-health/respiratory-therapist-crt-acute-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Benton and Russellville, AR |  | Dec 9 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Fort Smith, AR](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-fort-smith-ar?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Smith, AR | $1751/wk | Dec 8 |
@@ -63,15 +62,17 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (80), [Surgical techn
 | Rotech Healthcare | [Respiratory Therapist (Little Rock/Searcy/Conway)](https://carejobs.now/jobs/rotech-healthcare/respiratory-therapist-little-rock-searcy-conway?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Little Rock, AR |  | Nov 23 |
 | Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fayetteville and Jonesboro, AR |  | Nov 19 |
 | Baptist Memorial Health Care | [Therapist-Respiratory Registered PRN](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-respiratory-registered-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | West Memphis and Jonesboro, AR |  | Nov 12 |
+| University of Arkansas for Medical Sciences | [Respiratory Therapist - Day Shift - 10K Sign-on Bonus](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/respiratory-therapist-day-shift-10k-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Little Rock, AR |  | Oct 26 |
 
 ## Surgical technologists
 
-**43 open in Arkansas. Updated Dec 29, 2026.** The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/arkansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**44 open in Arkansas. Updated Dec 30, 2026.** The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/arkansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Advantis Medical | [Travel Surgical Tech - Mountain Home, AR](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-mountain-home-ar?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mountain Home, AR | $2028/wk | Dec 29 |
+| LifePoint Health | [Surgical Technician](https://carejobs.now/jobs/lifepoint-health/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hot Springs, AR |  | Dec 29 |
 | LifePoint Health | [Surgical Technician, Certified](https://carejobs.now/jobs/lifepoint-health/surgical-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hot Springs, AR |  | Dec 28 |
-| LifePoint Health | [Surgical Technician](https://carejobs.now/jobs/lifepoint-health/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hot Springs, AR |  | Dec 28 |
 | Mississippi County Hospital System | [OR Tech](https://carejobs.now/jobs/mississippi-county-hospital-system/or-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Blytheville, AR |  | Dec 28 |
 | Baptist Health (Arkansas) | [OR Tech II](https://carejobs.now/jobs/baptist-health-arkansas/or-tech-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Magnolia, AR |  | Dec 28 |
 | Mercy | [Surgical Technologist - General Surgery](https://carejobs.now/jobs/mercy/surgical-technologist-general-surgery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Smith, AR |  | Dec 28 |
@@ -83,12 +84,11 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (80), [Surgical techn
 | Mercy | [Surgical Technologist - Main OR (Evenings) - Mercy Hospital NWA](https://carejobs.now/jobs/mercy/surgical-technologist-main-or-evenings-mercy-hospital-nwa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rogers, AR |  | Dec 10 |
 | Baptist Memorial Health Care | [Technologist-Surgical I](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-surgical-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jonesboro and Paragould, AR |  | Dec 4 |
 | Unity Health | [Surgical Tech Certified 645-1715 4 10's plus Call](https://carejobs.now/jobs/unity-health/surgical-tech-certified-645-1715-4-10-s-plus-call?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Arkansas |  | Nov 25 |
-| Unity Health | [Surgical Tech Certified PRN Days 10s 645-1715 + Weekend Call](https://carejobs.now/jobs/unity-health/surgical-tech-certified-prn-days-10s-645-1715-weekend-call?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Searcy, AR |  | Nov 25 |
+| Unity Health | [Surgical Tech Certified PRN Days 10s 645-1715 + Weekend Call](https://carejobs.now/jobs/unity-health/surgical-tech-certified-prn-days-10s-645-1715-weekend-call?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Arkansas |  | Nov 25 |
 | Advantis Medical | [Travel Surgical Tech - Bentonville, AR](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-bentonville-ar?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bentonville, AR | $1214/wk | Nov 18 |
 | University of Arkansas for Medical Sciences | [Surgical Technician -TOSH - Sign-on Bonus](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/surgical-technician-tosh-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Little Rock, AR |  | Nov 13 |
 | Baptist Memorial Health Care | [Technologist-Surgical II](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-surgical-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jonesboro, AR |  | Nov 13 |
 | Advantis Medical | [Travel Certified Surgical Tech - Springdale, AR](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-springdale-ar?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springdale, AR | $1953/wk | Nov 6 |
-| Advantis Medical | [Travel Certified Surgical Tech - Fayetteville, AR](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-fayetteville-ar?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fayetteville, AR | $1214/wk | Nov 6 |
 | OrthoArkansas | [Surgical Technologist](https://carejobs.now/jobs/orthoarkansas/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Little Rock, AR |  | Nov 5 |
 | Conway Regional Health System | [Surgical Technologist](https://carejobs.now/jobs/conway-regional-health-system/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Conway, AR |  | Nov 4 |
 | Baxter Health | [Certified Surgical Technologist - Surgery](https://carejobs.now/jobs/baxter-health/certified-surgical-technologist-surgery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mountain Home, AR |  | Nov 4 |
@@ -107,18 +107,17 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (80), [Surgical techn
 
 ## Sterile processing technicians
 
-**10 open in Arkansas. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/arkansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**9 open in Arkansas. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/arkansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Mercy | [Sterile Processing Instrument Technician](https://carejobs.now/jobs/mercy/sterile-processing-instrument-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rogers, AR |  | Dec 28 |
+| Mercy | [Sterile Processing Instrument Lead](https://carejobs.now/jobs/mercy/sterile-processing-instrument-lead?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rogers, AR |  | Dec 29 |
 | Jefferson Regional | [Sterile Processing Tech - Evening Shift-FT](https://carejobs.now/jobs/jefferson-regional/sterile-processing-tech-evening-shift-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Arkansas |  | Dec 10 |
 | Baptist Memorial Health Care | [Technician-Central Sterile Supply](https://carejobs.now/jobs/baptist-memorial-health-care/technician-central-sterile-supply?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jonesboro, AR |  | Dec 10 |
-| Mercy | [Instrument Technician II](https://carejobs.now/jobs/mercy/instrument-technician-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rogers, AR |  | Dec 9 |
 | University of Arkansas for Medical Sciences | [Instrument Technician I - Freeway Medical Endoscopy Clinic](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/instrument-technician-i-freeway-medical-endoscopy-clinic?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Little Rock, AR |  | Dec 9 |
 | Mercy | [Sterile Processing Instrumentation Technician II (Non-Exempt)](https://carejobs.now/jobs/mercy/sterile-processing-instrumentation-technician-ii-non-exempt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rogers, AR |  | Nov 30 |
 | Conway Regional Health System | [Central Sterile Technician](https://carejobs.now/jobs/conway-regional-health-system/central-sterile-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Conway, AR |  | Nov 18 |
+| Baptist Health (Arkansas) | [Team Leader Central Sterile](https://carejobs.now/jobs/baptist-health-arkansas/team-leader-central-sterile?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Little Rock, AR |  | Nov 13 |
 | University of Arkansas for Medical Sciences | [Instrument Technician I](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/instrument-technician-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Little Rock, AR |  | Oct 19 |
-| Saint Bernards Medical Center | [SPD TECHNICIAN](https://carejobs.now/jobs/saint-bernards-medical-center/spd-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jonesboro, AR |  | Oct 8 |
 | Arkansas Children's | [Central Sterile Technician II](https://carejobs.now/jobs/arkansas-childrens/central-sterile-technician-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Little Rock, AR | $17.20-$21.50 per hour | Sep 8 |
 

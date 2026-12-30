@@ -1,33 +1,33 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Montana (2027)"
-description: "75 open respiratory therapist and surgical tech jobs in Montana, at Benefis Health System, Bozeman Health, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "74 open respiratory therapist and surgical tech jobs in Montana, at Benefis Health System, Bozeman Health, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Montana (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Bozeman](../cities/bozeman-mt.md) (15), [Missoula](../cities/missoula-mt.md) (8), [Great Falls](../cities/great-falls-mt.md) (7), [Billings](../cities/billings-mt.md) (6), [Plains](../cities/plains-mt.md) (5)
+By city: [Bozeman](../cities/bozeman-mt.md) (15), [Great Falls](../cities/great-falls-mt.md) (7), [Missoula](../cities/missoula-mt.md) (7), [Billings](../cities/billings-mt.md) (6), [Plains](../cities/plains-mt.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (50), [Surgical technologists](#surgical-technologists) (19), [Sterile processing technicians](#sterile-processing-technicians) (6)
+Jump to: [Respiratory therapists](#respiratory-therapists) (50), [Surgical technologists](#surgical-technologists) (19), [Sterile processing technicians](#sterile-processing-technicians) (5)
 
 ## Respiratory therapists
 
-**50 open in Montana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $33.14 and $52.50, with $40.31 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/montana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**50 open in Montana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $33.14 and $52.50, with $40.31 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/montana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Providence | [Respiratory Care Practitioner](https://carejobs.now/jobs/providence/respiratory-care-practitioner?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Missoula, MT | $31.58-$73.44/hr | Dec 28 |
+| Providence | [Respiratory Care Practitioner](https://carejobs.now/jobs/providence/respiratory-care-practitioner?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Missoula, MT | $31.58-$73.44/hr | Dec 30 |
+| Ventura MedStaff | [Travel Respiratory Therapist - Billings, MT](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-billings-mt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Billings, MT | $2239/wk | Dec 30 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Bozeman, MT - $2689 Est. Wkly - Bozeman, MT](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-bozeman-mt-2689-est-wkly-bozeman-mt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bozeman, MT | $2689.8/wk | Dec 24 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Bozeman, MT](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-bozeman-mt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bozeman, MT | $2751/wk | Dec 24 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Bozeman, MT](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-bozeman-mt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bozeman, MT | $2925/wk | Dec 23 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Bozeman, MT](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-bozeman-mt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bozeman, MT | $2797/wk | Dec 23 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Bozeman, MT](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-bozeman-mt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bozeman, MT | $2865.96/wk | Dec 23 |
-| Ventura MedStaff | [Travel Respiratory Therapist - Billings, MT](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-billings-mt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Billings, MT | $2239/wk | Dec 22 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Kalispell, MT](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-kalispell-mt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kalispell, MT | $2252/wk | Dec 22 |
 | LifePoint Health | [Respiratory Therapist (RT) PRN](https://carejobs.now/jobs/lifepoint-health/respiratory-therapist-rt-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Missoula, MT |  | Dec 21 |
 | Intermountain Health | [Registered Respiratory Therapist PRN](https://carejobs.now/jobs/intermountain-health/registered-respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Butte, MT | $29.72-$54.93/hr | Dec 21 |
@@ -64,13 +64,13 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (50), [Surgical techn
 
 ## Surgical technologists
 
-**19 open in Montana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $23.08 and $32.04, with $27.94 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/montana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**19 open in Montana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.08 and $32.04, with $27.94 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/montana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | LifePoint Health | [Surgical Technician, Certified](https://carejobs.now/jobs/lifepoint-health/surgical-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Missoula, MT |  | Dec 28 |
 | ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Bozeman, MT - $2379 Est. Wkly - Bozeman, MT](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-bozeman-mt-2379-est-wkly-bozeman-mt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bozeman, MT | $2379/wk | Dec 23 |
-| Advantis Medical | [Travel Surgical Tech - Bozeman, MT](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-bozeman-mt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bozeman, MT | $2,144-$2,377/wk | Dec 22 |
+| Advantis Medical | [Travel Surgical Tech - Bozeman, MT](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-bozeman-mt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bozeman, MT | $2377/wk | Dec 22 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Bozeman, MT](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-bozeman-mt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bozeman, MT | $2,185-$2,445/wk | Dec 22 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Billings, MT](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-billings-mt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Billings, MT | $1974/wk | Dec 22 |
 | TRS Healthcare | [Travel Certified Surgical Tech - OR - General Surgery - Bozeman, MT](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-general-surgery-bozeman-mt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bozeman, MT | $2123.64/wk | Dec 22 |
@@ -89,11 +89,10 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (50), [Surgical techn
 
 ## Sterile processing technicians
 
-**6 open in Montana. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/montana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**5 open in Montana. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/montana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Providence | [Sterile Processing Technician](https://carejobs.now/jobs/providence/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Missoula, MT | $17.03-$36.58/hr | Dec 28 |
 | Benefis Health System | [Sterile Processing Technician (Registry)](https://carejobs.now/jobs/benefis-health-system/sterile-processing-technician-registry?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Great Falls, MT | $18.64/hourly | Dec 21 |
 | Bozeman Health | [Sterile Processing Tech- UnCertified (FT- 1.0 FTE, Evening Shift)](https://carejobs.now/jobs/bozeman-health/sterile-processing-tech-uncertified-ft-1-0-fte-evening-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bozeman, MT |  | Dec 7 |
 | Bozeman Health | [Sterile Processing Tech- UnCertified (FT- 1.0 FTE, Night Shift)](https://carejobs.now/jobs/bozeman-health/sterile-processing-tech-uncertified-ft-1-0-fte-night-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bozeman, MT |  | Dec 7 |

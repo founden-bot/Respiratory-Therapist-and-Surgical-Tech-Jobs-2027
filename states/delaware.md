@@ -7,7 +7,7 @@ description: "20 open respiratory therapist and surgical tech jobs in Delaware, 
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (12), [Surgical techn
 
 ## Respiratory therapists
 
-**12 open in Delaware. Updated Dec 29, 2026.** The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/delaware?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**12 open in Delaware. Updated Dec 30, 2026.** The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/delaware?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -35,12 +35,12 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (12), [Surgical techn
 
 ## Surgical technologists
 
-**8 open in Delaware. Updated Dec 29, 2026.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/delaware?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**8 open in Delaware. Updated Dec 30, 2026.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/delaware?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Trinity Health | [Travel Surgical Technologist, CST](https://carejobs.now/jobs/trinity-health/travel-surgical-technologist-cst?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilmington, DE | $50-$55/hr | Dec 29 |
 | ChristianaCare | [Surgical Technologist II - Newark - Full-Time](https://carejobs.now/jobs/christianacare/surgical-technologist-ii-newark-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newark, DE | $27.86 - $41.78/hour | Dec 22 |
-| Trinity Health | [Travel Surgical Technologist, CST](https://carejobs.now/jobs/trinity-health/travel-surgical-technologist-cst?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilmington, DE | $50-$55/hr | Dec 14 |
 | Nemours Children's Health | [Surgical Technologist Lead](https://carejobs.now/jobs/nemours/surgical-technologist-lead?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilmington, DE |  | Dec 10 |
 | ChristianaCare | [Surgical Technologist II - Labor and Delivery - OB - Overnight](https://carejobs.now/jobs/christianacare/surgical-technologist-ii-labor-and-delivery-ob-overnight?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newark, DE | $27.86 - $41.78/hour | Dec 9 |
 | ChristianaCare | [Surgical Technologist I - Newark - Full-Time](https://carejobs.now/jobs/christianacare/surgical-technologist-i-newark-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newark, DE | $26.03 - $39.05/hour | Dec 7 |

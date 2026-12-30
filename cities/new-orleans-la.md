@@ -1,13 +1,13 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in New Orleans, LA (2027)"
-description: "13 open respiratory therapist and surgical tech jobs in New Orleans, Louisiana, with the pay each posting states. Updated every day."
+description: "12 open respiratory therapist and surgical tech jobs in New Orleans, Louisiana, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in New Orleans, LA (2027)
 
-**13 open respiratory therapist and surgical tech jobs in New Orleans, LA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Louisiana: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**12 open respiratory therapist and surgical tech jobs in New Orleans, LA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Louisiana: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Louisiana](../states/louisiana.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -25,4 +25,3 @@ description: "13 open respiratory therapist and surgical tech jobs in New Orlean
 | LCMC Health | [Respiratory Therapist Registered FT Days](https://carejobs.now/jobs/lcmc-health/respiratory-therapist-registered-ft-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 23 |
 | Ochsner Health | [Surgical Technician - Elmwood Orthopedic Hospital - F/T, NO Call, NO Weekends, NO Holidays](https://carejobs.now/jobs/ochsner-health/surgical-technician-elmwood-orthopedic-hospital-f-t-no-call-no-weekends-no-holidays?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 22 |
 | LCMC Health | [Certified Surgical Technologist - FT Days](https://carejobs.now/jobs/lcmc-health/certified-surgical-technologist-ft-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 10 |
-| Kalesta Healthcare Group | [Respiratory Therapist (Relocation to Madras, Oregon)](https://carejobs.now/jobs/kalesta-healthcare-group/respiratory-therapist-relocation-to-madras-oregon?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $65/hr | Oct 16 |

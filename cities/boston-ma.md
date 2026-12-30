@@ -5,9 +5,9 @@ description: "25 open respiratory therapist and surgical tech jobs in Boston, Ma
 
 # Respiratory Therapist and Surgical Tech Jobs in Boston, MA (2027)
 
-**25 open respiratory therapist and surgical tech jobs in Boston, MA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Massachusetts: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/massachusetts?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/massachusetts?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/massachusetts?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**25 open respiratory therapist and surgical tech jobs in Boston, MA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Massachusetts: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/massachusetts?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/massachusetts?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/massachusetts?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Massachusetts](../states/massachusetts.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -15,7 +15,7 @@ description: "25 open respiratory therapist and surgical tech jobs in Boston, Ma
 |---|---|---|---|
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Boston, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-boston-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,082-$2,883/wk | Dec 28 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Boston, MA](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-boston-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,444-$2,556/wk | Dec 28 |
-| Advantis Medical | [Travel Certified Surgical Tech - Boston, MA](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-boston-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,506-$2,262/wk | Dec 25 |
+| Advantis Medical | [Travel Certified Surgical Tech - Boston, MA](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-boston-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,901-$2,262/wk | Dec 25 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Boston, MA](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-boston-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,168-$2,819/wk | Dec 24 |
 | TRS Healthcare | [Travel Surgical Tech - OR - Operating Room - Boston, MA](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-operating-room-boston-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1801.8/wk | Dec 24 |
 | Mass General Brigham | [Operating Room Surgical Technologist BWH](https://carejobs.now/jobs/mass-general-brigham/operating-room-surgical-technologist-bwh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $35 - $42.83/Hourly | Dec 23 |

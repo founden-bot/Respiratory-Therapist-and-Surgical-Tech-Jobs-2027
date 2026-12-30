@@ -1,23 +1,23 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Idaho (2027)"
-description: "50 open respiratory therapist and surgical tech jobs in Idaho, at Trinity Health, Cross Country Healthcare, ScionHealth and others, with the pay each posting states. Updated every day."
+description: "56 open respiratory therapist and surgical tech jobs in Idaho, at Trinity Health, Cross Country Healthcare, ScionHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Idaho (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Boise](../cities/boise-id.md) (13), [Lewiston](../cities/lewiston-id.md) (6)
+By city: [Boise](../cities/boise-id.md) (16), [Lewiston](../cities/lewiston-id.md) (6)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (29), [Surgical technologists](#surgical-technologists) (21)
+Jump to: [Respiratory therapists](#respiratory-therapists) (29), [Surgical technologists](#surgical-technologists) (22), [Sterile processing technicians](#sterile-processing-technicians) (5)
 
 ## Respiratory therapists
 
-**29 open in Idaho. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $42.03 and $60.25, with $51.16 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/idaho?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**29 open in Idaho. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $42.03 and $60.25, with $51.16 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/idaho?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -48,10 +48,11 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (29), [Surgical techn
 
 ## Surgical technologists
 
-**21 open in Idaho. Updated Dec 29, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/idaho?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**22 open in Idaho. Updated Dec 30, 2026.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/idaho?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Kootenai Health | [Certified Surgical Technologist II](https://carejobs.now/jobs/kootenai-health/certified-surgical-technologist-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Coeur d'Alene, ID |  | Dec 29 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Nampa, ID](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-nampa-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nampa, ID | $1730/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Ketchum, ID](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-ketchum-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum, ID | $2173/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Tech - Ketchum, ID](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-tech-ketchum-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum, ID | $1324/wk | Dec 20 |
@@ -67,4 +68,16 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (29), [Surgical techn
 | Kootenai Health | [Certified Surgical Technologist III](https://carejobs.now/jobs/kootenai-health/certified-surgical-technologist-iii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Coeur d'Alene, ID |  | Sep 21 |
 | ScionHealth | [Certified Surgical Technologist, PRN](https://carejobs.now/jobs/scionhealth/certified-surgical-technologist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lewiston, ID |  | Sep 19 |
 | Ardent Health | [Surgical Technologist / CVOR](https://carejobs.now/jobs/ardent-health/surgical-technologist-cvor?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pocatello, ID |  | Sep 11 |
+
+## Sterile processing technicians
+
+**5 open in Idaho. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/idaho?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+
+| Employer | Job | Where | Pay in the posting | Posted on |
+|---|---|---|---|---|
+| Kootenai Health | [Sterile Processing Tech I](https://carejobs.now/jobs/kootenai-health/sterile-processing-tech-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Coeur d'Alene, ID |  | Dec 29 |
+| Trinity Health | [Experienced Central Processing Lab Tech - part time evenings (Boise)](https://carejobs.now/jobs/trinity-health/experienced-central-processing-lab-tech-part-time-evenings-boise?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Dec 7 |
+| Kootenai Health | [Sterile Processing Tech II](https://carejobs.now/jobs/kootenai-health/sterile-processing-tech-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Coeur d'Alene, ID |  | Nov 30 |
+| Trinity Health | [Lead, Sterile Processing Tech Full time Days](https://carejobs.now/jobs/trinity-health/lead-sterile-processing-tech-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Nov 2 |
+| Trinity Health | [Sterile Processing Tech - Part Time](https://carejobs.now/jobs/trinity-health/sterile-processing-tech-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Jul 23 |
 

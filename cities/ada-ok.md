@@ -5,9 +5,9 @@ description: "5 open respiratory therapist and surgical tech jobs in Ada, Oklaho
 
 # Respiratory Therapist and Surgical Tech Jobs in Ada, OK (2027)
 
-**5 open respiratory therapist and surgical tech jobs in Ada, OK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Oklahoma: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/oklahoma?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/oklahoma?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/oklahoma?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**5 open respiratory therapist and surgical tech jobs in Ada, OK, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Oklahoma: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/oklahoma?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/oklahoma?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/oklahoma?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Oklahoma](../states/oklahoma.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -15,6 +15,6 @@ description: "5 open respiratory therapist and surgical tech jobs in Ada, Oklaho
 |---|---|---|---|
 | Mercy | [Registered Respiratory Therapist - $20K sign on bonus](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-20k-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Sep 15 |
 | Mercy | [Respiratory Therapist - GIG/Flex/Per Diem/PRN - Ada, OK and Surrounding Communities](https://carejobs.now/jobs/mercy/respiratory-therapist-gig-flex-per-diem-prn-ada-ok-and-surrounding-communities?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $35/hr | Jul 14 |
+| ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Ada, OK - $1700 Est. Wkly - Ada, OK](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-ada-ok-1700-est-wkly-ada-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1700.8/wk | Dec 30 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Ada, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-ada-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1827/wk | Dec 17 |
 | Mercy | [Instrument Tech I - Full time](https://carejobs.now/jobs/mercy/instrument-tech-i-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 17 |
-| Ventura MedStaff | [Travel Respiratory Therapist - Ada, OK](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-ada-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,709-$1,907/wk | Nov 27 |

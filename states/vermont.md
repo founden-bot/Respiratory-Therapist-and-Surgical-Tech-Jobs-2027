@@ -1,23 +1,23 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Vermont (2027)"
-description: "53 open respiratory therapist and surgical tech jobs in Vermont, at Cross Country Healthcare, Advantis Medical, ARMStaffing and others, with the pay each posting states. Updated every day."
+description: "56 open respiratory therapist and surgical tech jobs in Vermont, at Advantis Medical, Cross Country Healthcare, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Vermont (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Springfield](../cities/springfield-vt.md) (8), [Rutland](../cities/rutland-vt.md) (7), [Burlington](../cities/burlington-vt.md) (6), [St. Johnsbury](../cities/st-johnsbury-vt.md) (6)
+By city: [Springfield](../cities/springfield-vt.md) (8), [Rutland](../cities/rutland-vt.md) (7), [St. Johnsbury](../cities/st-johnsbury-vt.md) (6), [Burlington](../cities/burlington-vt.md) (5), [Morrisville](../cities/morrisville-vt.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (36), [Surgical technologists](#surgical-technologists) (17)
+Jump to: [Respiratory therapists](#respiratory-therapists) (36), [Surgical technologists](#surgical-technologists) (20)
 
 ## Respiratory therapists
 
-**36 open in Vermont. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $36.63 and $39.88, with $39.50 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/vermont?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**36 open in Vermont. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $36.63 and $39.88, with $39.50 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/vermont?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -55,24 +55,26 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (36), [Surgical techn
 
 ## Surgical technologists
 
-**17 open in Vermont. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $27.00 and $30.71, with $28.52 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/surgical-technologist/vermont?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**20 open in Vermont. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $28.52 and $30.71, with $29.00 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/vermont?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ARMStaffing | [Travel Surgical Services OR Tech - Surgical Tech - Morrisville, VT - $1848 Est. Wkly - Morrisville, VT](https://carejobs.now/jobs/armstaffing/travel-surgical-services-or-tech-surgical-tech-morrisville-vt-1848-est-wkly-morrisville-vt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Morrisville, VT | $1848.8/wk | Dec 30 |
+| Advantis Medical | [Travel Surgical Tech - Morristown, VT](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-morristown-vt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Morristown, VT | $1829/wk | Dec 29 |
+| Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Morrisville, VT](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-morrisville-vt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Morrisville, VT | $2043/wk | Dec 29 |
+| Springfield Hospital | [Surgical Technologist (Surgical Services) - Per Diem](https://carejobs.now/jobs/springfield-hospital/surgical-technologist-surgical-services-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, VT | $26-$32/hr | Dec 29 |
+| Springfield Hospital | [Surgical Technologist (Surgical Services) - FT/64](https://carejobs.now/jobs/springfield-hospital/surgical-technologist-surgical-services-ft-64?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, VT | $26-$32/hr | Dec 29 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Tech - Burlington, VT](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-tech-burlington-vt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Burlington, VT | $1926/wk | Dec 28 |
 | Advantis Medical | [Travel Surgical Tech - Berlin, VT](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-berlin-vt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Berlin, VT | $2375/wk | Dec 24 |
 | ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Springfield, VT - $2252 Est. Wkly - Springfield, VT](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-springfield-vt-2252-est-wkly-springfield-vt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, VT | $2252/wk | Dec 24 |
 | Advantis Medical | [Travel Certified Surgical Tech - Springfield, VT](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-springfield-vt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, VT | $1791/wk | Dec 23 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Springfield, VT](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-springfield-vt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, VT | $2248/wk | Dec 23 |
 | TRS Healthcare | [Travel Certified Surgical Tech - OR - Operating Room - Springfield, VT](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-operating-room-springfield-vt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, VT | $2071.02/wk | Dec 23 |
-| Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Burlington, VT](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-burlington-vt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Burlington, VT | $2512/wk | Dec 21 |
-| Springfield Hospital | [Surgical Technologist (Surgical Services) - FT/64](https://carejobs.now/jobs/springfield-hospital/surgical-technologist-surgical-services-ft-64?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, VT | $24-$30/hr | Nov 6 |
 | Copley Hospital | [Surgical Technologist](https://carejobs.now/jobs/copley-hospital/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Morrisville, VT | $28-33/hour | Oct 19 |
 | Central Vermont Medical Center | [Surgical Technologist - Operating Room](https://carejobs.now/jobs/central-vermont-medical-center/surgical-technologist-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Berlin, VT | $25.81 - $39.85/hour | Oct 7 |
 | Porter Medical Center | [Surgical Technician](https://carejobs.now/jobs/porter-medical-center/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Middlebury, VT | $22.94 - $34.09/hour | Sep 24 |
-| Brattleboro Memorial Hospital | [Surgical Technologist](https://carejobs.now/jobs/brattleboro-memorial-hospital/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Brattleboro, VT | $25-$36.42/hr | Sep 22 |
+| Brattleboro Memorial Hospital | [Surgical Technologist / Full Time / Brattleboro Memorial Hospital](https://carejobs.now/jobs/brattleboro-memorial-hospital/surgical-technologist-full-time-brattleboro-memorial-hospital?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Brattleboro, VT | $25-$36.42/hr | Sep 22 |
 | Gifford Health Care | [Surgical Technologist](https://carejobs.now/jobs/gifford-health-care/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Randolph, VT | $20.89-$31.33/hr | Aug 10 |
-| Springfield Hospital | [Surgical Technologist (Surgical Services) - Per Diem](https://carejobs.now/jobs/springfield-hospital/surgical-technologist-surgical-services-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, VT | $24-$30/hr | Aug 3 |
 | Porter Medical Center | [Surgical Tech](https://carejobs.now/jobs/porter-medical-center/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Middlebury, VT | $22.94 - $34.09/hour | Jun 2 |
 | Mt. Ascutney Hospital and Health Center | [Surgical Technologist](https://carejobs.now/jobs/mt-ascutney-hospital-and-health-center/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Windsor, VT |  | Apr 29 |
 | Rutland Regional Medical Center | [OR Surgical Technician](https://carejobs.now/jobs/rutland-regional-medical-center/or-surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rutland, VT | $26.57-$38.71/hr | Sep 25, 2025 |

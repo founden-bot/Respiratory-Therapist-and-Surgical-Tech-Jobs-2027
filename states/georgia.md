@@ -1,29 +1,36 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Georgia (2027)"
-description: "406 open respiratory therapist and surgical tech jobs in Georgia, at Piedmont Healthcare, Wellstar Health System, Emory Healthcare and others, with the pay each posting states. Updated every day."
+description: "413 open respiratory therapist and surgical tech jobs in Georgia, at Wellstar Health System, Emory Healthcare, AdventHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Georgia (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Atlanta](../cities/atlanta-ga.md) (28), [Marietta](../cities/marietta-ga.md) (8), [Augusta](../cities/augusta-ga.md) (7), [Decatur](../cities/decatur-ga.md) (7), [Austell](../cities/austell-ga.md) (6), [Statesboro](../cities/statesboro-ga.md) (6), [Gainesville](../cities/gainesville-ga.md) (5), [Rome](../cities/rome-ga.md) (5)
+By city: [Atlanta](../cities/atlanta-ga.md) (27), [Austell](../cities/austell-ga.md) (8), [Augusta](../cities/augusta-ga.md) (7), [Decatur](../cities/decatur-ga.md) (7), [Marietta](../cities/marietta-ga.md) (7), [Rome](../cities/rome-ga.md) (6), [Statesboro](../cities/statesboro-ga.md) (6)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (230), [Surgical technologists](#surgical-technologists) (131), [Sterile processing technicians](#sterile-processing-technicians) (45)
+Jump to: [Respiratory therapists](#respiratory-therapists) (235), [Surgical technologists](#surgical-technologists) (131), [Sterile processing technicians](#sterile-processing-technicians) (47)
 
 ## Respiratory therapists
 
-**230 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.00 and $40.15, with $37.50 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/georgia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**235 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.00 and $40.74, with $37.50 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/georgia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Upson Regional Medical Center | [Registered Respiratory Therapist](https://carejobs.now/jobs/upson-regional-medical-center/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Thomaston, GA |  | Sep 26, 2025 |
+| ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Cumming, GA - $1749 Est. Wkly - Cumming, GA](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-cumming-ga-1749-est-wkly-cumming-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cumming, GA | $1749.8/wk | Dec 30 |
+| Wellstar Health System | [Respiratory Therapist (RRT) Non-NICU, FT Nights](https://carejobs.now/jobs/wellstar-health-system/respiratory-therapist-rrt-non-nicu-ft-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Marietta, GA |  | Dec 30 |
+| AdventHealth | [Registered Respiratory Therapist 1](https://carejobs.now/jobs/adventhealth/registered-respiratory-therapist-1?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rome, GA | $25.17 - $46.81/hour | Dec 29 |
+| Northeast Georgia Health System | [Respiratory Therapist RRT - PRN - Days](https://carejobs.now/jobs/northeast-georgia-health-system/respiratory-therapist-rrt-prn-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Braselton, GA |  | Dec 29 |
+| Northeast Georgia Health System | [Respiratory Therapist RRT - PRN - Nights](https://carejobs.now/jobs/northeast-georgia-health-system/respiratory-therapist-rrt-prn-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Braselton, GA |  | Dec 29 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Augusta, GA](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-augusta-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Augusta, GA | $1541/wk | Dec 29 |
+| Ventura MedStaff | [Travel Respiratory Therapist - Macon, GA](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-macon-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Macon, GA | $1843/wk | Dec 29 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Marietta, GA](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-marietta-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Marietta, GA | $1618/wk | Dec 29 |
+| Wellstar Health System | [Respiratory Therapist II (RRT) Non-NICU](https://carejobs.now/jobs/wellstar-health-system/respiratory-therapist-ii-rrt-non-nicu?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Marietta, GA |  | Dec 29 |
 | Phoebe Putney Health System | [RRT or CRT Day Shift, PSMC - Americus, GA](https://carejobs.now/jobs/phoebe-putney-health-system/rrt-or-crt-day-shift-psmc-americus-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Americus, GA |  | Dec 28 |
 | AdventHealth | [Registered Respiratory Therapist](https://carejobs.now/jobs/adventhealth/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rome, GA | $26.33-$61.10/hr | Dec 24 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Austell, GA](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-austell-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Austell, GA | $1740/wk | Dec 23 |
@@ -40,7 +47,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (230), [Surgical tech
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Augusta, GA](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-augusta-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Augusta, GA | $1596.6/wk | Dec 21 |
 | Shepherd Center | [Respiratory Therapist- Weeknights](https://carejobs.now/jobs/shepherd-center/respiratory-therapist-weeknights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta, GA |  | Dec 21 |
 | Wellstar Health System | [Respiratory Therapist II (RRT) KHC](https://carejobs.now/jobs/wellstar-health-system/respiratory-therapist-ii-rrt-khc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Marietta, GA |  | Dec 18 |
-| Wellstar Health System | [Respiratory Therapist II (RRT) Non-NICU KHC FT Nights](https://carejobs.now/jobs/wellstar-health-system/respiratory-therapist-ii-rrt-non-nicu-khc-ft-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Marietta, GA |  | Dec 18 |
 | Emory Healthcare | [Respiratory Care Practitioner / PRN](https://carejobs.now/jobs/emory-healthcare/respiratory-care-practitioner-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Johns Creek and Decatur, GA |  | Dec 17 |
 | Select Medical | [Respiratory Therapist - PRN Days](https://carejobs.now/jobs/select-medical/respiratory-therapist-prn-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Augusta, GA |  | Dec 17 |
 | Piedmont Healthcare | [Registered Respiratory Therapist](https://carejobs.now/jobs/piedmont-healthcare/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fayetteville and Jasper, GA |  | Dec 17 |
@@ -49,26 +55,23 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (230), [Surgical tech
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Atlanta, GA - $1627 Est. Wkly - Atlanta, GA](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-atlanta-ga-1627-est-wkly-atlanta-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta, GA | $1627.87/wk | Dec 16 |
 | Select Medical | [Respiratory Therapist / Days](https://carejobs.now/jobs/select-medical/respiratory-therapist-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta, GA |  | Dec 16 |
 | Select Medical | [Respiratory Therapist PRN](https://carejobs.now/jobs/select-medical/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Savannah, GA |  | Dec 16 |
-| ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Lawrenceville, GA - $1630 Est. Wkly - Lawrenceville, GA](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-lawrenceville-ga-1630-est-wkly?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lawrenceville, GA | $1630.8/wk | Dec 16 |
-| Wellstar Health System | [Respiratory Therapist II (Non-NICU), FT Nights - Windy Hill Hospital](https://carejobs.now/jobs/wellstar-health-system/respiratory-therapist-ii-non-nicu-ft-nights-windy-hill-hospital?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Marietta, GA |  | Dec 16 |
 | Advantis Medical | [Travel NICU Respiratory Therapist - Athens, GA](https://carejobs.now/jobs/advantis-medical/travel-nicu-respiratory-therapist-athens-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Athens, GA | $1893/wk | Dec 15 |
 | Rotech Healthcare | [Respiratory Therapist](https://carejobs.now/jobs/rotech-healthcare/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Duluth and Douglas, GA |  | Dec 15 |
 | Emory Healthcare | [Respiratory Care Practitioner](https://carejobs.now/jobs/emory-healthcare/respiratory-care-practitioner?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lithonia, Decatur and 1 more, GA |  | Dec 15 |
-| Ventura MedStaff | [Travel Respiratory Therapist - Albany, GA](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-albany-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Albany, GA | $2437/wk | Dec 15 |
 | Prime Healthcare | [Registered Respiratory Therapist II](https://carejobs.now/jobs/prime-healthcare/registered-respiratory-therapist-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Riverdale, GA |  | Dec 12 |
 | Respire Homecare Services | [Respiratory Therapist - Home Care](https://carejobs.now/jobs/respire-homecare-services/respiratory-therapist-home-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta, GA | $35-$40/hr | Dec 11 |
 | Houston Healthcare | [Respiratory Care Professional- PRN](https://carejobs.now/jobs/houston-healthcare/respiratory-care-professional-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Warner Robins, GA |  | Dec 10 |
 | Northside Hospital | [Registered Respiratory Therapist](https://carejobs.now/jobs/northside-hospital/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lawrenceville, Canton and 3 more, GA |  | Dec 9 |
-| Northside Hospital | [Clinical Specialist Respiratory Care](https://carejobs.now/jobs/northside-hospital/clinical-specialist-respiratory-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta, GA |  | Dec 8 |
-| Piedmont Healthcare | [Registered Respiratory Therapist-NICU, Nights](https://carejobs.now/jobs/piedmont-healthcare/registered-respiratory-therapist-nicu-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Monroe and Fayetteville, GA |  | Dec 8 |
-| Piedmont Healthcare | [Registered Respiratory Therapist - NICU, PRN Nights](https://carejobs.now/jobs/piedmont-healthcare/registered-respiratory-therapist-nicu-prn-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Monroe, GA |  | Dec 8 |
 
 ## Surgical technologists
 
-**131 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $31.48 and $34.40, with $33.20 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/georgia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**131 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.48 and $34.40, with $33.20 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/georgia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Eye Health America | [Surgical Technician](https://carejobs.now/jobs/eye-health-america/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbus, GA |  | Dec 29 |
+| Wellstar Health System | [FT Certified Surgical Technologist 2](https://carejobs.now/jobs/wellstar-health-system/ft-certified-surgical-technologist-2?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hiram, GA |  | Dec 29 |
+| Wellstar Health System | [Surgical Technologist Sr. CERTIFIED -](https://carejobs.now/jobs/wellstar-health-system/surgical-technologist-sr-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Austell, GA |  | Dec 29 |
 | Archbold Medical Center | [Certified Surgical Technician II](https://carejobs.now/jobs/archbold-medical-center/certified-surgical-technician-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Thomasville, GA |  | Dec 28 |
 | Northeast Georgia Health System | [Surgical Technologist - Surg Tech - Full Time - 7:00 am - 5:30 pm](https://carejobs.now/jobs/northeast-georgia-health-system/surgical-technologist-surg-tech-full-time-7-00-am-5-30-pm?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gainesville, GA |  | Dec 28 |
 | TRS Healthcare | [Travel Surgical Tech - OR - Operating Room - Johns Creek, GA](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-operating-room-johns-creek-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Johns Creek, GA | $1375.5/wk | Dec 24 |
@@ -81,7 +84,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (230), [Surgical tech
 | AdventHealth | [OB Scrub Tech Nightshift](https://carejobs.now/jobs/adventhealth/ob-scrub-tech-nightshift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Calhoun, GA | $19.67 - $31.47/hour | Dec 22 |
 | Children's Healthcare of Atlanta | [Surgical Technologist (full-time)](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/surgical-technologist-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta, GA |  | Dec 22 |
 | CHS (Community Health Systems) | [Surgical Tech - $5000 Sign-on Bonus](https://carejobs.now/jobs/chs-community-health-systems/surgical-tech-5000-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Statesboro, GA |  | Dec 21 |
-| Wellstar Health System | [Surgical Technologist- WMCG- FT Evening](https://carejobs.now/jobs/wellstar-health-system/surgical-technologist-wmcg-ft-evening?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Augusta, GA |  | Dec 20 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Operating Room Open Heart - Atlanta, GA](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-operating-room-open-heart-atlanta-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta, GA | $2,010-$2,401/wk | Dec 18 |
 | Physician Directed Partners | [Surgical Technician](https://carejobs.now/jobs/physician-directed-partners/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cumming, GA |  | Dec 18 |
 | AdventHealth | [CVOR CST Contract $45/hr](https://carejobs.now/jobs/adventhealth/cvor-cst-contract-45-hr?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rome, GA | $45.50/hr | Dec 17 |
@@ -93,7 +95,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (230), [Surgical tech
 | Northeast Georgia Health System | [Certified Surgical Technologist - CST - OR - Full Time - 7:00 am - 5:30 pm](https://carejobs.now/jobs/northeast-georgia-health-system/certified-surgical-technologist-cst-or-full-time-7-00-am-5-30-pm?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Braselton and Gainesville, GA |  | Dec 16 |
 | Prime Healthcare | [Certified Surgical Technologist](https://carejobs.now/jobs/prime-healthcare/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Riverdale, GA |  | Dec 15 |
 | Piedmont Healthcare | [Surgical Tech II, OR, Days](https://carejobs.now/jobs/piedmont-healthcare/surgical-tech-ii-or-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Snellville, GA |  | Dec 15 |
-| Wellstar Health System | [Main Operating Room - Surgical Tech 3p-11p](https://carejobs.now/jobs/wellstar-health-system/main-operating-room-surgical-tech-3p-11p?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Marietta, GA |  | Dec 15 |
+| Advocate Health | [Certified Surgical Technologist - Work On Weekend](https://carejobs.now/jobs/advocate-health/certified-surgical-technologist-work-on-weekend?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Macon, GA | $26.55-$39.85/hr | Dec 14 |
 | Northside Hospital | [Surgical Tech, Center Pointe Outpatient Surgery Center](https://carejobs.now/jobs/northside-hospital/surgical-tech-center-pointe-outpatient-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta, GA |  | Dec 12 |
 | Northside Hospital | [Surgical Tech - OR (7a - 7p)](https://carejobs.now/jobs/northside-hospital/surgical-tech-or-7a-7p?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cumming, GA |  | Dec 12 |
 | Piedmont Healthcare | [Surg Tech - Outpatient Surgery](https://carejobs.now/jobs/piedmont-healthcare/surg-tech-outpatient-surgery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta, GA |  | Dec 12 |
@@ -107,22 +109,20 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (230), [Surgical tech
 | CHS (Community Health Systems) | [Certified Surgical Tech - PRN](https://carejobs.now/jobs/chs-community-health-systems/certified-surgical-tech-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Statesboro, GA |  | Dec 3 |
 | CommonSpirit Health | [Certified Surgical Technician](https://carejobs.now/jobs/commonspirit-health/certified-surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ringgold, GA | $22.51-$34.38/hr | Dec 3 |
 | The Hughston Clinic | [Surgical Technologist PRN](https://carejobs.now/jobs/the-hughston-clinic/surgical-technologist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbus, GA |  | Dec 1 |
-| Cross Country Healthcare | [Travel Operating Room Tech - Operating Room Open Heart - Savannah, GA](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-operating-room-open-heart-savannah-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Savannah, GA | $2341/wk | Nov 30 |
-| Northeast Georgia Health System | [Surgical Technician - Surg Tech - OR - Full Time - 7:00 am - 5:30 pm](https://carejobs.now/jobs/northeast-georgia-health-system/surgical-technician-surg-tech-or-full-time-7-00-am-5-30-pm?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gainesville, GA |  | Nov 30 |
 
 ## Sterile processing technicians
 
-**45 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $21.47 and $28.86, with $22.97 in the middle. The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/georgia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**47 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.77 and $27.10, with $22.97 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/georgia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Wellstar Health System | [PT Night Certified Sterile Processing Tech](https://carejobs.now/jobs/wellstar-health-system/pt-night-certified-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Augusta, GA |  | Dec 30 |
+| AdventHealth | [Certified Sterile Processing Technician](https://carejobs.now/jobs/adventhealth/certified-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Calhoun and Chatsworth, GA | $16.51-$27.65/hr | Dec 29 |
 | Archbold Medical Center | [Sterile Processing Tech I](https://carejobs.now/jobs/archbold-medical-center/sterile-processing-tech-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Thomasville, GA |  | Dec 28 |
-| Northeast Georgia Health System | [Certified Sterile Processing Technician - SPD Tech - Full Time - 3:00 pm - 11:30 pm](https://carejobs.now/jobs/northeast-georgia-health-system/certified-sterile-processing-technician-spd-tech-full-time-3-00-pm-11-30-pm?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Braselton, GA |  | Dec 22 |
+| Wellstar Health System | [Sterile Processing Tech 2 (Certified) 11pm-7:30am](https://carejobs.now/jobs/wellstar-health-system/sterile-processing-tech-2-certified-11pm-7-30am?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Austell, GA |  | Dec 23 |
 | Wellstar Health System | [FT Night Certified Sterile Processing Tech 2](https://carejobs.now/jobs/wellstar-health-system/ft-night-certified-sterile-processing-tech-2?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hiram, GA |  | Dec 22 |
-| Wellstar Health System | [Sterile Processing Tech 2 Certified](https://carejobs.now/jobs/wellstar-health-system/sterile-processing-tech-2-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Griffin, GA |  | Dec 17 |
 | Archbold Medical Center | [Sterile Processing Tech II](https://carejobs.now/jobs/archbold-medical-center/sterile-processing-tech-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Thomasville, GA |  | Dec 14 |
 | CHS (Community Health Systems) | [Sterile Processing Technician - PRN](https://carejobs.now/jobs/chs-community-health-systems/sterile-processing-technician-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Statesboro, GA |  | Dec 11 |
-| Wellstar Health System | [Sterile Processing Tech 2 Cert](https://carejobs.now/jobs/wellstar-health-system/sterile-processing-tech-2-cert?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Smyrna, GA |  | Dec 11 |
 | The Hughston Clinic | [Sterile Processing Technician Full Time](https://carejobs.now/jobs/the-hughston-clinic/sterile-processing-technician-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Valdosta, GA |  | Dec 9 |
 | Emory Healthcare | [Advanced Sterile Processing Technician](https://carejobs.now/jobs/emory-healthcare/advanced-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta and Decatur, GA | $22.97/Hr | Dec 9 |
 | AdventHealth | [Certified Sterile Processing Tech Contract $42/hr](https://carejobs.now/jobs/adventhealth/certified-sterile-processing-tech-contract-42-hr?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rome, GA | $42/hr | Dec 8 |
@@ -142,10 +142,9 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (230), [Surgical tech
 | Children's Healthcare of Atlanta | [Sterile Processing Technician (PRN)](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/sterile-processing-technician-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta, GA |  | Nov 3 |
 | Kaiser Permanente | [Technician II, Central Sterile Processing](https://carejobs.now/jobs/kaiser-permanente/technician-ii-central-sterile-processing?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta, GA | $25.19-$32.53/hr | Oct 31 |
 | AdventHealth | [Cert Sterile Processing Tech](https://carejobs.now/jobs/adventhealth/cert-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rome, GA | $16.51 - $26.42/hour | Oct 30 |
-| AdventHealth | [Cert Sterile Processing Tech/ Evenings 3pm - 11:30pm](https://carejobs.now/jobs/adventhealth/cert-sterile-processing-tech-evenings-3pm-11-30pm?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rome, GA | $16.51 - $26.42/hour | Oct 30 |
 | Kaiser Permanente | [Central Service Processing Technician II](https://carejobs.now/jobs/kaiser-permanente/central-service-processing-technician-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta, GA | $25.19-$32.53/hr | Oct 30 |
 | Tanner Health | [GI Certified Sterile Process Technician - Sterile Process (Days)](https://carejobs.now/jobs/tanner-health/gi-certified-sterile-process-technician-sterile-process-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Carrollton, GA |  | Oct 29 |
 | Children's Healthcare of Atlanta | [Sterile Processing Specialist (Mon-Fri 7a-3:30p)](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/sterile-processing-specialist-mon-fri-7a-3-30p?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta, GA |  | Oct 28 |
 | Northeast Georgia Health System | [Certified Sterile Processing Tech - SPD Tech - Full Time - 11:00 pm - 7:30 am](https://carejobs.now/jobs/northeast-georgia-health-system/certified-sterile-processing-tech-spd-tech-full-time-11-00-pm-7-30-am?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gainesville, GA |  | Oct 23 |
-| Northeast Georgia Health System | [Certified Sterile Processing Tech - SPD Tech - Full Time - 3:00 pm - 11:30 pm](https://carejobs.now/jobs/northeast-georgia-health-system/certified-sterile-processing-tech-spd-tech-full-time-3-00-pm-11-30-pm?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gainesville, GA |  | Oct 23 |
+| Advocate Health | [Central Services Technician AHF](https://carejobs.now/jobs/advocate-health/central-services-technician-ahf?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rome, GA | $18.85-$28.3/hr | Oct 12 |
 

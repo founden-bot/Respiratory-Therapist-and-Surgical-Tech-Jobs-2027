@@ -1,26 +1,28 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Alaska (2027)"
-description: "42 open respiratory therapist and surgical tech jobs in Alaska, at Cross Country Healthcare, Advantis Medical, TRS Healthcare and others, with the pay each posting states. Updated every day."
+description: "45 open respiratory therapist and surgical tech jobs in Alaska, at Cross Country Healthcare, Advantis Medical, Providence and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Alaska (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Anchorage](../cities/anchorage-ak.md) (13), [Sitka](../cities/sitka-ak.md) (9), [Palmer](../cities/palmer-ak.md) (8)
+By city: [Anchorage](../cities/anchorage-ak.md) (15), [Palmer](../cities/palmer-ak.md) (8), [Sitka](../cities/sitka-ak.md) (8)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (21), [Surgical technologists](#surgical-technologists) (21)
+Jump to: [Respiratory therapists](#respiratory-therapists) (24), [Surgical technologists](#surgical-technologists) (21)
 
 ## Respiratory therapists
 
-**21 open in Alaska. Updated Dec 29, 2026.** The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/alaska?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**24 open in Alaska. Updated Dec 30, 2026.** The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/alaska?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [Associate Respiratory Care Practitioner Per Diem - Providence Anchorage](https://carejobs.now/jobs/providence/associate-respiratory-care-practitioner-per-diem-providence-anchorage?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Anchorage, AK | $34.88-$54.14/hr | Dec 30 |
+| Advantis Medical | [Travel NICU Respiratory Therapist - Anchorage, AK](https://carejobs.now/jobs/advantis-medical/travel-nicu-respiratory-therapist-anchorage-ak?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Anchorage, AK | $2120/wk | Dec 29 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Juneau, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-juneau-ak?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Juneau, AK | $2160/wk | Dec 25 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Anchorage, AK - $2671 Est. Wkly - Anchorage, AK](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-anchorage-ak-2671-est-wkly-anchorage-ak?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Anchorage, AK | $2671.84/wk | Dec 24 |
 | Advantis Medical | [Travel Pediatric Respiratory Therapist - Anchorage, AK](https://carejobs.now/jobs/advantis-medical/travel-pediatric-respiratory-therapist-anchorage-ak?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Anchorage, AK | $1,942-$2,120/wk | Dec 23 |
@@ -29,7 +31,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (21), [Surgical techn
 | CHS (Community Health Systems) | [Respiratory Therapist PRN](https://carejobs.now/jobs/chs-community-health-systems/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Palmer, AK |  | Dec 21 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Anchorage, AK](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-anchorage-ak?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Anchorage, AK | $2,023-$2,150/wk | Dec 19 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Sitka, AK - $3183 Est. Wkly - Sitka, AK](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-sitka-ak-3183-est-wkly-sitka-ak?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sitka, AK | $3183.35/wk | Dec 17 |
-| Advantis Medical | [Travel Registered Respiratory Therapist - Sitka, AK](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-sitka-ak?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sitka, AK | $2,201-$2,690/wk | Dec 16 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Sitka, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-sitka-ak?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sitka, AK | $2,603-$3,311/wk | Dec 16 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Sitka, AK](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-sitka-ak?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sitka, AK | $3142.32/wk | Dec 16 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Sitka, AK](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-sitka-ak?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sitka, AK | $3240/wk | Dec 16 |
@@ -44,7 +45,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (21), [Surgical techn
 
 ## Surgical technologists
 
-**21 open in Alaska. Updated Dec 29, 2026.** The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/alaska?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**21 open in Alaska. Updated Dec 30, 2026.** The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/alaska?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

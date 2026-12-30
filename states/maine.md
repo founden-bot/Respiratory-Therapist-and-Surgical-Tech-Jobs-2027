@@ -1,23 +1,23 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Maine (2027)"
-description: "71 open respiratory therapist and surgical tech jobs in Maine, at Covenant Health (New England), Cross Country Healthcare, Northern Light Health and others, with the pay each posting states. Updated every day."
+description: "70 open respiratory therapist and surgical tech jobs in Maine, at Covenant Health (New England), Cross Country Healthcare, Northern Light Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Maine (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Portland](../cities/portland-me.md) (13), [Lewiston](../cities/lewiston-me.md) (9), [Biddeford](../cities/biddeford-me.md) (5), [Ellsworth](../cities/ellsworth-me.md) (5)
+By city: [Portland](../cities/portland-me.md) (14), [Lewiston](../cities/lewiston-me.md) (9), [Biddeford](../cities/biddeford-me.md) (5), [Ellsworth](../cities/ellsworth-me.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (40), [Surgical technologists](#surgical-technologists) (31)
+Jump to: [Respiratory therapists](#respiratory-therapists) (40), [Surgical technologists](#surgical-technologists) (30)
 
 ## Respiratory therapists
 
-**40 open in Maine. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $31.92 and $37.93, with $35.40 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/maine?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**40 open in Maine. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.92 and $37.93, with $35.40 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/maine?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -35,6 +35,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (40), [Surgical techn
 | Prime Healthcare | [Certified Respiratory Therapist](https://carejobs.now/jobs/prime-healthcare/certified-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bridgton, ME |  | Dec 16 |
 | Cross Country Healthcare | [Travel Respiratory Therapist - Biddeford, ME](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-biddeford-me?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Biddeford, ME | $2253/wk | Dec 15 |
 | Prime Healthcare | [Respiratory Therapist](https://carejobs.now/jobs/prime-healthcare/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lewiston, ME |  | Dec 15 |
+| Covenant Health (New England) | [RESPIRATORY THERAPIST- Per Diem](https://carejobs.now/jobs/covenant-health-new-england/respiratory-therapist-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lewiston, ME |  | Dec 12 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Portland, ME](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-portland-me?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, ME | $3109.74/wk | Dec 8 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Biddeford, ME](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-biddeford-me?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Biddeford, ME | $2286/wk | Dec 7 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Portland, ME](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-portland-me?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, ME | $2332/wk | Dec 2 |
@@ -48,11 +49,10 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (40), [Surgical techn
 | Northern Light Health | [Resp Therapist-Internal Travel - Nights](https://carejobs.now/jobs/northern-light-health/resp-therapist-internal-travel-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, ME |  | Oct 15 |
 | Calais Community Hospital | [Respiratory Therapist](https://carejobs.now/jobs/calais-community-hospital/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Calais, ME |  | Oct 13 |
 | Cary Medical Center | [Respiratory Therapist](https://carejobs.now/jobs/cary-medical-center/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Caribou, ME | $29-$40.58/hr | Sep 22 |
-| Covenant Health (New England) | [Respiratory Therapist - Per Diem](https://carejobs.now/jobs/covenant-health-new-england/respiratory-therapist-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lewiston, ME |  | Jul 21 |
 
 ## Surgical technologists
 
-**31 open in Maine. Updated Dec 29, 2026.** The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/maine?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**30 open in Maine. Updated Dec 30, 2026.** The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/maine?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -67,8 +67,8 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (40), [Surgical techn
 | TRS Healthcare | [Travel Certified Surgical Tech - OR - Operating Room - Portland, ME](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-operating-room-portland-me?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, ME | $1,868-$2,525/wk | Dec 11 |
 | TRS Healthcare | [Travel Certified Surgical Tech - OR - Operating Room - Machias, ME](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-operating-room-machias-me?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Machias, ME | $1704.96/wk | Dec 11 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Portland, ME](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-portland-me?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, ME | $1,851-$2,293/wk | Dec 10 |
-| Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Rockport, ME](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-rockport-me?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rockport, ME | $2093/wk | Dec 10 |
 | Advantis Medical | [Travel Surgical Tech - Portland, ME](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-portland-me?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, ME | $1,995-$2,377/wk | Dec 7 |
+| Cross Country Healthcare | [Travel Certified Operating Room Tech - Portland, ME](https://carejobs.now/jobs/cross-country-healthcare/travel-certified-operating-room-tech-portland-me?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, ME | $1851/wk | Dec 4 |
 | Prime Healthcare | [Certified Surgical Technician](https://carejobs.now/jobs/prime-healthcare/certified-surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lewiston, ME | $26.56-$38/hr | Nov 26 |
 | Northern Light Health | [Surgical Technologist I](https://carejobs.now/jobs/northern-light-health/surgical-technologist-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Dover-Foxcroft and Ellsworth, ME | $22.30-$34.22/hr | Nov 16 |
 | Northern Light Health | [Surgical Technologist](https://carejobs.now/jobs/northern-light-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Dover-Foxcroft, ME |  | Nov 12 |

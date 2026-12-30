@@ -5,9 +5,9 @@ description: "11 open respiratory therapist and surgical tech jobs in Englewood,
 
 # Respiratory Therapist and Surgical Tech Jobs in Englewood, CO (2027)
 
-**11 open respiratory therapist and surgical tech jobs in Englewood, CO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Colorado: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/colorado?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/colorado?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/colorado?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**11 open respiratory therapist and surgical tech jobs in Englewood, CO, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Colorado: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/colorado?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/colorado?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/colorado?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Colorado](../states/colorado.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 

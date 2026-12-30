@@ -5,14 +5,15 @@ description: "12 open respiratory therapist and surgical tech jobs in Madison, W
 
 # Respiratory Therapist and Surgical Tech Jobs in Madison, WI (2027)
 
-**12 open respiratory therapist and surgical tech jobs in Madison, WI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Wisconsin: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/wisconsin?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/wisconsin?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/wisconsin?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**12 open respiratory therapist and surgical tech jobs in Madison, WI, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Wisconsin: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/wisconsin?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/wisconsin?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/wisconsin?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Wisconsin](../states/wisconsin.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| UW Health | [Surgical Tech Specialty Resource - Outpatient](https://carejobs.now/jobs/uw-health/surgical-tech-specialty-resource-outpatient?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 29 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Tech - Madison, WI](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-tech-madison-wi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1163/wk | Dec 28 |
 | SSM Health | [Surgical Technologist](https://carejobs.now/jobs/ssm-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 24 |
 | SSM Health | [Surgical Technologist Certified](https://carejobs.now/jobs/ssm-health/surgical-technologist-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 24 |
@@ -24,4 +25,3 @@ description: "12 open respiratory therapist and surgical tech jobs in Madison, W
 | UW Health | [Sterile Processing Tech I](https://carejobs.now/jobs/uw-health/sterile-processing-tech-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $21.7-$31.79/hr | Dec 16 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Madison, WI](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-madison-wi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,477-$2,490/wk | Dec 16 |
 | UW Health | [Surgical Technologist - Weekender](https://carejobs.now/jobs/uw-health/surgical-technologist-weekender?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $29.52-$44.28/hr | Nov 17 |
-| UW Health | [Surgical Technologist - Orthopedics](https://carejobs.now/jobs/uw-health/surgical-technologist-orthopedics?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $29.52-$44.28/hr | Nov 11 |

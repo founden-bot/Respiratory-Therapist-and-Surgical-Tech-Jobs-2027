@@ -1,26 +1,27 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Connecticut (2027)"
-description: "142 open respiratory therapist and surgical tech jobs in Connecticut, at Hartford HealthCare, Yale New Haven Health, Trinity Health and others, with the pay each posting states. Updated every day."
+description: "144 open respiratory therapist and surgical tech jobs in Connecticut, at Hartford HealthCare, Yale New Haven Health, Trinity Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Connecticut (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Hartford](../cities/hartford-ct.md) (17), [Waterbury](../cities/waterbury-ct.md) (8), [Bridgeport](../cities/bridgeport-ct.md) (6), [New Haven](../cities/new-haven-ct.md) (5)
+By city: [Hartford](../cities/hartford-ct.md) (16), [Bridgeport](../cities/bridgeport-ct.md) (8), [Waterbury](../cities/waterbury-ct.md) (8), [New Haven](../cities/new-haven-ct.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (68), [Surgical technologists](#surgical-technologists) (59), [Sterile processing technicians](#sterile-processing-technicians) (15)
+Jump to: [Respiratory therapists](#respiratory-therapists) (68), [Surgical technologists](#surgical-technologists) (61), [Sterile processing technicians](#sterile-processing-technicians) (15)
 
 ## Respiratory therapists
 
-**68 open in Connecticut. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.90 and $42.61, with $42.32 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/connecticut?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**68 open in Connecticut. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $38.90 and $42.61, with $42.32 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/connecticut?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Advantis Medical | [Travel Registered Respiratory Therapist - Bridgeport, CT](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-bridgeport-ct?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bridgeport, CT | $2,328-$2,382/wk | Dec 29 |
 | Trinity Health | [Respiratory Therapist RRT / CRT FT](https://carejobs.now/jobs/trinity-health/respiratory-therapist-rrt-crt-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Waterbury, CT | $31.80-46.00 per hour | Dec 28 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Bristol, CT](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-bristol-ct?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bristol, CT | $1982/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Bristol, CT](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-bristol-ct?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bristol, CT | $1976/wk | Dec 26 |
@@ -34,10 +35,9 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (68), [Surgical techn
 | Advantis Medical | [Travel Registered Respiratory Therapist - Hartford, CT](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-hartford-ct?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hartford, CT | $2222/wk | Dec 17 |
 | Hartford HealthCare | [Respiratory Clinical Coordinator - Respiratory Care](https://carejobs.now/jobs/hartford-healthcare/respiratory-clinical-coordinator-respiratory-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Willimantic, CT |  | Dec 17 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Hartford, CT](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-hartford-ct?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hartford, CT | $2296.8/wk | Dec 17 |
+| Hartford HealthCare | [Respiratory Therapist - RRT](https://carejobs.now/jobs/hartford-healthcare/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Britain, Bridgeport and 3 more, CT |  | Dec 17 |
 | Hartford HealthCare | [Respiratory Therapist RRT - Respiratory Care](https://carejobs.now/jobs/hartford-healthcare/respiratory-therapist-rrt-respiratory-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Meriden and New Britain, CT |  | Dec 14 |
 | Yale New Haven Health | [Night Respiratory Therapist Every 3rd Weekend $20k Sign on bonus](https://carejobs.now/jobs/yale-new-haven-health/night-respiratory-therapist-every-3rd-weekend-20k-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bridgeport, CT | $27.84-$57.94/hr | Dec 8 |
-| Hartford HealthCare | [Respiratory Therapist - RRT](https://carejobs.now/jobs/hartford-healthcare/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bridgeport, Norwich and 2 more, CT |  | Dec 3 |
-| Advantis Medical | [Travel Registered Respiratory Therapist - New London, CT](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-new-london-ct?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New London, CT | $2611/wk | Dec 2 |
 | Northwell Health | [Registered Respiratory Therapist (Travel)- FlexStaff](https://carejobs.now/jobs/northwell-health/registered-respiratory-therapist-travel-flexstaff?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sharon, CT |  | Nov 11 |
 | National Health Care Associates | [Respiratory Therapist](https://carejobs.now/jobs/national-health-care-associates/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | East Hartford, CT | $40-$50/hr | Nov 10 |
 | Stamford Health | [Respiratory Therapist - Sign-On Bonus Available up to $40k!](https://carejobs.now/jobs/stamford-health/respiratory-therapist-sign-on-bonus-available-up-to-40k?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Stamford, CT | $36.85-$58.96/hr | Nov 5 |
@@ -54,14 +54,16 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (68), [Surgical techn
 
 ## Surgical technologists
 
-**59 open in Connecticut. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $39.59 and $42.89, with $42.32 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/connecticut?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**61 open in Connecticut. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $39.59 and $42.89, with $42.32 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/connecticut?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Cross Country Healthcare | [Travel Operating Room Tech - Hartford, CT](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-hartford-ct?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hartford, CT | $2332/wk | Dec 29 |
 | OCLI Vision | [Surgical Technologist](https://carejobs.now/jobs/ocli-vision/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Norwalk, CT | $34-$40/hr | Dec 28 |
 | Advantis Medical | [Travel Surgical Tech - Hartford, CT](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-hartford-ct?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hartford, CT | $2438/wk | Dec 26 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Neuro Surgery - Hartford, CT](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-neuro-surgery-hartford-ct?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hartford, CT | $1393/wk | Dec 24 |
 | Connecticut Children's | [Surgical Technologist II](https://carejobs.now/jobs/connecticut-childrens/surgical-technologist-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Farmington, CT |  | Dec 23 |
+| Hartford HealthCare | [Certified Surgical Technician (CST) / L&D (Per Diem)](https://carejobs.now/jobs/hartford-healthcare/certified-surgical-technician-cst-l-d-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bridgeport, CT |  | Dec 23 |
 | Advantis Medical | [Travel Certified Surgical Tech - Bridgeport, CT](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-bridgeport-ct?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bridgeport, CT | $2172/wk | Dec 22 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Farmington, CT](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-farmington-ct?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Farmington, CT | $2424/wk | Dec 18 |
 | Advantis Medical | [Travel Certified Surgical Tech - Waterbury, CT](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-waterbury-ct?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Waterbury, CT | $2051/wk | Dec 17 |
@@ -72,19 +74,17 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (68), [Surgical techn
 | Hartford HealthCare | [Certified Surgical Technician (CST)-OR General Surgery](https://carejobs.now/jobs/hartford-healthcare/certified-surgical-technician-cst-or-general-surgery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bridgeport, CT |  | Dec 4 |
 | Connecticut Children's | [Surgical Technologist - Ambulatory Surgery Center - Per Diem](https://carejobs.now/jobs/connecticut-childrens/surgical-technologist-ambulatory-surgery-center-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Farmington and Hartford, CT |  | Dec 3 |
 | Yale New Haven Health | [Surgical Tech Operating Room, ST](https://carejobs.now/jobs/yale-new-haven-health/surgical-tech-operating-room-st?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Haven, CT | $27.84-$57.94/hr | Nov 30 |
-| Hartford HealthCare | [Surgical Technologist (CST) - OR CORE Ambulatory](https://carejobs.now/jobs/hartford-healthcare/surgical-technologist-cst-or-core-ambulatory?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hartford, CT |  | Nov 30 |
 | Yale New Haven Health | [32 Hour Night Certified Surgical Technician](https://carejobs.now/jobs/yale-new-haven-health/32-hour-night-certified-surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New London, CT | $29.87-$48.93/hr | Nov 20 |
 | Stamford Health | [Surgical Tech, Fulltime, Tully Health Center](https://carejobs.now/jobs/stamford-health/surgical-tech-fulltime-tully-health-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Stamford, CT | $31.85-$46.59/hr | Nov 13 |
 | Stamford Health | [Surgical Tech, Part-Time Main OR](https://carejobs.now/jobs/stamford-health/surgical-tech-part-time-main-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Stamford, CT | $30.45-$48.73/hr | Nov 13 |
 | Trinity Health | [Surgical Technologist – Certified, ASC](https://carejobs.now/jobs/trinity-health/surgical-technologist-certified-asc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | SO, CT |  | Nov 4 |
 | Yale New Haven Health | [Surg tech](https://carejobs.now/jobs/yale-new-haven-health/surg-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bridgeport, Milford and 1 more, CT | $27.84-$62.49/hr | Oct 29 |
-| Cross Country Healthcare | [Travel Operating Room Tech - Operating Room Open Heart - Hartford, CT](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-operating-room-open-heart-hartford-ct?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hartford, CT | $2332/wk | Oct 29 |
 | Stamford Health | [Surgical Tech, HSS, Main OR](https://carejobs.now/jobs/stamford-health/surgical-tech-hss-main-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Stamford, CT | $30.45-$48.73/hr | Oct 22 |
 | Connecticut Children's | [Surgical Technologist - Main Operating Room - 40hr](https://carejobs.now/jobs/connecticut-childrens/surgical-technologist-main-operating-room-40hr?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hartford, CT |  | Sep 21 |
 
 ## Sterile processing technicians
 
-**15 open in Connecticut. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $25.25 and $31.80, with $28.89 in the middle. The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/connecticut?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**15 open in Connecticut. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $25.25 and $31.80, with $28.89 in the middle. The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/connecticut?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

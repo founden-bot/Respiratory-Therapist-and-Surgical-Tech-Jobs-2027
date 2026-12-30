@@ -1,39 +1,35 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Louisiana (2027)"
-description: "227 open respiratory therapist and surgical tech jobs in Louisiana, at CHRISTUS Health, Ochsner Health, FMOL Health and others, with the pay each posting states. Updated every day."
+description: "231 open respiratory therapist and surgical tech jobs in Louisiana, at Ochsner Health, FMOL Health, Ochsner LSU Health System of North Louisiana and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Louisiana (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Shreveport](../cities/shreveport-la.md) (19), [New Orleans](../cities/new-orleans-la.md) (13), [Lake Charles](../cities/lake-charles-la.md) (10), [Alexandria](../cities/alexandria-la.md) (9), [Lafayette](../cities/lafayette-la.md) (8), [Covington](../cities/covington-la.md) (7), [Baton Rouge](../cities/baton-rouge-la.md) (6), [Marrero](../cities/marrero-la.md) (5), [Metairie](../cities/metairie-la.md) (5)
+By city: [Shreveport](../cities/shreveport-la.md) (15), [New Orleans](../cities/new-orleans-la.md) (12), [Covington](../cities/covington-la.md) (10), [Lafayette](../cities/lafayette-la.md) (8), [Baton Rouge](../cities/baton-rouge-la.md) (6), [Lake Charles](../cities/lake-charles-la.md) (6), [Alexandria](../cities/alexandria-la.md) (5), [Marrero](../cities/marrero-la.md) (5), [Metairie](../cities/metairie-la.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (141), [Surgical technologists](#surgical-technologists) (62), [Sterile processing technicians](#sterile-processing-technicians) (24)
+Jump to: [Respiratory therapists](#respiratory-therapists) (144), [Surgical technologists](#surgical-technologists) (63), [Sterile processing technicians](#sterile-processing-technicians) (24)
 
 ## Respiratory therapists
 
-**141 open in Louisiana. Updated Dec 29, 2026.** The 50 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**144 open in Louisiana. Updated Dec 30, 2026.** The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Ochsner Health | [Registered Respiratory Therapist (RRT/CRT)-NICU-PRN](https://carejobs.now/jobs/ochsner-health/registered-respiratory-therapist-rrt-crt-nicu-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Nov 10 |
 | Ochsner Health | [Respiratory Therapist - Baptist - NICU - Night Shift](https://carejobs.now/jobs/ochsner-health/respiratory-therapist-baptist-nicu-night-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Jan 23, 2026 |
 | Ochsner Health | [Respiratory Therapist (NICU Baptist) - NIGHTS](https://carejobs.now/jobs/ochsner-health/respiratory-therapist-nicu-baptist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Jan 23, 2026 |
-| CHRISTUS Health | [Seasonal Registered Respiratory Therapist - Respiratory Therapy - Alexandria, LA](https://carejobs.now/jobs/christus-health/seasonal-registered-respiratory-therapist-respiratory-therapy-alexandria-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA |  | Oct 27 |
-| CHRISTUS Health | [Seasonal Certified Respiratory Therapist - Respiratory Therapy - Alexandria, LA](https://carejobs.now/jobs/christus-health/seasonal-certified-respiratory-therapist-respiratory-therapy-alexandria-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA |  | Oct 16 |
-| CHRISTUS Health | [CRT, Certified Respiratory Therapist - Respiratory Therarpy - Shreveport, LA](https://carejobs.now/jobs/christus-health/crt-certified-respiratory-therapist-respiratory-therarpy-shreveport-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA |  | Oct 8 |
-| CHRISTUS Health | [RRT, Registered Respiratory Therapist - Respiratory Therapy - Shreveport, LA](https://carejobs.now/jobs/christus-health/rrt-registered-respiratory-therapist-respiratory-therapy-shreveport-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA |  | Oct 8 |
-| CHRISTUS Health | [CRT, Certified Respiratory Therapist - Respiratory Therarpy - Alexandria, LA](https://carejobs.now/jobs/christus-health/crt-certified-respiratory-therapist-respiratory-therarpy-alexandria-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA |  | Oct 2 |
-| CHRISTUS Health | [RRT, Registered Respiratory Therapist - Respiratory Therapy - Alexandria, LA](https://carejobs.now/jobs/christus-health/rrt-registered-respiratory-therapist-respiratory-therapy-alexandria-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA |  | Oct 2 |
-| CHRISTUS Health | [CRT, Certified Respiratory Therapist - Respiratory Therapy - SIGN ON BONUS 10,000 - Lake Charles, LA](https://carejobs.now/jobs/christus-health/crt-certified-respiratory-therapist-respiratory-therapy-sign-on-bonus-10-000-lake-charles?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lake Charles, LA |  | Aug 20 |
-| CHRISTUS Health | [Registered Respiratory Therapist - Respiratory Therapy - SIGN-ON BONUS 10,000 - Lake Charles, LA](https://carejobs.now/jobs/christus-health/registered-respiratory-therapist-respiratory-therapy-sign-on-bonus-10-000-lake-charles-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lake Charles, LA |  | Aug 5 |
-| CHRISTUS Health | [Registered Respiratory Therapist - Respiratory Therapy - Alexandria, LA](https://carejobs.now/jobs/christus-health/registered-respiratory-therapist-respiratory-therapy-alexandria-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA |  | Aug 3 |
-| TRS Healthcare | [Travel Registered Respiratory Therapist - NICU - Shreveport, LA](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-nicu-shreveport-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA |  | Dec 28 |
+| Lake Charles Memorial Health System | [Respiratory Therapist / PRN](https://carejobs.now/jobs/lake-charles-memorial-health-system/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lake Charles, LA |  | Dec 30 |
+| TRS Healthcare | [Travel Registered Respiratory Therapist - NICU - Shreveport, LA](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-nicu-shreveport-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA |  | Dec 29 |
+| Ochsner LSU Health System of North Louisiana | [Respiratory Therapist - Respiratory](https://carejobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/respiratory-therapist-respiratory?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Monroe, LA |  | Dec 29 |
+| St. Tammany Health System | [Respiratory Therapist CRT/RRT - Full Time (Day Shift)](https://carejobs.now/jobs/st-tammany-health-system/respiratory-therapist-crt-rrt-full-time-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Covington, LA |  | Dec 29 |
+| St. Tammany Health System | [Respiratory Therapist - Full Time (RRT/CRT) (Day Shift)](https://carejobs.now/jobs/st-tammany-health-system/respiratory-therapist-full-time-rrt-crt-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Covington, LA |  | Dec 29 |
+| St. Tammany Health System | [Respiratory Therapist RRT/CRT Per Diem](https://carejobs.now/jobs/st-tammany-health-system/respiratory-therapist-rrt-crt-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Covington, LA |  | Dec 29 |
 | Ochsner Health | [Adult Respiratory Therapist (CRT/RRT)-Days](https://carejobs.now/jobs/ochsner-health/adult-respiratory-therapist-crt-rrt-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Dec 28 |
 | Ochsner Health | [Adult Respiratory Therapist (CRT/RRT)-Nights](https://carejobs.now/jobs/ochsner-health/adult-respiratory-therapist-crt-rrt-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Dec 28 |
 | Ochsner Health | [Pediatric Respiratory Therapist (CRT/RRT)-Days](https://carejobs.now/jobs/ochsner-health/pediatric-respiratory-therapist-crt-rrt-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Dec 28 |
@@ -64,24 +60,18 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (141), [Surgical tech
 | Willis-Knighton Health System | [Registered Respiratory Therapist](https://carejobs.now/jobs/willis-knighton-health-system/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA |  | Nov 16 |
 | Onyx Care (Jena, LA) | [Respiratory Therapist](https://carejobs.now/jobs/onyx-care-jena-la/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jena, LA |  | Nov 11 |
 | Lake Charles Memorial Health System | [Respiratory Therapist / Nights](https://carejobs.now/jobs/lake-charles-memorial-health-system/respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lake Charles, LA |  | Nov 5 |
-| Lake Charles Memorial Health System | [Respiratory Therapist / PRN](https://carejobs.now/jobs/lake-charles-memorial-health-system/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lake Charles, LA |  | Nov 5 |
 | BridgePoint Continuing Care Hospital - WJMC Campus | [Hospital Respiratory Therapist RT](https://carejobs.now/jobs/bridgepoint-continuing-care-hospital-wjmc-campus/hospital-respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Marrero, LA | $24.23-$38.77/hr | Oct 29 |
 | Franklin Medical Center | [Respiratory Therapist- PRN](https://carejobs.now/jobs/franklin-medical-center/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Winnsboro, LA |  | Oct 29 |
 | Jackson Parish Hospital | [RESPIRATORY THERAPIST (full-time)](https://carejobs.now/jobs/jackson-parish-hospital/respiratory-therapist-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jonesboro, LA |  | Oct 28 |
-| Ochsner LSU Health System of North Louisiana | [Respiratory Therapist - Respiratory Therapy - Kings Hwy - PRN](https://carejobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/respiratory-therapist-respiratory-therapy-kings-hwy-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA |  | Oct 22 |
-| Kalesta Healthcare Group | [Respiratory Therapist (Relocation to Madras, Oregon)](https://carejobs.now/jobs/kalesta-healthcare-group/respiratory-therapist-relocation-to-madras-oregon?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA | $65/hr | Oct 16 |
-| CHRISTUS Health | [Certified Respiratory Therapy - Lake Charles, LA](https://carejobs.now/jobs/christus-health/certified-respiratory-therapy-lake-charles-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lake Charles, LA |  | Oct 14 |
+| CHRISTUS Health | [Seasonal Registered Respiratory Therapist - Respiratory Therapy - Alexandria, LA](https://carejobs.now/jobs/christus-health/seasonal-registered-respiratory-therapist-respiratory-therapy-alexandria-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA |  | Oct 27 |
 
 ## Surgical technologists
 
-**62 open in Louisiana. Updated Dec 29, 2026.** The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**63 open in Louisiana. Updated Dec 30, 2026.** The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CHRISTUS Health | [Surgical Technologist Certified - LDRPN - Shreveport, LA](https://carejobs.now/jobs/christus-health/surgical-technologist-certified-ldrpn-shreveport-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA |  | Dec 14 |
-| CHRISTUS Health | [CST, Certified Surgical Technologist - General Surgery - Lake Charles, LA](https://carejobs.now/jobs/christus-health/cst-certified-surgical-technologist-general-surgery-lake-charles-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lake Charles, LA |  | Sep 29 |
-| CHRISTUS Health | [CST, Certified Surgical Technologist - General Surgery - Shreveport, LA](https://carejobs.now/jobs/christus-health/cst-certified-surgical-technologist-general-surgery-shreveport-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA |  | Aug 17 |
-| CHRISTUS Health | [Surgical Technologist Certified - CV Surgery - Lake Charles, LA](https://carejobs.now/jobs/christus-health/surgical-technologist-certified-cv-surgery-lake-charles-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lake Charles, LA | $45/hour | Apr 14 |
+| FMOL Health | [Surgical Technologist - Labor and Delivery (Part-Time, Days)](https://carejobs.now/jobs/fmol-health/surgical-technologist-labor-and-delivery-part-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, LA |  | Dec 29 |
 | Lake Charles Memorial Health System | [Surgical Technician / PRN](https://carejobs.now/jobs/lake-charles-memorial-health-system/surgical-technician-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lake Charles, LA |  | Dec 29 |
 | Ochsner Health | [Surgical Tech - Labor & Delivery - Ochsner Westbank -Full Time - Nights](https://carejobs.now/jobs/ochsner-health/surgical-tech-labor-delivery-ochsner-westbank-full-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Terrytown, LA |  | Dec 27 |
 | Ochsner Health | [Surgical Technician - Elmwood Orthopedic Hospital - F/T, NO Call, NO Weekends, NO Holidays](https://carejobs.now/jobs/ochsner-health/surgical-technician-elmwood-orthopedic-hospital-f-t-no-call-no-weekends-no-holidays?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Dec 22 |
@@ -90,9 +80,9 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (141), [Surgical tech
 | LCMC Health | [Certified Surgical Tech - Full Time Days](https://carejobs.now/jobs/lcmc-health/certified-surgical-tech-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Metairie, LA |  | Dec 18 |
 | Advantis Medical | [Travel Certified Surgical Tech - Marrero, LA](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-marrero-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Marrero, LA | $1689/wk | Dec 16 |
 | LCMC Health | [Surgical Technologist - FT Days](https://carejobs.now/jobs/lcmc-health/surgical-technologist-ft-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Marrero, LA |  | Dec 16 |
+| CHRISTUS Health | [Surgical Technologist Certified - LDRPN - Shreveport, LA](https://carejobs.now/jobs/christus-health/surgical-technologist-certified-ldrpn-shreveport-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA |  | Dec 14 |
 | FMOL Health | [Surgical Technologist 2](https://carejobs.now/jobs/fmol-health/surgical-technologist-2?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baton Rouge, LA |  | Dec 11 |
 | LCMC Health | [Certified Surgical Technologist - FT Days](https://carejobs.now/jobs/lcmc-health/certified-surgical-technologist-ft-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, Marrero and 1 more, LA |  | Dec 10 |
-| FMOL Health | [Surgical Technologist - Heart Hospital OR (Full-Time, Day/Evening)](https://carejobs.now/jobs/fmol-health/surgical-technologist-heart-hospital-or-full-time-day-evening?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, LA |  | Dec 9 |
 | Ochsner LSU Health System of North Louisiana | [Surgical Technician - Operating Room - St. Mary - PRN](https://carejobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/surgical-technician-operating-room-st-mary-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA |  | Dec 9 |
 | St. Tammany Health System | [Surgical Tech - Surgery Center](https://carejobs.now/jobs/st-tammany-health-system/surgical-tech-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Covington, LA |  | Dec 1 |
 | CHRISTUS Health | [Surgical Technologist Certified - Surgery General - Shreveport, LA](https://carejobs.now/jobs/christus-health/surgical-technologist-certified-surgery-general-shreveport-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA |  | Nov 24 |
@@ -103,6 +93,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (141), [Surgical tech
 | St. Tammany Health System | [Surgical Tech](https://carejobs.now/jobs/st-tammany-health-system/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Covington, LA |  | Nov 13 |
 | Terrebonne General Health System | [CST/CORT](https://carejobs.now/jobs/terrebonne-general-health-system/cst-cort?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Houma, LA |  | Nov 9 |
 | Willis-Knighton Health System | [Operating Room Tech](https://carejobs.now/jobs/willis-knighton-health-system/operating-room-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA |  | Nov 3 |
+| CHRISTUS Health | [CST, Certified Surgical Technologist - General Surgery - Lake Charles, LA](https://carejobs.now/jobs/christus-health/cst-certified-surgical-technologist-general-surgery-lake-charles-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lake Charles, LA |  | Sep 29 |
 | Willis-Knighton Health System | [Operating Room Tech II](https://carejobs.now/jobs/willis-knighton-health-system/operating-room-tech-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA |  | Sep 28 |
 | Terrebonne General Health System | [Ambulatory Surgical Tech- Gulf Coast Surgical Center](https://carejobs.now/jobs/terrebonne-general-health-system/ambulatory-surgical-tech-gulf-coast-surgical-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisiana |  | Sep 16 |
 | Thibodaux Regional Health System | [Surgical Technician](https://carejobs.now/jobs/thibodaux-regional-health-system/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Thibodaux, LA |  | Apr 22 |
@@ -110,16 +101,16 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (141), [Surgical tech
 
 ## Sterile processing technicians
 
-**24 open in Louisiana. Updated Dec 29, 2026.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**24 open in Louisiana. Updated Dec 30, 2026.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| FMOL Health | [Sterile Processing Technician 1](https://carejobs.now/jobs/fmol-health/sterile-processing-technician-1?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, LA |  | Dec 29 |
 | FMOL Health | [Sterile Processing Technician 2](https://carejobs.now/jobs/fmol-health/sterile-processing-technician-2?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, LA |  | Dec 28 |
 | Ochsner Health | [Sterile Processing Tech - In House Agency - Days](https://carejobs.now/jobs/ochsner-health/sterile-processing-tech-in-house-agency-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Dec 28 |
 | Ochsner Health | [Sterile Processing Technician - Full-time - weekends 6am-630 pm - Jeff. Hwy. - New Orleans](https://carejobs.now/jobs/ochsner-health/sterile-processing-technician-full-time-weekends-6am-630-pm-jeff-hwy-new-orleans?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Dec 28 |
 | Ochsner Health | [Sterile Processing Technician - Full-time - weekends 6p-6:30 am - Jeff. Hwy. - New Orleans](https://carejobs.now/jobs/ochsner-health/sterile-processing-technician-full-time-weekends-6p-6-30-am-jeff-hwy-new-orleans?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Dec 28 |
 | FMOL Health | [Sterile Processing Coordinator](https://carejobs.now/jobs/fmol-health/sterile-processing-coordinator?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baton Rouge, LA |  | Dec 14 |
-| FMOL Health | [Sterile Processing Technician 1](https://carejobs.now/jobs/fmol-health/sterile-processing-technician-1?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, LA |  | Nov 30 |
 | LCMC Health | [Certified Central Sterile Tech - FT Days](https://carejobs.now/jobs/lcmc-health/certified-central-sterile-tech-ft-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Covington, LA |  | Nov 23 |
 | St. Tammany Health System | [Sterile Processing Specialist Surgery Center](https://carejobs.now/jobs/st-tammany-health-system/sterile-processing-specialist-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Covington, LA |  | Nov 18 |
 | CHRISTUS Health | [Sterile Processing Technician Lead - Supply Sterile Processing - Lake Charles, LA](https://carejobs.now/jobs/christus-health/sterile-processing-technician-lead-supply-sterile-processing-lake-charles-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lake Charles, LA |  | Nov 10 |

@@ -1,23 +1,23 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Wyoming (2027)"
-description: "36 open respiratory therapist and surgical tech jobs in Wyoming, at Banner Health, Cross Country Healthcare, Cheyenne Regional Medical Center and others, with the pay each posting states. Updated every day."
+description: "35 open respiratory therapist and surgical tech jobs in Wyoming, at Banner Health, Cheyenne Regional Medical Center, Cody Regional Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Wyoming (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Cody](../cities/cody-wy.md) (7), [Lander](../cities/lander-wy.md) (7), [Casper](../cities/casper-wy.md) (6)
+By city: [Cody](../cities/cody-wy.md) (7), [Lander](../cities/lander-wy.md) (7), [Casper](../cities/casper-wy.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (27), [Surgical technologists](#surgical-technologists) (9)
+Jump to: [Respiratory therapists](#respiratory-therapists) (27), [Surgical technologists](#surgical-technologists) (8)
 
 ## Respiratory therapists
 
-**27 open in Wyoming. Updated Dec 29, 2026.** The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/wyoming?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**27 open in Wyoming. Updated Dec 30, 2026.** The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/wyoming?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -47,7 +47,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (27), [Surgical techn
 
 ## Surgical technologists
 
-**9 open in Wyoming. Updated Dec 29, 2026.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/wyoming?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**8 open in Wyoming. Updated Dec 30, 2026.** The 6 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/wyoming?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -55,7 +55,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (27), [Surgical techn
 | Banner Health | [Senior Intraop Surgical Technologist](https://carejobs.now/jobs/banner-health/senior-intraop-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Casper, WY |  | Dec 17 |
 | Banner Health | [Senior Surgical Technologist Nights](https://carejobs.now/jobs/banner-health/senior-surgical-technologist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Casper, WY |  | Dec 16 |
 | Cody Regional Health | [Surgical Technologist or Technician - Surgical Services OR (PRN - Days)](https://carejobs.now/jobs/cody-regional-health/surgical-technologist-or-technician-surgical-services-or-prn-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cody, WY | $24.94-$30.6/hr | Dec 14 |
-| Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Casper, WY](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-casper-wy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Casper, WY | $2199/wk | Oct 14 |
 | Cody Regional Health | [Surgical Technician - NWSC (PT)](https://carejobs.now/jobs/cody-regional-health/surgical-technician-nwsc-pt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cody, WY | $24.94-$30.6/hr | Sep 10 |
 | Campbell County Health | [CERTIFIED SURGICAL TECHNOLOGIST $10,000 Sign-On Bonus](https://carejobs.now/jobs/campbell-county-health/certified-surgical-technologist-10-000-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gillette, WY |  | May 4 |
 

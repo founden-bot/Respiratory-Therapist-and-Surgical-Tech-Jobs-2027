@@ -7,7 +7,7 @@ description: "33 open respiratory therapist and surgical tech jobs in District o
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (27), [Surgical techn
 
 ## Respiratory therapists
 
-**27 open in District of Columbia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $48.42 and $57.67, with $50.44 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/district-of-columbia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**27 open in District of Columbia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $48.42 and $57.67, with $50.44 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/district-of-columbia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (27), [Surgical techn
 
 ## Surgical technologists
 
-**6 open in District of Columbia. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/surgical-technologist/district-of-columbia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**6 open in District of Columbia. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/surgical-technologist/district-of-columbia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

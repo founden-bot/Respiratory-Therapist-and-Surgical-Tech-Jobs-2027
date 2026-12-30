@@ -7,17 +7,17 @@ description: "123 open respiratory therapist and surgical tech jobs in New Hamps
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Lebanon](../cities/lebanon-nh.md) (16), [Manchester](../cities/manchester-nh.md) (13), [Nashua](../cities/nashua-nh.md) (11), [Dover](../cities/dover-nh.md) (7), [Littleton](../cities/littleton-nh.md) (7), [Concord](../cities/concord-nh.md) (6), [Exeter](../cities/exeter-nh.md) (6), [Portsmouth](../cities/portsmouth-nh.md) (6), [New London](../cities/new-london-nh.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (59), [Surgical technologists](#surgical-technologists) (52), [Sterile processing technicians](#sterile-processing-technicians) (12)
+Jump to: [Respiratory therapists](#respiratory-therapists) (60), [Surgical technologists](#surgical-technologists) (51), [Sterile processing technicians](#sterile-processing-technicians) (12)
 
 ## Respiratory therapists
 
-**59 open in New Hampshire. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $41.86 and $44.10, with $41.96 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/new-hampshire?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**60 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $41.86 and $44.10, with $41.96 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/new-hampshire?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -32,6 +32,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (59), [Surgical techn
 | Ventura MedStaff | [Travel Respiratory Therapist - Lebanon, NH](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-lebanon-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lebanon, NH | $2306/wk | Dec 16 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Manchester, NH - $1686 Est. Wkly - Manchester, NH](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-manchester-nh-1686-est-wkly-manchester?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Manchester, NH | $1686.8/wk | Dec 15 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Portsmouth, NH](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-portsmouth-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portsmouth, NH | $1674/wk | Dec 15 |
+| Covenant Health (New England) | [RESPIRATORY THERAPIST- Per Diem](https://carejobs.now/jobs/covenant-health-new-england/respiratory-therapist-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashua, NH |  | Dec 12 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Littleton, NH - $2262 Est. Wkly - Littleton, NH](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-littleton-nh-2262-est-wkly-littleton-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Littleton, NH | $2262.8/wk | Dec 5 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Concord, NH](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-concord-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Concord, NH | $2437.86/wk | Dec 4 |
 | Covenant Health (New England) | [Respiratory Therapist](https://carejobs.now/jobs/covenant-health-new-england/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashua, NH |  | Dec 2 |
@@ -41,12 +42,12 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (59), [Surgical techn
 | National Health Care Associates | [Respiratory Therapist](https://carejobs.now/jobs/national-health-care-associates/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Dover, NH | $40-$50/hr | Nov 10 |
 | SolutionHealth | [Respiratory Therapist (NICU)- Respiratory - Full Time (night shift)](https://carejobs.now/jobs/solutionhealth/respiratory-therapist-nicu-respiratory-full-time-night-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Manchester, NH |  | Nov 10 |
 | SolutionHealth | [Respiratory Therapist- Respiratory- Full Time (night shift)](https://carejobs.now/jobs/solutionhealth/respiratory-therapist-respiratory-full-time-night-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Manchester, NH |  | Nov 10 |
-| AdaptHealth | [Respiratory Therapist - Ventilator](https://carejobs.now/jobs/adapthealth/respiratory-therapist-ventilator?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Concord, NH |  | Nov 6 |
 | Mass General Brigham | [Respiratory Therapist - Pulmonary Function Part Time/32hrs DAYS](https://carejobs.now/jobs/mass-general-brigham/respiratory-therapist-pulmonary-function-part-time-32hrs-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Dover, NH | $28.78 - $45.91/Hourly | Oct 30 |
 | Beth Israel Lahey Health | [Respiratory Therapist](https://carejobs.now/jobs/beth-israel-lahey-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Exeter, NH | $40.40-$60.59/hr | Oct 27 |
 | SolutionHealth | [Respiratory Therapist - Respiratory Therapy - Full Time](https://carejobs.now/jobs/solutionhealth/respiratory-therapist-respiratory-therapy-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashua, NH |  | Oct 26 |
 | Beth Israel Lahey Health | [Respiratory Therapist - Nights - Full Time, 7pm-7am](https://carejobs.now/jobs/beth-israel-lahey-health/respiratory-therapist-nights-full-time-7pm-7am?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Exeter, NH | $40.40 - $60.03/hour | Oct 24 |
 | Dartmouth Health | [Respiratory Therapist - Respiratory Care](https://carejobs.now/jobs/dartmouth-health/respiratory-therapist-respiratory-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lebanon, NH |  | Oct 20 |
+| AdaptHealth | [Respiratory Therapist - Ventilator](https://carejobs.now/jobs/adapthealth/respiratory-therapist-ventilator?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Concord, NH |  | Oct 20 |
 | Mass General Brigham | [Respiratory Therapist - Per Diem (NIGHTS)](https://carejobs.now/jobs/mass-general-brigham/respiratory-therapist-per-diem-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Dover, NH | $38.01 - $45.91/Hourly | Oct 20 |
 | Dartmouth Health | [Respiratory Care Practitioner - Ambulatory Clinics - Pulmonology](https://carejobs.now/jobs/dartmouth-health/respiratory-care-practitioner-ambulatory-clinics-pulmonology?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Manchester, NH |  | Oct 19 |
 | Dartmouth Health | [Respiratory Care Practitioner - Pediatrics](https://carejobs.now/jobs/dartmouth-health/respiratory-care-practitioner-pediatrics?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lebanon, NH |  | Oct 19 |
@@ -54,7 +55,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (59), [Surgical techn
 | Covenant Health (New England) | [PFT Lab Respiratory Therapist- 8 Hours Weekly](https://carejobs.now/jobs/covenant-health-new-england/pft-lab-respiratory-therapist-8-hours-weekly?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashua, NH |  | Oct 19 |
 | Concord Hospital | [Respiratory Therapist/ Full Time / Nights](https://carejobs.now/jobs/concord-hospital/respiratory-therapist-full-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Concord, NH |  | Oct 14 |
 | Beth Israel Lahey Health | [Respiratory Therapist-Day Shift](https://carejobs.now/jobs/beth-israel-lahey-health/respiratory-therapist-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Exeter, NH | $40.40 - $60.03/hour | Oct 8 |
-| Covenant Health (New England) | [RESPIRATORY THERAPIST-- Overnights- $20,000 INCENTIVE!](https://carejobs.now/jobs/covenant-health-new-england/respiratory-therapist-overnights-20-000-incentive?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashua, NH |  | Aug 27 |
 | Concord Hospital | [Respiratory Therapist RRT / Full Time 36hr/week / Days / Laconia](https://carejobs.now/jobs/concord-hospital/respiratory-therapist-rrt-full-time-36hr-week-days-laconia?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Laconia, NH |  | Aug 19 |
 | Littleton Regional Healthcare | [Registered Respiratory Therapist--FT nights (no call)](https://carejobs.now/jobs/littleton-regional-healthcare/registered-respiratory-therapist-ft-nights-no-call?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Littleton, NH |  | Jun 30 |
 | Littleton Regional Healthcare | [Registered Respiratory Therapist FT Day/Night Rotator--no call](https://carejobs.now/jobs/littleton-regional-healthcare/registered-respiratory-therapist-ft-day-night-rotator-no-call?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Littleton, NH |  | Jun 29 |
@@ -64,10 +64,11 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (59), [Surgical techn
 
 ## Surgical technologists
 
-**52 open in New Hampshire. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $37.33 and $40.91, with $38.02 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/new-hampshire?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**51 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $36.97 and $40.17, with $37.33 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/new-hampshire?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Cheshire Medical Center | [Surgical Technician- Operating Room](https://carejobs.now/jobs/cheshire-medical-center/surgical-technician-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Keene, NH | $30.50 - $42.70/hour | Dec 29 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Nashua, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-nashua-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashua, NH | $1913/wk | Dec 28 |
 | Advantis Medical | [Travel Surgical Tech - Nashua, NH](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-nashua-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashua, NH | $2080/wk | Dec 28 |
 | TRS Healthcare | [Travel Certified Surgical Tech - OR - General Surgery - Nashua, NH](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-general-surgery-nashua-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashua, NH | $1852.92/wk | Dec 28 |
@@ -88,7 +89,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (59), [Surgical techn
 | Dartmouth Health | [Surgical Technologist II - Perioperative Services, Per diem](https://carejobs.now/jobs/dartmouth-health/surgical-technologist-ii-perioperative-services-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lebanon, NH |  | Nov 21 |
 | Mass General Brigham | [Surgical Tech](https://carejobs.now/jobs/mass-general-brigham/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Dover, NH |  | Nov 6 |
 | Alice Peck Day Memorial Hospital | [Certified Surgical Technologist (CST), Per Diem](https://carejobs.now/jobs/alice-peck-day-memorial-hospital/certified-surgical-technologist-cst-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lebanon, NH | $31.11 - $43.55/hour | Oct 29 |
-| Concord Hospital | [MOR Surgical Tech 2 CIP / Full Time](https://carejobs.now/jobs/concord-hospital/mor-surgical-tech-2-cip-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Laconia, NH |  | Oct 26 |
 | SolutionHealth | [Certified Surgical Technician (CST) - Operating Room - On Call Team (Sun - Thurs - Overnights)](https://carejobs.now/jobs/solutionhealth/certified-surgical-technician-cst-operating-room-on-call-team-sun-thurs-overnights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashua, NH |  | Oct 20 |
 | Dartmouth Health | [Surgical Technologist I - Operating Room](https://carejobs.now/jobs/dartmouth-health/surgical-technologist-i-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New London, NH |  | Oct 19 |
 | Dartmouth Health | [Surgical Technologist I - Operating Room , Per Diem](https://carejobs.now/jobs/dartmouth-health/surgical-technologist-i-operating-room-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New London, NH |  | Oct 19 |
@@ -101,7 +101,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (59), [Surgical techn
 
 ## Sterile processing technicians
 
-**12 open in New Hampshire. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $25.96 and $29.06, with $27.71 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/new-hampshire?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**12 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $25.96 and $29.06, with $27.71 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/new-hampshire?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

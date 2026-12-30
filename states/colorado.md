@@ -1,27 +1,28 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Colorado (2027)"
-description: "151 open respiratory therapist and surgical tech jobs in Colorado, at AdventHealth, CommonSpirit Health, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "151 open respiratory therapist and surgical tech jobs in Colorado, at Intermountain Health, AdventHealth, CommonSpirit Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Colorado (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Denver](../cities/denver-co.md) (18), [Englewood](../cities/englewood-co.md) (11), [Colorado Springs](../cities/colorado-springs-co.md) (6), [Montrose](../cities/montrose-co.md) (5)
+By city: [Denver](../cities/denver-co.md) (20), [Englewood](../cities/englewood-co.md) (11), [Colorado Springs](../cities/colorado-springs-co.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (58), [Surgical technologists](#surgical-technologists) (79), [Sterile processing technicians](#sterile-processing-technicians) (14)
+Jump to: [Respiratory therapists](#respiratory-therapists) (57), [Surgical technologists](#surgical-technologists) (79), [Sterile processing technicians](#sterile-processing-technicians) (15)
 
 ## Respiratory therapists
 
-**58 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.59 and $44.52, with $41.14 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/colorado?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**57 open in Colorado. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $38.59 and $44.52, with $41.14 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/colorado?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Englewood, CO - $1879 Est. Wkly - Englewood, CO](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-englewood-co-1879-est-wkly-englewood-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Englewood, CO | $1879.8/wk | Dec 29 |
+| ScionHealth | [Respiratory Therapist - Full Time Days](https://carejobs.now/jobs/scionhealth/respiratory-therapist-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Denver, CO |  | Dec 29 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Englewood, CO](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-englewood-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Englewood, CO | $1855/wk | Dec 29 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Aurora, CO](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-aurora-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Aurora, CO | $2,838-$3,613/wk | Dec 28 |
 | Human Touch Health Care | [Assistive Technology Professional (ATP) – DME/CRT Mobility Specialist](https://carejobs.now/jobs/human-touch-health-care/assistive-technology-professional-atp-dme-crt-mobility-specialist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Colorado Springs and Denver, CO | $100-$275/hr | Dec 28 |
@@ -47,27 +48,29 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (58), [Surgical techn
 | Arbor View Senior Living | [Respiratory Therapist - Arvada, CO](https://carejobs.now/jobs/arbor-view-senior-living/respiratory-therapist-arvada-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Arvada, CO | $45-$48/hr | Dec 9 |
 | Intermountain Health | [Registered Respiratory Therapist $20,000](https://carejobs.now/jobs/intermountain-health/registered-respiratory-therapist-20-000?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wheat Ridge and Denver, CO | $32.34-$54.93/hr | Dec 9 |
 | Critical Care Pulmonary and Sleep Associates | [Respiratory Therapist (RT)](https://carejobs.now/jobs/critical-care-pulmonary-and-sleep-associates/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Parker and Lakewood, CO | $34-$40/hr | Dec 3 |
+| Boulder Community Hospital | [RRT Internal Traveler](https://carejobs.now/jobs/boulder-community-hospital/rrt-internal-traveler?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boulder, CO | $65.00-$75.00/hr | Dec 2 |
 | Crestmoor Care Center | [Respiratory Therapist - Denver, CO](https://carejobs.now/jobs/crestmoor-care-center/respiratory-therapist-denver-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Denver, CO | $45-$48/hr | Dec 2 |
 | Denver Health | [Sr Registered Respiratory Therapist (Nights)](https://carejobs.now/jobs/denver-health/sr-registered-respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Denver, CO | $33.18 - $49.77 / hr | Dec 2 |
-| Boulder Community Hospital | [RRT Internal Traveler](https://carejobs.now/jobs/boulder-community-hospital/rrt-internal-traveler?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boulder, CO | $65.00-$75.00/hr | Dec 1 |
 | Aviva at Fitzsimons | [Respiratory Therapist - Aurora, CO](https://carejobs.now/jobs/aviva-at-fitzsimons/respiratory-therapist-aurora-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Aurora, CO | $45-$50/hr | Nov 30 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Rifle, CO](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-rifle-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rifle, CO | $2131/wk | Nov 27 |
 | Sevita | [Respiratory Therapy](https://carejobs.now/jobs/sevita/respiratory-therapy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Littleton, CO | $34-$48 hourly | Nov 23 |
 | Rotech Healthcare | [Respiratory Therapist (Grand Junction & Delta)](https://carejobs.now/jobs/rotech-healthcare/respiratory-therapist-grand-junction-delta?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grand Junction, CO | $29 to $37 per hour | Nov 19 |
-| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Colorado Springs and Littleton, CO |  | Nov 19 |
+| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Littleton, CO |  | Nov 19 |
 | Craig Hospital | [Respiratory Therapist (RT)](https://carejobs.now/jobs/craig-hospital/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Englewood, CO | $31.9-$45.94/hr | Nov 13 |
 | Craig Hospital | [Respiratory Therapist - Nights](https://carejobs.now/jobs/craig-hospital/respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Englewood, CO | $31.9-$45.94/hr | Nov 10 |
 | Craig Hospital | [Respiratory Therapist (RT) PRN](https://carejobs.now/jobs/craig-hospital/respiratory-therapist-rt-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Englewood, CO | $31.9-$45.94/hr | Nov 10 |
 | Banner Health | [Registered Respiratory Therapist RRT](https://carejobs.now/jobs/banner-health/registered-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Brush, CO |  | Nov 3 |
 | Storybrook Care and Rehab | [Respiratory Therapist](https://carejobs.now/jobs/storybrook-care-and-rehab/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Collins, CO | $37-$43/hr | Oct 29 |
-| ScionHealth | [Respiratory Therapist Full Time/ Days](https://carejobs.now/jobs/scionhealth/respiratory-therapist-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Denver, CO |  | Oct 21 |
 
 ## Surgical technologists
 
-**79 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $34.13 and $38.89, with $35.68 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/colorado?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**79 open in Colorado. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $34.08 and $38.83, with $35.30 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/colorado?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Denver, CO - $1583 Est. Wkly - Denver, CO](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-denver-co-1583-est-wkly-denver-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Denver, CO | $1583.26/wk | Dec 30 |
+| Cross Country Healthcare | [Travel Certified Operating Room Tech - Denver, CO](https://carejobs.now/jobs/cross-country-healthcare/travel-certified-operating-room-tech-denver-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Denver, CO | $1555/wk | Dec 29 |
+| TRS Healthcare | [Travel Certified Surgical Tech - OR - Operating Room - Denver, CO](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-operating-room-denver-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Denver, CO | $1574.58/wk | Dec 29 |
 | ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Centennial, CO - $1601 Est. Wkly - Centennial, CO](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-centennial-co-1601-est-wkly-centennial-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Centennial, CO | $1601/wk | Dec 25 |
 | Cross Country Healthcare | [Travel Certified Operating Room Tech - Englewood, CO](https://carejobs.now/jobs/cross-country-healthcare/travel-certified-operating-room-tech-englewood-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Englewood, CO | $1570/wk | Dec 24 |
 | TRS Healthcare | [Travel Certified Surgical Tech - OR - Operating Room - Centennial, CO](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-operating-room-centennial-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Centennial, CO | $1574.58/wk | Dec 24 |
@@ -76,17 +79,13 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (58), [Surgical techn
 | ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Thornton, CO - $1429 Est. Wkly - Thornton, CO](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-thornton-co-1429-est-wkly-thornton-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Thornton, CO | $1429.3/wk | Dec 23 |
 | Denver Health | [Surgical Technologist (Certified) Labor & Delivery - Nights](https://carejobs.now/jobs/denver-health/surgical-technologist-certified-labor-delivery-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Denver, CO | $29.57 - $42.88 / hr | Dec 23 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Tech - Montrose, CO](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-tech-montrose-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Montrose, CO | $1307/wk | Dec 22 |
-| Cross Country Healthcare | [Travel Certified Operating Room Tech - Thornton, CO](https://carejobs.now/jobs/cross-country-healthcare/travel-certified-operating-room-tech-thornton-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Thornton, CO | $1387/wk | Dec 22 |
 | TRS Healthcare | [Travel Certified Surgical Tech - OR - Operating Room - Thornton, CO](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-operating-room-thornton-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Thornton, CO | $1462.68/wk | Dec 22 |
-| ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - , CO - $1427 Est. Wkly - CO](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-co-1427-est-wkly-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Colorado | $1427.8/wk | Dec 19 |
 | Advantis Medical | [Travel Surgical Tech - Lone Tree, CO](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-lone-tree-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lone Tree, CO | $1531/wk | Dec 18 |
-| TRS Healthcare | [Travel Certified Surgical Tech - OR - Operating Room - Lone Tree, CO](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-operating-room-lone-tree-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lone Tree, CO | $1,463-$1,597/wk | Dec 18 |
 | Intermountain Health | [Surgical Technologist OB](https://carejobs.now/jobs/intermountain-health/surgical-technologist-ob?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wheat Ridge, CO | $22.10-$41.28/hr | Dec 18 |
 | Montrose Regional Health | [Certified Surgical/Scrub Tech - Surgical Services - PRN](https://carejobs.now/jobs/montrose-regional-health/certified-surgical-scrub-tech-surgical-services-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Montrose, CO | $26.14-$41.82/hr | Dec 18 |
 | Montrose Regional Health | [Certified Surgical/Scrub Technician - River Landing Surgery Center - Full Time - Days](https://carejobs.now/jobs/montrose-regional-health/certified-surgical-scrub-technician-river-landing-surgery-center-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Montrose, CO | $26.14-$41.82/hr | Dec 18 |
 | Advantis Medical | [Travel Surgical Tech - Frisco, CO](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-frisco-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Frisco, CO | $1989/wk | Dec 17 |
 | Orthopaedic & Spine Center of the Rockies | [Certified Surgical Technologist - PRN](https://carejobs.now/jobs/orthopaedic-and-spine-center-of-the-rockies/certified-surgical-technologist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Longmont and Loveland, CO | $28-$42/hr | Dec 17 |
-| Fresenius Medical Care | [Surgical Technologist - Denver, CO](https://carejobs.now/jobs/fresenius-medical-care/surgical-technologist-denver-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Denver, CO |  | Dec 15 |
 | AdventHealth | [Certified Surgical Technologist - PRN](https://carejobs.now/jobs/adventhealth/certified-surgical-technologist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Denver, CO | $22.46-$45.91/hr | Dec 15 |
 | AdventHealth | [CST Certified Surgical Tech Surgery Room Part Time Days AH Parker](https://carejobs.now/jobs/adventhealth/cst-certified-surgical-tech-surgery-room-part-time-days-ah-parker?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Parker, CO | $24.68 - $45.91/hour | Dec 15 |
 | Atlas Healthcare Partners | [Surgical Technologist-Surgery Center](https://carejobs.now/jobs/atlas-healthcare-partners/surgical-technologist-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Greeley, CO | $25.5-$43.88/hr | Dec 14 |
@@ -108,22 +107,24 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (58), [Surgical techn
 | Minimally Invasive Procedure Specialists | [Scrub Tech - Littleton, CO](https://carejobs.now/jobs/minimally-invasive-procedure-specialists/scrub-tech-littleton-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Littleton, CO | $24-$28/hr | Jul 17 |
 | San Luis Valley Health | [Medical Laboratory Scientist or Technician](https://carejobs.now/jobs/san-luis-valley-health/medical-laboratory-scientist-or-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alamosa, CO | $23.08-$40.38/hr | Mar 25 |
 | Vail Health | [Surgical Technologist - PRN](https://carejobs.now/jobs/vail-health/surgical-technologist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vail, CO | $33.11 - $52.80/hour | Jan 9, 2026 |
+| Vail Health | [Surgical Technologist](https://carejobs.now/jobs/vail-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vail, CO | $33.11 - $52.80/hour | Jan 9, 2026 |
 
 ## Sterile processing technicians
 
-**14 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $22.30 and $26.82, with $24.66 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/colorado?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**15 open in Colorado. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $24.10 and $28.59, with $25.60 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/colorado?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | AdventHealth | [Certified Sterile Processing Tech](https://carejobs.now/jobs/adventhealth/certified-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Castle Rock, CO | $19.57 - $31.63/hour | Dec 23 |
 | AdventHealth | [Sterile Processing Technician Certified Full Time Nights](https://carejobs.now/jobs/adventhealth/sterile-processing-technician-certified-full-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Littleton, CO | $19.77 - $31.63/hour | Dec 21 |
-| Montrose Regional Health | [Central Sterile Technician - Central Sterilizing - Full Time - Evenings](https://carejobs.now/jobs/montrose-regional-health/central-sterile-technician-central-sterilizing-full-time-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Montrose, CO | $17.27-$27.85/hr | Dec 18 |
-| CommonSpirit Health | [Sterile Processing Tech](https://carejobs.now/jobs/commonspirit-health/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Colorado Springs and Durango, CO | $15-$45.34/hr | Dec 16 |
+| CommonSpirit Health | [Sterile Processing Tech](https://carejobs.now/jobs/commonspirit-health/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Colorado Springs and Durango, CO | $18.51-$45.34/hr | Dec 16 |
 | CommonSpirit Health | [Sterile Processing Tech Certified](https://carejobs.now/jobs/commonspirit-health/sterile-processing-tech-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Colorado Springs, Westminster and 2 more, CO | $23-$37.44/hr | Dec 15 |
 | MB2 Dental | [Sterile Technician](https://carejobs.now/jobs/mb2-dental/sterile-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Denver, CO | $18-$22/hr | Dec 3 |
+| Intermountain Health | [Certified Sterile Processing Technician](https://carejobs.now/jobs/intermountain-health/certified-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wheat Ridge, CO | $28.59 Hourly | Dec 2 |
 | Banner Health | [Sterile Processing Technician II](https://carejobs.now/jobs/banner-health/sterile-processing-technician-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Greeley, CO |  | Dec 1 |
 | Denver Health | [Sterile Processing Technician (Non Certified) - Evenings](https://carejobs.now/jobs/denver-health/sterile-processing-technician-non-certified-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Denver, CO | $21.00 - $27.19 / hr | Dec 1 |
 | Grand River Health Main Campus | [Sterile Processing Technician](https://carejobs.now/jobs/grand-river-health-main-campus/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rifle, CO | $22.07-$27.55/hr | Nov 13 |
+| Vail Health | [Sterile Processing Tech - Evenings](https://carejobs.now/jobs/vail-health/sterile-processing-tech-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vail, CO | $23.40 - $29.48/hour | Oct 22 |
 | Orthopaedic & Spine Center of the Rockies | [Instrument Technician](https://carejobs.now/jobs/orthopaedic-and-spine-center-of-the-rockies/instrument-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Loveland, CO | $18-$25/hr | Oct 20 |
 | Kaiser Permanente | [Instrument Technician II-Night position](https://carejobs.now/jobs/kaiser-permanente/instrument-technician-ii-night-position?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Aurora, CO | $27.52-$37.1/hr | Oct 7 |
 | Boulder Community Hospital | [Sterile Processing Tech Advanced](https://carejobs.now/jobs/boulder-community-hospital/sterile-processing-tech-advanced?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boulder, CO | $14.1-$21.14/hr | Sep 16 |

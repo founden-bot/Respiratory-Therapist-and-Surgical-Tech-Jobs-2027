@@ -5,9 +5,9 @@ description: "35 open respiratory therapist and surgical tech jobs in St. Louis,
 
 # Respiratory Therapist and Surgical Tech Jobs in St. Louis, MO (2027)
 
-**35 open respiratory therapist and surgical tech jobs in St. Louis, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Missouri: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**35 open respiratory therapist and surgical tech jobs in St. Louis, MO, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Missouri: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Missouri](../states/missouri.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -20,11 +20,11 @@ description: "35 open respiratory therapist and surgical tech jobs in St. Louis,
 | Mercy | [Registered Respiratory Therapist-Child - Mercy Hospital STL](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-child-mercy-hospital-stl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 3 |
 | Mercy | [Registered Respiratory Therapist/FT Nights Mercy Hospital STL](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-ft-nights-mercy-hospital-stl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 3 |
 | Mercy | [Registered Respiratory Therapist/Days/Mercy Hospital STL](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-days-mercy-hospital-stl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Oct 7 |
+| SSM Health | [Respiratory Care Practitioner (RRT)](https://carejobs.now/jobs/ssm-health/respiratory-care-practitioner-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 29 |
+| SSM Health | [Sterile Processing Technician Certified](https://carejobs.now/jobs/ssm-health/sterile-processing-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 29 |
 | AdaptHealth | [Field Respiratory Therapist](https://carejobs.now/jobs/adapthealth/field-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 28 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - St. Louis, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-st-louis-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1862/wk | Dec 28 |
 | Mercy | [Sterile Processing Instrument Technician](https://carejobs.now/jobs/mercy/sterile-processing-instrument-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 28 |
-| SSM Health | [Respiratory Care Practitioner (RRT)](https://carejobs.now/jobs/ssm-health/respiratory-care-practitioner-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 28 |
-| SSM Health | [Sterile Processing Technician Certified](https://carejobs.now/jobs/ssm-health/sterile-processing-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 28 |
 | ScionHealth | [Respiratory Therapist PRN Nights](https://carejobs.now/jobs/scionhealth/respiratory-therapist-prn-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 28 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Saint Louis, MO](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-saint-louis-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,940-$2,160/wk | Dec 28 |
 | SSM Health | [Surgical Technologist](https://carejobs.now/jobs/ssm-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 24 |

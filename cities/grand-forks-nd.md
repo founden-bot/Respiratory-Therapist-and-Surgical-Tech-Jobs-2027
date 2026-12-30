@@ -5,9 +5,9 @@ description: "10 open respiratory therapist and surgical tech jobs in Grand Fork
 
 # Respiratory Therapist and Surgical Tech Jobs in Grand Forks, ND (2027)
 
-**10 open respiratory therapist and surgical tech jobs in Grand Forks, ND, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in North Dakota: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/north-dakota?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/north-dakota?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/north-dakota?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**10 open respiratory therapist and surgical tech jobs in Grand Forks, ND, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in North Dakota: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/north-dakota?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/north-dakota?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/north-dakota?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in North Dakota](../states/north-dakota.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -15,7 +15,7 @@ description: "10 open respiratory therapist and surgical tech jobs in Grand Fork
 |---|---|---|---|
 | Ventura MedStaff | [Travel Respiratory Therapist - Grand Forks, ND](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-grand-forks-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,491-$2,658/wk | Dec 25 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Grand Forks, ND](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-grand-forks-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,422-$2,457/wk | Dec 23 |
-| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Grand Forks, ND](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-grand-forks-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,839-$2,455/wk | Dec 23 |
+| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Grand Forks, ND](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-grand-forks-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,873-$2,455/wk | Dec 23 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Grand Forks, ND](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-grand-forks-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2593.08/wk | Dec 23 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Grand Forks, ND - $2501 Est. Wkly - Grand Forks, ND](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-grand-forks-nd-2501-est-wkly-grand?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2501.8/wk | Dec 17 |
 | Advantis Medical | [Travel NICU Respiratory Therapist - Grand Forks, ND](https://carejobs.now/jobs/advantis-medical/travel-nicu-respiratory-therapist-grand-forks-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2429/wk | Dec 16 |

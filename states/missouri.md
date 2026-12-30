@@ -1,23 +1,23 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Missouri (2027)"
-description: "279 open respiratory therapist and surgical tech jobs in Missouri, at Mercy, BJC HealthCare, CoxHealth and others, with the pay each posting states. Updated every day."
+description: "278 open respiratory therapist and surgical tech jobs in Missouri, at Mercy, BJC HealthCare, CoxHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Missouri (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [St. Louis](../cities/st-louis-mo.md) (35), [Springfield](../cities/springfield-mo.md) (18), [Kansas City](../cities/kansas-city-mo.md) (15), [Cape Girardeau](../cities/cape-girardeau-mo.md) (6), [Columbia](../cities/columbia-mo.md) (6), [Joplin](../cities/joplin-mo.md) (5), [St. Joseph](../cities/st-joseph-mo.md) (5), [Washington](../cities/washington-mo.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (169), [Surgical technologists](#surgical-technologists) (81), [Sterile processing technicians](#sterile-processing-technicians) (29)
+Jump to: [Respiratory therapists](#respiratory-therapists) (167), [Surgical technologists](#surgical-technologists) (81), [Sterile processing technicians](#sterile-processing-technicians) (30)
 
 ## Respiratory therapists
 
-**169 open in Missouri. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $32.41 and $37.58, with $36.00 in the middle. The 56 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**167 open in Missouri. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $32.41 and $37.58, with $36.00 in the middle. The 56 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -40,18 +40,16 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (169), [Surgical tech
 | Mercy | [Respiratory Therapist - Mercy Hospital Lebanon, Nights - Full Time, Part Time, PRN](https://carejobs.now/jobs/mercy/respiratory-therapist-mercy-hospital-lebanon-nights-full-time-part-time-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lebanon, MO |  | Oct 1 |
 | Mercy | [Respiratory Therapist- GIG/Flex/Per Diem/PRN - Mercy Washington and Surrounding Communities](https://carejobs.now/jobs/mercy/respiratory-therapist-gig-flex-per-diem-prn-mercy-washington-and-surrounding-communities?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Washington, MO | $35/hr | Jul 31 |
 | Mercy | [Respiratory Therapist- GIG/Flex/Per Diem/PRN - Springfield](https://carejobs.now/jobs/mercy/respiratory-therapist-gig-flex-per-diem-prn-springfield?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, MO | $35/hr | Jul 27 |
+| SSM Health | [Respiratory Care Practitioner (RRT)](https://carejobs.now/jobs/ssm-health/respiratory-care-practitioner-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, St. Charles and 3 more, MO |  | Dec 29 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - St. Louis, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-st-louis-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO | $1862/wk | Dec 28 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Saint Louis, MO](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-saint-louis-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO | $1,940-$2,160/wk | Dec 28 |
 | AdaptHealth | [Field Respiratory Therapist](https://carejobs.now/jobs/adapthealth/field-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO |  | Dec 28 |
 | North Kansas City Hospital | [Respiratory Therapist (Reg) - Nights](https://carejobs.now/jobs/north-kansas-city-hospital/respiratory-therapist-reg-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | North Kansas City, MO |  | Dec 28 |
 | ScionHealth | [Respiratory Therapist PRN Nights](https://carejobs.now/jobs/scionhealth/respiratory-therapist-prn-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City and St. Louis, MO |  | Dec 28 |
-| SSM Health | [Respiratory Care Practitioner (RRT)](https://carejobs.now/jobs/ssm-health/respiratory-care-practitioner-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, St. Charles and 3 more, MO |  | Dec 28 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Cape Girardeau, MO](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-cape-girardeau-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cape Girardeau, MO | $1751/wk | Dec 27 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Springfield, MO](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-springfield-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, MO | $1751/wk | Dec 27 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Saint Louis, MO](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-saint-louis-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO | $1,975-$2,656/wk | Dec 24 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Saint Louis, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-saint-louis-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO | $2,103-$3,024/wk | Dec 23 |
-| TRS Healthcare | [Travel Registered Respiratory Therapist - General - Bolivar, MO](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-bolivar-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bolivar, MO | $1985.4/wk | Dec 23 |
-| Phelps Health | [Respiratory Therapist](https://carejobs.now/jobs/phelps-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Missouri |  | Dec 23 |
 | University Health (Kansas City) | [Respiratory Therapist - Respiratory Therapy - UH Truman Medical Center (6 days bi-weekly, 6:45p-7:15a)](https://carejobs.now/jobs/university-health-kansas-city/respiratory-therapist-respiratory-therapy-uh-truman-medical-center-6-days-bi-weekly-6-45p?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, MO |  | Dec 23 |
 | Quipt Home Medical | [Respiratory Therapist](https://carejobs.now/jobs/quipt-home-medical/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gladstone, MO |  | Dec 22 |
 | Bluebird Wellness and Rehabilitation | [Respiratory Therapist](https://carejobs.now/jobs/bluebird-wellness-and-rehabilitation/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO |  | Dec 22 |
@@ -77,13 +75,17 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (169), [Surgical tech
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Washington, MO](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-washington-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Washington, MO | $1939.68/wk | Dec 14 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Saint Louis, MO](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-saint-louis-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO | $2007/wk | Dec 11 |
 | Advantis Medical | [Travel NICU Respiratory Therapist - Joplin, MO](https://carejobs.now/jobs/advantis-medical/travel-nicu-respiratory-therapist-joplin-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Joplin, MO | $1866/wk | Dec 11 |
+| Advantis Medical | [Travel Registered Respiratory Therapist - Saint Charles, MO](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-saint-charles-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Charles, MO | $2035/wk | Dec 10 |
+| Freeman Health System | [Respiratory Therapist - RRT / Freeman Bentonville / Full-Time](https://carejobs.now/jobs/freeman-health-system/respiratory-therapist-rrt-freeman-bentonville-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Missouri |  | Dec 10 |
 
 ## Surgical technologists
 
-**81 open in Missouri. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $34.16 and $35.10, with $34.19 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**81 open in Missouri. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $34.16 and $35.10, with $34.19 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| CHS (Community Health Systems) | [Surgical Tech](https://carejobs.now/jobs/chs-community-health-systems/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Poplar Bluff, MO |  | Dec 29 |
+| Surgery Partners | [Surgical Tech PT - Warrensburg](https://carejobs.now/jobs/surgery-partners/surgical-tech-pt-warrensburg?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Warrensburg, MO |  | Dec 29 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Springfield, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-springfield-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, MO | $1904/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Certified Operating Room Tech - Springfield, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-certified-operating-room-tech-springfield-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, MO | $1692/wk | Dec 28 |
 | TRS Healthcare | [Travel Certified Surgical Tech - OR - Operating Room - Springfield, MO](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-operating-room-springfield-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, MO | $1,806-$1,918/wk | Dec 28 |
@@ -94,8 +96,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (169), [Surgical tech
 | SSM Health | [Surgical Technologist](https://carejobs.now/jobs/ssm-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fenton, St. Louis and 2 more, MO |  | Dec 24 |
 | SSM Health | [Surgical Technologist Certified](https://carejobs.now/jobs/ssm-health/surgical-technologist-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, Lake St. Louis and 1 more, MO |  | Dec 24 |
 | TRS Healthcare | [Travel Certified Surgical Tech - OR - Operating Room - Saint Louis, MO](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-operating-room-saint-louis-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO | $1917.66/wk | Dec 23 |
-| Saint Luke's Health System | [Surgical Technologist](https://carejobs.now/jobs/saint-lukes-health-system/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lee's Summit and Kansas City, MO |  | Dec 23 |
-| CHS (Community Health Systems) | [Surgical Tech](https://carejobs.now/jobs/chs-community-health-systems/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Poplar Bluff, MO |  | Dec 21 |
 | CoxHealth | [Surgical Technologist - Labor and Delivery - Day Shift](https://carejobs.now/jobs/coxhealth/surgical-technologist-labor-and-delivery-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, MO |  | Dec 21 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Perryville, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-perryville-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Perryville, MO | $1692/wk | Dec 18 |
 | MU Health Care | [Certified Surgical Technologist MOI](https://carejobs.now/jobs/mu-health-care/certified-surgical-technologist-moi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbia, MO | $27.21 to $42.99 per hour | Dec 18 |
@@ -104,6 +104,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (169), [Surgical tech
 | Mercy | [Surgical Technologist - Clayton Clarkson Surgery Center](https://carejobs.now/jobs/mercy/surgical-technologist-clayton-clarkson-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO |  | Dec 16 |
 | University Health (Kansas City) | [Operating Room Surgical Technologist - Lakewood Medical Center](https://carejobs.now/jobs/university-health-kansas-city/operating-room-surgical-technologist-lakewood-medical-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Missouri |  | Dec 16 |
 | CHS (Community Health Systems) | [Certified Surgical Technologist - PRN](https://carejobs.now/jobs/chs-community-health-systems/certified-surgical-technologist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kirksville, MO |  | Dec 15 |
+| Saint Luke's Health System | [Surgical Technologist](https://carejobs.now/jobs/saint-lukes-health-system/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, MO |  | Dec 15 |
 | BJC HealthCare | [Surgical Technologist](https://carejobs.now/jobs/bjc-healthcare/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, Sullivan and 1 more, MO | $29.91-$38.47/hr | Dec 14 |
 | MU Health Care | [Surgical Technologist, University Hospital](https://carejobs.now/jobs/mu-health-care/surgical-technologist-university-hospital?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbia, MO | $27.21 to $42.99 per hour | Dec 14 |
 | Mosaic Life Care | [Surgical Technologist - Operating Room](https://carejobs.now/jobs/mosaic-life-care/surgical-technologist-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Joseph, MO |  | Dec 10 |
@@ -117,7 +118,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (169), [Surgical tech
 | Surgery Partners | [Certified Surgical Technologist - Timberlake Surgery Center](https://carejobs.now/jobs/surgery-partners/certified-surgical-technologist-timberlake-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ballwin, MO |  | Nov 24 |
 | Advantis Medical | [Travel Surgical Tech - Kansas City, MO](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-kansas-city-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, MO | $1190/wk | Nov 23 |
 | Surgery Partners | [Certified Surgical Technician OR PRN- St Louis Multispecialty](https://carejobs.now/jobs/surgery-partners/certified-surgical-technician-or-prn-st-louis-multispecialty?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ballwin, MO |  | Nov 20 |
-| Surgery Partners | [Surgical Tech PT - Warrensburg](https://carejobs.now/jobs/surgery-partners/surgical-tech-pt-warrensburg?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Warrensburg, MO |  | Nov 16 |
 | CoxHealth | [Surgical Technologist I Cert (N)](https://carejobs.now/jobs/coxhealth/surgical-technologist-i-cert-n?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, MO |  | Nov 12 |
 | CoxHealth | [Surgical Technologist II Float Cert (N)](https://carejobs.now/jobs/coxhealth/surgical-technologist-ii-float-cert-n?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, MO |  | Nov 12 |
 | Ozarks Healthcare | [Surgical Tech - Surgery](https://carejobs.now/jobs/ozarks-healthcare/surgical-tech-surgery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | West Plains, MO |  | Nov 10 |
@@ -127,13 +127,14 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (169), [Surgical tech
 
 ## Sterile processing technicians
 
-**29 open in Missouri. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $23.62 and $26.65, with $26.45 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**30 open in Missouri. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $22.51 and $26.49, with $25.30 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| MU Health Care | [Sterile Processing Tech PRN](https://carejobs.now/jobs/mu-health-care/sterile-processing-tech-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbia, MO | $27.84 per hour | Dec 28 |
+| MU Health Care | [Sterile Processing Technician](https://carejobs.now/jobs/mu-health-care/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbia, MO | $17.92 to $28.27 per hour | Dec 29 |
+| Saint Luke's Health System | [Team Lead Sterile Processing Complex Care](https://carejobs.now/jobs/saint-lukes-health-system/team-lead-sterile-processing-complex-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, MO |  | Dec 29 |
+| SSM Health | [Sterile Processing Technician Certified](https://carejobs.now/jobs/ssm-health/sterile-processing-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Richmond Heights and St. Louis, MO |  | Dec 29 |
 | Mercy | [Sterile Processing Instrument Technician](https://carejobs.now/jobs/mercy/sterile-processing-instrument-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO |  | Dec 28 |
-| SSM Health | [Sterile Processing Technician Certified](https://carejobs.now/jobs/ssm-health/sterile-processing-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Richmond Heights and St. Louis, MO |  | Dec 28 |
 | SSM Health | [Sterile Processing Technician](https://carejobs.now/jobs/ssm-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lake St. Louis, MO |  | Dec 23 |
 | Saint Luke's Health System | [Sterile Processing Technician Complex Care](https://carejobs.now/jobs/saint-lukes-health-system/sterile-processing-technician-complex-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, MO |  | Dec 22 |
 | MU Health Care | [Certified Sterile Processing Technician](https://carejobs.now/jobs/mu-health-care/certified-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbia, MO | $20.58 to $32.49 per hour | Dec 21 |
@@ -155,6 +156,5 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (169), [Surgical tech
 | Children's Mercy KC | [Sterile Processing Technician III](https://carejobs.now/jobs/childrens-mercy-kc/sterile-processing-technician-iii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, MO | $21.93/hr | Oct 19 |
 | BJC HealthCare | [Sterile Processing Technician II - PRN](https://carejobs.now/jobs/bjc-healthcare/sterile-processing-technician-ii-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | O'Fallon, MO | $22-$28.6/hr | Oct 13 |
 | BJC HealthCare | [Sterile Processing Technician II](https://carejobs.now/jobs/bjc-healthcare/sterile-processing-technician-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis and St. Peters, MO | $22-$31.53/hr | Oct 7 |
-| Saint Luke's Health System | [Sterile Processing Tech Clinic](https://carejobs.now/jobs/saint-lukes-health-system/sterile-processing-tech-clinic?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, MO |  | Oct 7 |
 | University Health (Kansas City) | [PRN Sterile Processing Technician-Surgery Center, Monday-Friday No call Weekends or Holidays](https://carejobs.now/jobs/university-health-kansas-city/prn-sterile-processing-technician-surgery-center-monday-friday-no-call-weekends-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Missouri |  | Jun 23 |
 

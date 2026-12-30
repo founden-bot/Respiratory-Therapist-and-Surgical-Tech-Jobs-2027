@@ -1,18 +1,19 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Las Vegas, NV (2027)"
-description: "10 open respiratory therapist and surgical tech jobs in Las Vegas, Nevada, with the pay each posting states. Updated every day."
+description: "11 open respiratory therapist and surgical tech jobs in Las Vegas, Nevada, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Las Vegas, NV (2027)
 
-**10 open respiratory therapist and surgical tech jobs in Las Vegas, NV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Nevada: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**11 open respiratory therapist and surgical tech jobs in Las Vegas, NV, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Nevada: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Nevada](../states/nevada.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| UnitedHealth Group | [Surgical Technologist](https://carejobs.now/jobs/unitedhealth-group/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $20-$37/hr | Dec 29 |
 | UnitedHealth Group | [Sterile Processing Tech](https://carejobs.now/jobs/unitedhealth-group/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $18 - $32 per hour | Dec 23 |
 | Lincare | [Respiratory Therapist](https://carejobs.now/jobs/lincare/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 22 |
 | ScionHealth | [Respiratory Therapist Per Diem Nights](https://carejobs.now/jobs/scionhealth/respiratory-therapist-per-diem-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $28.41-$48.12/hr | Dec 22 |

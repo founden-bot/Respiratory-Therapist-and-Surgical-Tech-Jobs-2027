@@ -1,26 +1,28 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Arizona (2027)"
-description: "227 open respiratory therapist and surgical tech jobs in Arizona, at Banner Health, CommonSpirit Health, HonorHealth and others, with the pay each posting states. Updated every day."
+description: "224 open respiratory therapist and surgical tech jobs in Arizona, at Banner Health, CommonSpirit Health, HonorHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Arizona (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Phoenix](../cities/phoenix-az.md) (26), [Tucson](../cities/tucson-az.md) (15), [Mesa](../cities/mesa-az.md) (9), [Flagstaff](../cities/flagstaff-az.md) (8), [Chandler](../cities/chandler-az.md) (5), [Goodyear](../cities/goodyear-az.md) (5), [Prescott](../cities/prescott-az.md) (5), [Scottsdale](../cities/scottsdale-az.md) (5)
+By city: [Phoenix](../cities/phoenix-az.md) (26), [Tucson](../cities/tucson-az.md) (17), [Flagstaff](../cities/flagstaff-az.md) (8), [Mesa](../cities/mesa-az.md) (8), [Chandler](../cities/chandler-az.md) (5), [Goodyear](../cities/goodyear-az.md) (5), [Prescott](../cities/prescott-az.md) (5), [Scottsdale](../cities/scottsdale-az.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (124), [Surgical technologists](#surgical-technologists) (78), [Sterile processing technicians](#sterile-processing-technicians) (25)
+Jump to: [Respiratory therapists](#respiratory-therapists) (122), [Surgical technologists](#surgical-technologists) (77), [Sterile processing technicians](#sterile-processing-technicians) (25)
 
 ## Respiratory therapists
 
-**124 open in Arizona. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.55 and $45.00, with $42.29 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/arizona?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**122 open in Arizona. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $40.55 and $45.00, with $43.30 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/arizona?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Advantis Medical | [Travel Registered Respiratory Therapist - Tucson, AZ](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ | $2116/wk | Dec 29 |
+| TRS Healthcare | [Travel Registered Respiratory Therapist - General - Tucson, AZ](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ | $1,714-$2,193/wk | Dec 29 |
 | Mayo Clinic | [Respiratory Therapist - Mayo Clinic Store](https://carejobs.now/jobs/mayo-clinic/respiratory-therapist-mayo-clinic-store?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ | $30.86-$41.66/hr | Dec 28 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Phoenix, AZ](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-phoenix-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ | $1,719-$2,389/wk | Dec 25 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Show Low, AZ](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-show-low-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Show Low, AZ | $1989/wk | Dec 23 |
@@ -37,7 +39,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (124), [Surgical tech
 | HonorHealth | [Respiratory Therapist - Nights - Four Peaks](https://carejobs.now/jobs/honorhealth/respiratory-therapist-nights-four-peaks?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mesa, AZ |  | Dec 21 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Phoenix, AZ](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-phoenix-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ | $1,713-$2,315/wk | Dec 18 |
 | Cross Country Healthcare | [Travel Respiratory Therapist - Sierra Vista, AZ](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-sierra-vista-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sierra Vista, AZ | $1622/wk | Dec 18 |
-| TRS Healthcare | [Travel Registered Respiratory Therapist - General - Mesa, AZ](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-mesa-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mesa, AZ | $2193.12/wk | Dec 18 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Prescott Valley, AZ](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-prescott-valley-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Prescott Valley, AZ | $1959/wk | Dec 18 |
 | Banner Health | [Registered Respiratory Therapist Vascular Access Specialist](https://carejobs.now/jobs/banner-health/registered-respiratory-therapist-vascular-access-specialist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mesa, AZ |  | Dec 18 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Prescott Valley, AZ](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-prescott-valley-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Prescott Valley, AZ | $1911/wk | Dec 18 |
@@ -46,7 +47,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (124), [Surgical tech
 | Tucson Medical Center | [Respiratory Therapist II - Tucson, AZ](https://carejobs.now/jobs/tucson-medical-center/respiratory-therapist-ii-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ |  | Dec 17 |
 | Select Medical | [Respiratory Therapist - Full Time](https://carejobs.now/jobs/select-medical/respiratory-therapist-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ |  | Dec 17 |
 | Select Medical | [Respiratory Therapist - Full Time Nights](https://carejobs.now/jobs/select-medical/respiratory-therapist-full-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ |  | Dec 17 |
-| Advantis Medical | [Travel Registered Respiratory Therapist - Havasu, AZ](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-havasu-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Havasu, AZ | $1,865-$2,307/wk | Dec 16 |
 | Select Medical | [Respiratory Therapist PRN](https://carejobs.now/jobs/select-medical/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, Scottsdale and 2 more, AZ |  | Dec 16 |
 | CommonSpirit Health | [Respiratory Therapist](https://carejobs.now/jobs/commonspirit-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Prescott, Phoenix and 1 more, AZ | $24.27-$58.77/hr | Dec 16 |
 | Rotech Healthcare | [Respiratory Therapist](https://carejobs.now/jobs/rotech-healthcare/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Flagstaff, AZ |  | Dec 15 |
@@ -64,17 +64,19 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (124), [Surgical tech
 
 ## Surgical technologists
 
-**78 open in Arizona. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $34.69 and $38.21, with $38.21 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/arizona?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**77 open in Arizona. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $34.69 and $38.21, with $38.21 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/arizona?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| CHS (Community Health Systems) | [Surgical Tech Full Time Day Shift](https://carejobs.now/jobs/chs-community-health-systems/surgical-tech-full-time-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ |  | Dec 29 |
+| CHS (Community Health Systems) | [Surgical Tech](https://carejobs.now/jobs/chs-community-health-systems/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oro Valley, AZ |  | Dec 29 |
+| Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Phoenix, AZ](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-phoenix-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ | $1,371-$1,555/wk | Dec 28 |
 | Banner Health | [Surgical Technologist CVOR Cardiovascular Operating Room](https://carejobs.now/jobs/banner-health/surgical-technologist-cvor-cardiovascular-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ |  | Dec 28 |
 | Advantis Medical | [Travel Surgical Tech - Phoenix, AZ](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-phoenix-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ | $1441/wk | Dec 25 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Tech - Goodyear, AZ](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-tech-goodyear-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Goodyear, AZ | $1242/wk | Dec 24 |
 | City of Hope | [Sr. Surgical Technologist](https://carejobs.now/jobs/city-of-hope/sr-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Goodyear, AZ |  | Dec 24 |
+| TRS Healthcare | [Travel Surgical Tech - OR - Operating Room - Phoenix, AZ](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-operating-room-phoenix-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ | $1484.22/wk | Dec 23 |
 | Banner Health | [Senior Intraop Surgical Technologist Neuro](https://carejobs.now/jobs/banner-health/senior-intraop-surgical-technologist-neuro?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ |  | Dec 23 |
-| CHS (Community Health Systems) | [Surgical Tech](https://carejobs.now/jobs/chs-community-health-systems/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oro Valley, AZ |  | Dec 21 |
-| Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Phoenix, AZ](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-phoenix-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ | $1371/wk | Dec 21 |
 | Atlas Healthcare Partners | [Surgical Technician - PRN](https://carejobs.now/jobs/atlas-healthcare-partners/surgical-technician-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Scottsdale, Queen Creek and 1 more, AZ | $38/hr | Dec 21 |
 | Tucson Medical Center | [Surgical Technician - Ortho/Neuro Operating Room - Tucson, AZ](https://carejobs.now/jobs/tucson-medical-center/surgical-technician-ortho-neuro-operating-room-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ |  | Dec 21 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Operating Room Open Heart - Phoenix, AZ](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-operating-room-open-heart-phoenix-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ | $2813/wk | Dec 17 |
@@ -89,7 +91,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (124), [Surgical tech
 | City of Hope | [Sr. Surgical Technician - PRN](https://carejobs.now/jobs/city-of-hope/sr-surgical-technician-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Goodyear, AZ |  | Dec 10 |
 | HonorHealth | [Surgical Tech - Weekend Nights](https://carejobs.now/jobs/honorhealth/surgical-tech-weekend-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Scottsdale, AZ |  | Dec 7 |
 | Mayo Clinic | [Surgical Technologist, Surgical Resource Pool](https://carejobs.now/jobs/mayo-clinic/surgical-technologist-surgical-resource-pool?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ | $30.54-$45.87/hr | Dec 2 |
-| CHS (Community Health Systems) | [Surgical Tech Full Time Day Shift](https://carejobs.now/jobs/chs-community-health-systems/surgical-tech-full-time-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ |  | Nov 30 |
 | TRS Healthcare | [Travel Surgical Tech - OR - CVOR - Chandler, AZ](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-cvor-chandler-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chandler, AZ | $1585.74/wk | Nov 29 |
 | American Vision Partners | [Scrub Tech](https://carejobs.now/jobs/american-vision-partners/scrub-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Scottsdale, Sierra Vista and 1 more, AZ |  | Nov 26 |
 | HonorHealth | [Surgical Tech Nights](https://carejobs.now/jobs/honorhealth/surgical-tech-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mesa, AZ |  | Nov 25 |
@@ -100,7 +101,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (124), [Surgical tech
 | Northern Arizona Healthcare | [CVOR Scrub Technician - Flagstaff, AZ](https://carejobs.now/jobs/northern-arizona-healthcare/cvor-scrub-technician-flagstaff-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Flagstaff, AZ |  | Nov 9 |
 | Northern Arizona Healthcare | [OR Scrub Technician, 32 hours - Cottonwood, AZ](https://carejobs.now/jobs/northern-arizona-healthcare/or-scrub-technician-32-hours-cottonwood-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cottonwood, AZ |  | Nov 9 |
 | Northern Arizona Healthcare | [OR Scrub Technician, Main OR, 36 hrs - Flagstaff, AZ](https://carejobs.now/jobs/northern-arizona-healthcare/or-scrub-technician-main-or-36-hrs-flagstaff-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Flagstaff, AZ |  | Nov 9 |
-| TRS Healthcare | [Travel Surgical Tech - OR - General Surgery - Phoenix, AZ](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-general-surgery-phoenix-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ | $1207.74/wk | Nov 8 |
 | Mayo Clinic | [Surgical Technologist - Surgical Oncology](https://carejobs.now/jobs/mayo-clinic/surgical-technologist-surgical-oncology?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ | $30.54-$45.87/hr | Nov 5 |
 | CommonSpirit Health | [CVOR Surgical Technician](https://carejobs.now/jobs/commonspirit-health/cvor-surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chandler and Prescott, AZ | $32.38-$50.58/hr | Nov 4 |
 | Kingman Regional Medical Center | [Surgical Technologist-Certified-6102](https://carejobs.now/jobs/kingman-regional-medical-center/surgical-technologist-certified-6102?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kingman, AZ |  | Nov 4 |
@@ -111,7 +111,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (124), [Surgical tech
 
 ## Sterile processing technicians
 
-**25 open in Arizona. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $23.51 and $30.17, with $24.36 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/arizona?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**25 open in Arizona. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.51 and $31.93, with $24.36 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/arizona?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -120,7 +120,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (124), [Surgical tech
 | Banner Health | [Sterile Processing Technician](https://carejobs.now/jobs/banner-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gilbert, AZ |  | Dec 21 |
 | HonorHealth | [Central Sterile Processing Tech Mids](https://carejobs.now/jobs/honorhealth/central-sterile-processing-tech-mids?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mesa, AZ |  | Dec 18 |
 | Mayo Clinic | [Sterile Processing Instrument Tech II, Mid-Shift](https://carejobs.now/jobs/mayo-clinic/sterile-processing-instrument-tech-ii-mid-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ | $20.46-$28.25/hr | Dec 16 |
-| CommonSpirit Health | [Sterile Processing Tech](https://carejobs.now/jobs/commonspirit-health/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chandler, AZ | $15-$45.34/hr | Dec 16 |
+| CommonSpirit Health | [Sterile Processing Tech](https://carejobs.now/jobs/commonspirit-health/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chandler, AZ | $18.51-$45.34/hr | Dec 16 |
 | Tucson Medical Center | [Sterile Processing Tech - Coordinator - Tucson, AZ](https://carejobs.now/jobs/tucson-medical-center/sterile-processing-tech-coordinator-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ |  | Dec 15 |
 | Tucson Medical Center | [Sterile Processing Technician I - Tucson, AZ](https://carejobs.now/jobs/tucson-medical-center/sterile-processing-technician-i-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ |  | Dec 15 |
 | Atlas Healthcare Partners | [Certified Sterile Processing Technician - PRN](https://carejobs.now/jobs/atlas-healthcare-partners/certified-sterile-processing-technician-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mesa, AZ | $32/hr | Dec 15 |

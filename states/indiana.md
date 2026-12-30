@@ -1,27 +1,31 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Indiana (2027)"
-description: "270 open respiratory therapist and surgical tech jobs in Indiana, at Ascension, ARMStaffing, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "272 open respiratory therapist and surgical tech jobs in Indiana, at Ascension, CHS (Community Health Systems), Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Indiana (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Fort Wayne](../cities/fort-wayne-in.md) (16), [Indianapolis](../cities/indianapolis-in.md) (15), [Newburgh](../cities/newburgh-in.md) (11), [Evansville](../cities/evansville-in.md) (9), [Mishawaka](../cities/mishawaka-in.md) (7), [New Albany](../cities/new-albany-in.md) (6), [Lafayette](../cities/lafayette-in.md) (5), [Merrillville](../cities/merrillville-in.md) (5)
+By city: [Fort Wayne](../cities/fort-wayne-in.md) (16), [Indianapolis](../cities/indianapolis-in.md) (15), [Newburgh](../cities/newburgh-in.md) (10), [Evansville](../cities/evansville-in.md) (9), [Mishawaka](../cities/mishawaka-in.md) (7), [Merrillville](../cities/merrillville-in.md) (5), [New Albany](../cities/new-albany-in.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (143), [Surgical technologists](#surgical-technologists) (98), [Sterile processing technicians](#sterile-processing-technicians) (29)
+Jump to: [Respiratory therapists](#respiratory-therapists) (144), [Surgical technologists](#surgical-technologists) (98), [Sterile processing technicians](#sterile-processing-technicians) (30)
 
 ## Respiratory therapists
 
-**143 open in Indiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $37.50 and $39.58, with $39.50 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/indiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**144 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $37.50 and $39.58, with $39.54 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/indiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Franciscan Health | [Travel Respiratory Therapist](https://carejobs.now/jobs/franciscan-health/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Indianapolis, Rensselaer and 4 more, IN |  | May 27 |
+| Ascension | [Registered Respiratory Therapist](https://carejobs.now/jobs/ascension/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Evansville and Indianapolis, IN | $21.36-$50.71/hr | Dec 29 |
+| CHS (Community Health Systems) | [Respiratory Therapist (RRT) Nights - INCREASED PAY RATES!](https://carejobs.now/jobs/chs-community-health-systems/respiratory-therapist-rrt-nights-increased-pay-rates?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, IN |  | Dec 29 |
+| Ascension | [Specialist Respiratory Therapy ECMO](https://carejobs.now/jobs/ascension/specialist-respiratory-therapy-ecmo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Indianapolis, IN | $48.59-$67.73/hr | Dec 29 |
+| Trinity Health | [Respiratory Therapist](https://carejobs.now/jobs/trinity-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mishawaka and Plymouth, IN |  | Dec 29 |
 | Beacon Health System | [Respiratory Therapist II (CHB)](https://carejobs.now/jobs/beacon-health-system/respiratory-therapist-ii-chb?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | South Bend, IN |  | Dec 28 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Franklin, IN](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-franklin-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Franklin, IN | $1987/wk | Dec 28 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Indianapolis, IN](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-indianapolis-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Indianapolis, IN | $1,835-$3,100/wk | Dec 28 |
@@ -43,7 +47,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (143), [Surgical tech
 | CHS (Community Health Systems) | [Respiratory Therapist PRN](https://carejobs.now/jobs/chs-community-health-systems/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knox, IN |  | Dec 21 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Merrillville, IN](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-merrillville-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Merrillville, IN | $2107/wk | Dec 21 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Newburgh, IN](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-newburgh-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newburgh, IN | $2072.52/wk | Dec 21 |
-| Ascension | [Registered Respiratory Therapist](https://carejobs.now/jobs/ascension/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Evansville and Indianapolis, IN | $21.36-$50.71/hr | Dec 19 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Fort Wayne, IN - $1602 Est. Wkly - Fort Wayne, IN](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-fort-wayne-in-1602-est-wkly-fort-wayne?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, IN | $1602.8/wk | Dec 19 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Fort Wayne, IN](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-fort-wayne-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, IN | $1,631-$1,907/wk | Dec 18 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Fort Wayne, IN](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-fort-wayne-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, IN | $1591.92/wk | Dec 18 |
@@ -58,36 +61,34 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (143), [Surgical tech
 | Norton Healthcare | [Respiratory Care Practitioner PRN, As Needed](https://carejobs.now/jobs/norton-healthcare/respiratory-care-practitioner-prn-as-needed?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Scottsburg, IN |  | Dec 14 |
 | Ernest Health | [Respiratory Therapist - Part Time](https://carejobs.now/jobs/ernest-health/respiratory-therapist-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mishawaka, IN |  | Dec 14 |
 | Respire Homecare Services | [Respiratory Therapist - Clinical Navigator](https://carejobs.now/jobs/respire-homecare-services/respiratory-therapist-clinical-navigator?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Indianapolis, IN | $35-$40/hr | Dec 14 |
-| Baptist Health (Kentucky) | [Respiratory Therapist Sleep Lab Polysomnography Tech PT Nights](https://carejobs.now/jobs/baptist-health-kentucky/respiratory-therapist-sleep-lab-polysomnography-tech-pt-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Albany, IN |  | Dec 14 |
 | ScionHealth | [Respiratory Therapist, RRT - Days - Full-time](https://carejobs.now/jobs/scionhealth/respiratory-therapist-rrt-days-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Indianapolis, IN |  | Dec 14 |
-| ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Fort Wayne, IN - $1889 Est. Wkly - Fort Wayne, IN](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-fort-wayne-in-1889-est-wkly-fort-wayne?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, IN | $1889.8/wk | Dec 13 |
-| Select Medical | [Respiratory Therapist - Full-Time Days](https://carejobs.now/jobs/select-medical/respiratory-therapist-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | East Chicago, IN |  | Dec 12 |
 
 ## Surgical technologists
 
-**98 open in Indiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $31.05 and $32.44, with $31.18 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/indiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**98 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.05 and $32.44, with $31.18 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/indiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Sullivan, IN - $1756 Est. Wkly - Sullivan, IN](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-sullivan-in-1756-est-wkly-sullivan-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sullivan, IN | $1756/wk | Dec 30 |
+| Ascension | [Certified Surgical Tech Labor and Delivery](https://carejobs.now/jobs/ascension/certified-surgical-tech-labor-and-delivery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kokomo, IN | $25.17-$36.93/hr | Dec 29 |
+| Parkview Health | [Surgical Technologist](https://carejobs.now/jobs/parkview-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Warsaw, Fort Wayne and 2 more, IN |  | Dec 29 |
+| Ascension | [Certified Surgical Tech](https://carejobs.now/jobs/ascension/certified-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Evansville, IN | $23.84-$38.78/hr | Dec 29 |
+| Advantis Medical | [Travel Surgical Tech - Angola, IN](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-angola-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Angola, IN | $1930/wk | Dec 29 |
+| TRS Healthcare | [Travel Certified Surgical Tech - OR - Operating Room - Angola, IN](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-operating-room-angola-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Angola, IN | $1889.94/wk | Dec 29 |
 | ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Fort Wayne, IN - $1630 Est. Wkly - Fort Wayne, IN](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-fort-wayne-in-1630-est-wkly-fort-wayne-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, IN | $1630/wk | Dec 29 |
-| ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Mishawaka, IN - $1979 Est. Wkly - Mishawaka, IN](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-mishawaka-in-1979-est-wkly-mishawaka-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mishawaka, IN | $1979/wk | Dec 29 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Tech - Lafayette, IN](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-tech-lafayette-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, IN | $1237/wk | Dec 28 |
 | Deaconess Health System | [Operating Room Technician - Surgery (ORT)](https://carejobs.now/jobs/deaconess-health-system/operating-room-technician-surgery-ort?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Evansville, IN |  | Dec 28 |
-| TRS Healthcare | [Travel Certified Surgical Tech - OR - Operating Room - Indianapolis, IN](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-operating-room-indianapolis-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Indianapolis, IN | $1791.72/wk | Dec 25 |
 | Advantis Medical | [Travel Certified Surgical Tech - Indianapolis, IN](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-indianapolis-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Indianapolis, IN | $1,901-$2,185/wk | Dec 24 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Newburgh, IN](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-newburgh-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newburgh, IN | $1964/wk | Dec 23 |
-| Ascension | [Certified Surgical Tech](https://carejobs.now/jobs/ascension/certified-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Evansville, IN | $23.84-$38.78/hr | Dec 23 |
 | TRS Healthcare | [Travel Surgical Tech - OR - Operating Room - Newburgh, IN](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-operating-room-newburgh-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newburgh, IN | $1900.38/wk | Dec 23 |
-| Ascension | [Certified Surgical Technologist](https://carejobs.now/jobs/ascension/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newburgh, Williamsport and 4 more, IN | $25.17-$36.93/hr | Dec 23 |
+| Ascension | [Certified Surgical Technologist](https://carejobs.now/jobs/ascension/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newburgh, Williamsport and 3 more, IN | $25.17-$36.93/hr | Dec 23 |
 | Advantis Medical | [Travel Certified Surgical Tech - Fort Wayne, IN](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-fort-wayne-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, IN | $1,494-$1,668/wk | Dec 23 |
-| TRS Healthcare | [Travel Surgical Tech - OR - CVOR - Indianapolis, IN](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-cvor-indianapolis-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Indianapolis, IN | $2094.42/wk | Dec 23 |
+| TRS Healthcare | [Travel Certified Surgical Tech - OR - Operating Room - Indianapolis, IN](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-operating-room-indianapolis-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Indianapolis, IN | $1791.72/wk | Dec 23 |
 | ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Valparaiso, IN - $2359 Est. Wkly - Valparaiso, IN](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-valparaiso-in-2359-est-wkly-valparaiso-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Valparaiso, IN | $2359/wk | Dec 23 |
-| Advantis Medical | [Travel Surgical Tech - Newburgh, IN](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-newburgh-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newburgh, IN | $1973/wk | Dec 22 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Operating Room Open Heart - Valparaiso, IN](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-operating-room-open-heart-valparaiso-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Valparaiso, IN | $2417/wk | Dec 22 |
-| CHS (Community Health Systems) | [Certified Surgical Tech - Part Time - Nights](https://carejobs.now/jobs/chs-community-health-systems/certified-surgical-tech-part-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, IN |  | Dec 22 |
+| CHS (Community Health Systems) | [Certified Surgical Tech - Part Time](https://carejobs.now/jobs/chs-community-health-systems/certified-surgical-tech-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, IN |  | Dec 22 |
 | Hendricks Regional Health | [Certified Scrub Technician in the OR Full Time](https://carejobs.now/jobs/hendricks-regional-health/certified-scrub-technician-in-the-or-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Avon, IN |  | Dec 22 |
 | CHS (Community Health Systems) | [Certified Surgical Technologist - Weekends](https://carejobs.now/jobs/chs-community-health-systems/certified-surgical-technologist-weekends?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, IN |  | Dec 17 |
-| Ascension | [Certified Surgical Technologist Main OR](https://carejobs.now/jobs/ascension/certified-surgical-technologist-main-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Indianapolis, IN | $25.17-$36.93/hr | Dec 17 |
 | CHS (Community Health Systems) | [Certified Surgical Tech](https://carejobs.now/jobs/chs-community-health-systems/certified-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Valparaiso, IN |  | Dec 17 |
 | Beacon Health System | [W/Alt Surg Tech (0), Maternity Services, full-time nights](https://carejobs.now/jobs/beacon-health-system/w-alt-surg-tech-0-maternity-services-full-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Elkhart, IN |  | Dec 17 |
 | Trinity Health | [Certified Surgical Technologist](https://carejobs.now/jobs/trinity-health/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mishawaka, IN |  | Dec 13 |
@@ -97,7 +98,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (143), [Surgical tech
 | Franciscan Health | [Certified Surgical Technologist](https://carejobs.now/jobs/franciscan-health/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Carmel, Mooresville and 4 more, IN |  | Dec 8 |
 | Deaconess Health System | [Certified Surgical Technologist (CST) Inpatient DSS](https://carejobs.now/jobs/deaconess-health-system/certified-surgical-technologist-cst-inpatient-dss?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Princeton, IN |  | Dec 7 |
 | Powers Health | [Surgery Tech](https://carejobs.now/jobs/powers-health/surgery-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hobart, IN | $25-$39.50/hr | Dec 7 |
-| Parkview Health | [Surgical Technologist](https://carejobs.now/jobs/parkview-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, Logansport and 2 more, IN |  | Dec 4 |
 | Beacon Health System | [Surgical Tech (SBS)](https://carejobs.now/jobs/beacon-health-system/surgical-tech-sbs?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Granger, IN |  | Dec 4 |
 | Prime Healthcare | [OR Tech](https://carejobs.now/jobs/prime-healthcare/or-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bloomington, IN |  | Dec 2 |
 | OrthoIndy | [Certified Surgical Technologist](https://carejobs.now/jobs/orthoindy/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Westfield, Greenwood and 1 more, IN |  | Dec 1 |
@@ -112,10 +112,12 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (143), [Surgical tech
 
 ## Sterile processing technicians
 
-**29 open in Indiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $23.09 and $25.50, with $24.55 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/indiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**30 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.09 and $25.50, with $24.55 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/indiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| CHS (Community Health Systems) | [Sterile Process Tech II PRN](https://carejobs.now/jobs/chs-community-health-systems/sterile-process-tech-ii-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, IN |  | Dec 29 |
+| IU Health | [Laboratory Assistant I - Central Processing](https://carejobs.now/jobs/iu-health/laboratory-assistant-i-central-processing?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Indianapolis, IN |  | Dec 29 |
 | Ascension | [Technician Sterile Processing](https://carejobs.now/jobs/ascension/technician-sterile-processing?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Indianapolis, IN | $17.71-$24.85/hr | Dec 28 |
 | Good Samaritan Hospital (Vincennes) | [Central Processing Technician](https://carejobs.now/jobs/good-samaritan-hospital-vincennes/central-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vincennes, IN |  | Dec 22 |
 | Ascension | [Certified Sterile Processing Technician](https://carejobs.now/jobs/ascension/certified-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newburgh, IN | $19.21-$28.18/hr | Dec 21 |
@@ -123,13 +125,11 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (143), [Surgical tech
 | Hendricks Regional Health | [Sterile Processing Tech - Evening Full Time](https://carejobs.now/jobs/hendricks-regional-health/sterile-processing-tech-evening-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Danville, IN |  | Dec 21 |
 | IU Health | [Sterile Processing Technician III](https://carejobs.now/jobs/iu-health/sterile-processing-technician-iii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Roanoke, Bloomington and 1 more, IN |  | Dec 17 |
 | IU Health | [Sterile Processing Technician II](https://carejobs.now/jobs/iu-health/sterile-processing-technician-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Roanoke, Carmel and 1 more, IN |  | Dec 17 |
-| IU Health | [Team Lead-Sterile Processing](https://carejobs.now/jobs/iu-health/team-lead-sterile-processing?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, Tipton and 1 more, IN |  | Dec 16 |
 | Parkview Health | [Sterile Processing Technician](https://carejobs.now/jobs/parkview-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, IN |  | Dec 15 |
 | Goshen Health | [SPD Technician, Non-Registered](https://carejobs.now/jobs/goshen-health/spd-technician-non-registered?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Goshen, IN |  | Dec 15 |
 | Deaconess Health System | [Sterile Instrument Technician I](https://carejobs.now/jobs/deaconess-health-system/sterile-instrument-technician-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Evansville and Newburgh, IN |  | Dec 13 |
 | Deaconess Health System | [Sterile Instrument Technician II - WEEKENDS](https://carejobs.now/jobs/deaconess-health-system/sterile-instrument-technician-ii-weekends?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Evansville, IN |  | Dec 4 |
 | The Methodist Hospitals | [SPD TECHNICIAN](https://carejobs.now/jobs/the-methodist-hospitals/spd-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gary and Merrillville, IN |  | Dec 4 |
-| CHS (Community Health Systems) | [Sterile Process Tech PRN](https://carejobs.now/jobs/chs-community-health-systems/sterile-process-tech-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, IN |  | Nov 21 |
 | OrthoIndy | [Sterile Processing Technician](https://carejobs.now/jobs/orthoindy/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Indianapolis, IN |  | Nov 20 |
 | Baptist Health (Kentucky) | [Sterile Processing Tech FT Days](https://carejobs.now/jobs/baptist-health-kentucky/sterile-processing-tech-ft-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Albany, IN |  | Nov 16 |
 | Baptist Health (Kentucky) | [Sterile Processing Tech FT Evenings](https://carejobs.now/jobs/baptist-health-kentucky/sterile-processing-tech-ft-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Albany, IN |  | Nov 16 |

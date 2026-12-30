@@ -1,13 +1,13 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Charleston, SC (2027)"
-description: "14 open respiratory therapist and surgical tech jobs in Charleston, South Carolina, with the pay each posting states. Updated every day."
+description: "15 open respiratory therapist and surgical tech jobs in Charleston, South Carolina, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Charleston, SC (2027)
 
-**14 open respiratory therapist and surgical tech jobs in Charleston, SC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in South Carolina: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/south-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/south-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/south-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**15 open respiratory therapist and surgical tech jobs in Charleston, SC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in South Carolina: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/south-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/south-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/south-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in South Carolina](../states/south-carolina.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -27,3 +27,4 @@ description: "14 open respiratory therapist and surgical tech jobs in Charleston
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Charleston, SC](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-charleston-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,952-$1,966/wk | Dec 17 |
 | TRS Healthcare | [Travel Certified Surgical Tech - OR - Operating Room - Charleston, SC](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-operating-room-charleston-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,234-$1,346/wk | Dec 16 |
 | TRS Healthcare | [Travel Surgical Tech - OR - CVOR - Charleston, SC](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-cvor-charleston-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1746/wk | Dec 9 |
+| Roper St. Francis Healthcare | [Respiratory Care Practitioner - Roper Hospital - PRN](https://carejobs.now/jobs/roper-st-francis-healthcare/respiratory-care-practitioner-roper-hospital-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Nov 12 |

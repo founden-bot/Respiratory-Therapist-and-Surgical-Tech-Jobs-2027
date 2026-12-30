@@ -1,26 +1,30 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in West Virginia (2027)"
-description: "123 open respiratory therapist and surgical tech jobs in West Virginia, at Marshall Health Network, WVU Medicine, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "125 open respiratory therapist and surgical tech jobs in West Virginia, at Marshall Health Network, WVU Medicine, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in West Virginia (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Beckley](../cities/beckley-wv.md) (11), [Huntington](../cities/huntington-wv.md) (9), [Morgantown](../cities/morgantown-wv.md) (8), [Martinsburg](../cities/martinsburg-wv.md) (5)
+By city: [Beckley](../cities/beckley-wv.md) (12), [Huntington](../cities/huntington-wv.md) (9), [Morgantown](../cities/morgantown-wv.md) (8)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (60), [Surgical technologists](#surgical-technologists) (52), [Sterile processing technicians](#sterile-processing-technicians) (11)
+Jump to: [Respiratory therapists](#respiratory-therapists) (62), [Surgical technologists](#surgical-technologists) (52), [Sterile processing technicians](#sterile-processing-technicians) (11)
 
 ## Respiratory therapists
 
-**60 open in West Virginia. Updated Dec 29, 2026.** The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/west-virginia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**62 open in West Virginia. Updated Dec 30, 2026.** The 33 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/west-virginia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Petersburg, WV - $2141 Est. Wkly - Petersburg, WV](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-petersburg-wv-2141-est-wkly-petersburg?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Petersburg, WV | $2141.8/wk | Dec 30 |
+| Ventura MedStaff | [Travel Respiratory Therapist - Petersburg, WV](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-petersburg-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Petersburg, WV | $2149/wk | Dec 30 |
+| Advantis Medical | [Travel Registered Respiratory Therapist - Petersburg, WV](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-petersburg-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Petersburg, WV | $2149/wk | Dec 29 |
+| TRS Healthcare | [Travel Certified Respiratory Therapist - General - Petersburg, WV](https://carejobs.now/jobs/trs-healthcare/travel-certified-respiratory-therapist-general-petersburg-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Petersburg, WV | $2265.48/wk | Dec 29 |
 | Select Medical | [Respiratory Therapist - Full Time Nights](https://carejobs.now/jobs/select-medical/respiratory-therapist-full-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Morgantown, WV |  | Dec 17 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Morgantown, WV](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-morgantown-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Morgantown, WV | $2,116-$2,400/wk | Dec 17 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Morgantown, WV](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-morgantown-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Morgantown, WV | $1,951-$2,437/wk | Dec 17 |
@@ -30,7 +34,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (60), [Surgical techn
 | Ventura MedStaff | [Travel Respiratory Therapist - Beckley, WV](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-beckley-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Beckley, WV | $1879/wk | Dec 16 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Beckley, WV](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-beckley-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Beckley, WV | $1977/wk | Dec 15 |
 | Rotech Healthcare | [Respiratory Therapist](https://carejobs.now/jobs/rotech-healthcare/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Parkersburg, WV |  | Dec 15 |
-| Advantis Medical | [Travel Registered Respiratory Therapist - Hinton, WV](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-hinton-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hinton, WV | $1951/wk | Dec 15 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Beckley, WV](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-beckley-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Beckley, WV | $1988.28/wk | Dec 15 |
 | Select Medical | [Respiratory Therapist - Per Diem](https://carejobs.now/jobs/select-medical/respiratory-therapist-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Charleston, WV |  | Dec 15 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Morgantown, WV - $2375 Est. Wkly - Morgantown, WV](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-morgantown-wv-2375-est-wkly-morgantown?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Morgantown, WV | $2375.8/wk | Dec 15 |
@@ -41,9 +44,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (60), [Surgical techn
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Weirton, WV](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-weirton-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Weirton, WV | $2,080-$2,154/wk | Dec 11 |
 | LifePoint Health | [Respiratory Therapist, Registered RRT](https://carejobs.now/jobs/lifepoint-health/respiratory-therapist-registered-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Beckley, WV |  | Dec 10 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - Pediatric Intensive Care Unit - Morgantown, WV](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-pediatric-intensive-care-unit-morgantown-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Morgantown, WV | $2561.76/wk | Dec 9 |
-| ARMStaffing | [Travel Local Respiratory Therapist Respiratory Therapist - Weirton, WV - $1792 Est. Wkly - Weirton, WV](https://carejobs.now/jobs/armstaffing/travel-local-respiratory-therapist-respiratory-therapist-weirton-wv-1792-est-wkly-weirton?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Weirton, WV | $1792.8/wk | Dec 9 |
 | WVU Medicine | [Respiratory Therapist-Night Shift(Sign-On Bonus Eligible)](https://carejobs.now/jobs/wvu-medicine/respiratory-therapist-night-shift-sign-on-bonus-eligible?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bluefield and Princeton, WV |  | Dec 2 |
-| Ventura MedStaff | [Travel Respiratory Therapist - Martinsburg, WV](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-martinsburg-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Martinsburg, WV | $2157/wk | Nov 28 |
 | WVU Medicine | [UHC - Respiratory Therapist RRT (Weekend Days)](https://carejobs.now/jobs/wvu-medicine/uhc-respiratory-therapist-rrt-weekend-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bridgeport, WV |  | Nov 22 |
 | Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Huntington and Princeton, WV |  | Nov 19 |
 | WVU Medicine | [Respiratory Therapist (PRN)](https://carejobs.now/jobs/wvu-medicine/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wheeling, Martinsburg and 1 more, WV |  | Nov 19 |
@@ -56,15 +57,15 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (60), [Surgical techn
 
 ## Surgical technologists
 
-**52 open in West Virginia. Updated Dec 29, 2026.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/west-virginia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**52 open in West Virginia. Updated Dec 30, 2026.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/west-virginia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifePoint Health | [Surgical Technician](https://carejobs.now/jobs/lifepoint-health/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Beckley, WV |  | Dec 29 |
 | Marshall Health Network | [Certified Surgical Technician - C.S.T. PRN](https://carejobs.now/jobs/marshall-health-network/certified-surgical-technician-c-s-t-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Point Pleasant, WV |  | Dec 22 |
 | WVU Medicine | [Operating Room - Certified Surgical Technologist](https://carejobs.now/jobs/wvu-medicine/operating-room-certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Martinsburg, WV |  | Dec 22 |
 | WVU Medicine | [surgical technologist](https://carejobs.now/jobs/wvu-medicine/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | South Charleston, WV |  | Dec 22 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Martinsburg, WV](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-martinsburg-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Martinsburg, WV | $1,403-$2,424/wk | Dec 21 |
-| TRS Healthcare | [Travel Surgical Tech - OR - Operating Room - Martinsburg, WV](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-operating-room-martinsburg-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Martinsburg, WV | $2310.06/wk | Dec 20 |
 | ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Parkersburg, WV - $2177 Est. Wkly - Parkersburg, WV](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-parkersburg-wv-2177-est-wkly-parkersburg-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Parkersburg, WV | $2177.8/wk | Dec 19 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Parkesburg, WV](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-parkesburg-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Parkesburg, WV | $2178/wk | Dec 18 |
 | Advantis Medical | [Travel Surgical Tech - Parkersburg, WV](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-parkersburg-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Parkersburg, WV | $2221/wk | Dec 18 |
@@ -79,15 +80,15 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (60), [Surgical techn
 
 ## Sterile processing technicians
 
-**11 open in West Virginia. Updated Dec 29, 2026.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/west-virginia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**11 open in West Virginia. Updated Dec 30, 2026.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/west-virginia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Marshall Health Network | [Sterile Processing Tech II (Full Time) - 6252](https://carejobs.now/jobs/marshall-health-network/sterile-processing-tech-ii-full-time-6252?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Huntington, WV |  | Dec 30 |
+| WVU Medicine | [CNT Sterile Instrument Tech](https://carejobs.now/jobs/wvu-medicine/cnt-sterile-instrument-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Martinsburg, WV |  | Dec 29 |
 | Marshall Health Network | [Sterile Processing Tech I (Full Time) - 6252](https://carejobs.now/jobs/marshall-health-network/sterile-processing-tech-i-full-time-6252?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Huntington, WV |  | Dec 19 |
 | WVU Medicine | [UHC - CNT Sterile Tech (OSC)](https://carejobs.now/jobs/wvu-medicine/uhc-cnt-sterile-tech-osc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bridgeport, WV |  | Dec 15 |
 | WVU Medicine | [Sterile Processing Technician 1](https://carejobs.now/jobs/wvu-medicine/sterile-processing-technician-1?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Morgantown, WV |  | Dec 1 |
-| WVU Medicine | [UHC - CNT Sterile Tech](https://carejobs.now/jobs/wvu-medicine/uhc-cnt-sterile-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bridgeport, WV |  | Nov 25 |
 | Appalachian Regional Healthcare | [Central Sterile Supply Worker](https://carejobs.now/jobs/appalachian-regional-healthcare/central-sterile-supply-worker?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Beckley, WV |  | Nov 24 |
 | Marshall Health Network | [OR Sterile Tech](https://carejobs.now/jobs/marshall-health-network/or-sterile-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Huntington, WV |  | Nov 5 |
-| Marshall Health Network | [OR Sterile Tech - Endoscopy](https://carejobs.now/jobs/marshall-health-network/or-sterile-tech-endoscopy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Huntington, WV |  | Nov 5 |
 

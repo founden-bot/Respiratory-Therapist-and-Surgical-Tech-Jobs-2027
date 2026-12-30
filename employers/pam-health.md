@@ -5,9 +5,9 @@ description: "Open respiratory therapist and surgical tech jobs at PAM Health, w
 
 # PAM Health: respiratory therapist and surgical tech jobs (2027)
 
-**15 open respiratory therapist and surgical tech jobs at PAM Health on this list. Updated Dec 29, 2026.** [PAM Health on CareJobs.Now](https://carejobs.now/employers/pam-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**13 open respiratory therapist and surgical tech jobs at PAM Health on this list. Updated Dec 30, 2026.** [PAM Health on CareJobs.Now](https://carejobs.now/employers/pam-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -26,5 +26,3 @@ description: "Open respiratory therapist and surgical tech jobs at PAM Health, w
 | [Respiratory Care Practitioner (RCP) PRN Days / Denver LTACH](https://carejobs.now/jobs/pam-health/respiratory-care-practitioner-rcp-prn-days-denver-ltach?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Denver, CO | $40-$44/hr | Dec 9 |
 | [Respiratory Care Practitioner/Registered Respiratory Therapist (RCP/RRT) - FT Nights / Stoughton Specialty](https://carejobs.now/jobs/pam-health/respiratory-care-practitioner-registered-respiratory-therapist-rcp-rrt-ft-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Stoughton, MA | $48-$60/hr | Dec 9 |
 | [Respiratory Care Practitioner (RCP) - PRN Days / Stoughton Specialty](https://carejobs.now/jobs/pam-health/respiratory-care-practitioner-rcp-prn-days-stoughton-specialty?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Stoughton, MA | $60/hr | Dec 3 |
-| [Respiratory Care Practitioner (RCP) - FT Nights / Tulsa LTACH](https://carejobs.now/jobs/pam-health/respiratory-care-practitioner-rcp-ft-nights-tulsa-ltach?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK |  | Nov 10 |
-| [Respiratory Care Practitioner (RCP) - PRN Days / Tulsa LTACH](https://carejobs.now/jobs/pam-health/respiratory-care-practitioner-rcp-prn-days-tulsa-ltach?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK |  | Nov 10 |

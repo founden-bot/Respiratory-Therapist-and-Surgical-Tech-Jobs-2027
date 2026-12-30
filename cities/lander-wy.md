@@ -5,9 +5,9 @@ description: "7 open respiratory therapist and surgical tech jobs in Lander, Wyo
 
 # Respiratory Therapist and Surgical Tech Jobs in Lander, WY (2027)
 
-**7 open respiratory therapist and surgical tech jobs in Lander, WY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Wyoming: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/wyoming?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/wyoming?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**7 open respiratory therapist and surgical tech jobs in Lander, WY, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Wyoming: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/wyoming?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/wyoming?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Wyoming](../states/wyoming.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 

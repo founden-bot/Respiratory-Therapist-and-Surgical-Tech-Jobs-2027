@@ -7,7 +7,7 @@ description: "62 open respiratory therapist and surgical tech jobs in North Dako
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,17 +17,17 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (31), [Surgical techn
 
 ## Respiratory therapists
 
-**31 open in North Dakota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $36.88 and $40.88, with $40.24 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/north-dakota?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**31 open in North Dakota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $36.88 and $40.88, with $40.24 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/north-dakota?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Fargo, ND](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-fargo-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fargo, ND | $2,334-$2,463/wk | Dec 28 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Grand Forks, ND](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-grand-forks-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grand Forks, ND | $2,491-$2,658/wk | Dec 25 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Grand Forks, ND](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-grand-forks-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grand Forks, ND | $2,422-$2,457/wk | Dec 23 |
-| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Grand Forks, ND](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-grand-forks-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grand Forks, ND | $1,839-$2,455/wk | Dec 23 |
+| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Grand Forks, ND](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-grand-forks-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grand Forks, ND | $1,873-$2,455/wk | Dec 23 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Grand Forks, ND](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-grand-forks-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grand Forks, ND | $2593.08/wk | Dec 23 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - Pediatric Intensive Care Unit - Fargo, ND](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-pediatric-intensive-care-unit-fargo-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fargo, ND | $2,413-$2,548/wk | Dec 21 |
-| Sanford Health | [Respiratory Therapist, Registered- Pulmonary- PRN](https://carejobs.now/jobs/sanford-health/respiratory-therapist-registered-pulmonary-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bismarck, ND | $30.00 - $44.00/hour | Dec 18 |
+| Sanford Health | [Respiratory Therapist, Registered- PRN](https://carejobs.now/jobs/sanford-health/respiratory-therapist-registered-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bismarck, ND | $30.00 - $44.00/hour | Dec 18 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Fargo, ND](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-fargo-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fargo, ND | $2,293-$2,419/wk | Dec 18 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Grand Forks, ND - $2501 Est. Wkly - Grand Forks, ND](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-grand-forks-nd-2501-est-wkly-grand?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grand Forks, ND | $2501.8/wk | Dec 17 |
 | Advantis Medical | [Travel NICU Respiratory Therapist - Grand Forks, ND](https://carejobs.now/jobs/advantis-medical/travel-nicu-respiratory-therapist-grand-forks-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grand Forks, ND | $2429/wk | Dec 16 |
@@ -35,7 +35,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (31), [Surgical techn
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Williston, ND](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-williston-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Williston, ND | $2230/wk | Dec 12 |
 | CommonSpirit Health | [Respiratory Therapist Reg](https://carejobs.now/jobs/commonspirit-health/respiratory-therapist-reg?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Dickinson, ND | $32.46-$50.58/hr | Dec 10 |
 | Sanford Health | [Respiratory Therapist, Registered](https://carejobs.now/jobs/sanford-health/respiratory-therapist-registered?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fargo, ND |  | Dec 8 |
-| Avera Health | [Respiratory Therapist](https://carejobs.now/jobs/avera-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fargo and Bismarck, ND |  | Dec 7 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Minot, ND](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-minot-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minot, ND | $2672.64/wk | Dec 1 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Minot, ND](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-minot-nd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minot, ND | $2509/wk | Dec 1 |
 | Vibra Healthcare | [RT Respiratory Therapist RRT CRT Full Time 10K](https://carejobs.now/jobs/vibra-healthcare/rt-respiratory-therapist-rrt-crt-full-time-10k?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fargo, ND |  | Nov 25 |
@@ -43,6 +42,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (31), [Surgical techn
 | Sanford Health | [Respiratory Therapist, Registered (Straight Nights)](https://carejobs.now/jobs/sanford-health/respiratory-therapist-registered-straight-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fargo, ND |  | Nov 18 |
 | Anne Carlsen Center | [Respiratory Therapist](https://carejobs.now/jobs/anne-carlsen-center/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jamestown, ND |  | Nov 11 |
 | Altru Health System | [NICU Respiratory Therapist](https://carejobs.now/jobs/altru-health-system/nicu-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grand Forks, ND | $32.19 - $48.28/hour | Nov 11 |
+| Avera Health | [Respiratory Therapist](https://carejobs.now/jobs/avera-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fargo and Bismarck, ND |  | Nov 4 |
 | CommonSpirit Health | [Respiratory Therapist PRN](https://carejobs.now/jobs/commonspirit-health/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Williston, ND | $29.44-$43.79/hr | Nov 2 |
 | Avera Health | [Respiratory Therapist / PRN](https://carejobs.now/jobs/avera-health/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fargo and Bismarck, ND | $29.25-$46.50/hr | Oct 7 |
 | Altru Health System | [NICU Respiratory Therapist (Casual/Flex)](https://carejobs.now/jobs/altru-health-system/nicu-respiratory-therapist-casual-flex?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grand Forks, ND | $32.19 - $48.28/hour | Oct 7 |
@@ -51,7 +51,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (31), [Surgical techn
 
 ## Surgical technologists
 
-**26 open in North Dakota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $24.00 and $34.56, with $25.18 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/north-dakota?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**26 open in North Dakota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $24.00 and $34.56, with $25.18 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/north-dakota?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -77,13 +77,13 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (31), [Surgical techn
 
 ## Sterile processing technicians
 
-**5 open in North Dakota. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/north-dakota?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**5 open in North Dakota. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/north-dakota?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sanford Health | [Associate Sterile Processing Technician](https://carejobs.now/jobs/sanford-health/associate-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fargo, ND |  | Dec 28 |
-| CommonSpirit Health | [Sterile Processing Tech](https://carejobs.now/jobs/commonspirit-health/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bismarck, ND | $15-$45.34/hr | Dec 16 |
+| Sanford Health | [Associate Sterile Processing Technician](https://carejobs.now/jobs/sanford-health/associate-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fargo, ND |  | Dec 21 |
 | CommonSpirit Health | [Central Sterile Processing Technician](https://carejobs.now/jobs/commonspirit-health/central-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Garrison, ND | $15.51-$21.08/hr | Dec 14 |
 | Sanford Health | [Associate Sterile Processing Technician - 9am](https://carejobs.now/jobs/sanford-health/associate-sterile-processing-technician-9am?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fargo, ND | $17.50 - $23.50/hour | Nov 12 |
 | CommonSpirit Health | [Lead Central Sterile Processing Tech](https://carejobs.now/jobs/commonspirit-health/lead-central-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bismarck, ND | $16.42-$23.19/hr | Oct 29 |
+| CommonSpirit Health | [Central Sterile Technician Certified](https://carejobs.now/jobs/commonspirit-health/central-sterile-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bismarck, ND | $15-$21.09/hr | Oct 26 |
 

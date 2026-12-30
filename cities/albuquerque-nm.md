@@ -1,18 +1,19 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Albuquerque, NM (2027)"
-description: "18 open respiratory therapist and surgical tech jobs in Albuquerque, New Mexico, with the pay each posting states. Updated every day."
+description: "19 open respiratory therapist and surgical tech jobs in Albuquerque, New Mexico, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Albuquerque, NM (2027)
 
-**18 open respiratory therapist and surgical tech jobs in Albuquerque, NM, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in New Mexico: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/new-mexico?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/new-mexico?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/new-mexico?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**19 open respiratory therapist and surgical tech jobs in Albuquerque, NM, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in New Mexico: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/new-mexico?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/new-mexico?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/new-mexico?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in New Mexico](../states/new-mexico.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| TRS Healthcare | [Travel Surgical Tech - OR - CVOR - Albuquerque, NM](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-cvor-albuquerque-nm?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1668.9/wk | Dec 29 |
 | UNM Health | [OR Tech / Certified OR Tech](https://carejobs.now/jobs/unm-health/or-tech-certified-or-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 26 |
 | Presbyterian Healthcare Services | [Registered Respiratory Therapist-ABQ](https://carejobs.now/jobs/presbyterian-healthcare-services/registered-respiratory-therapist-abq?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 24 |
 | Presbyterian Healthcare Services | [Surgical Tech](https://carejobs.now/jobs/presbyterian-healthcare-services/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 22 |

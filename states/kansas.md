@@ -1,32 +1,33 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Kansas (2027)"
-description: "91 open respiratory therapist and surgical tech jobs in Kansas, at AdventHealth, The University of Kansas Health System, Stormont Vail Health and others, with the pay each posting states. Updated every day."
+description: "90 open respiratory therapist and surgical tech jobs in Kansas, at AdventHealth, The University of Kansas Health System, Stormont Vail Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Kansas (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Wichita](../cities/wichita-ks.md) (18), [Topeka](../cities/topeka-ks.md) (10), [Kansas City](../cities/kansas-city-ks.md) (8), [Lenexa](../cities/lenexa-ks.md) (8), [Overland Park](../cities/overland-park-ks.md) (7)
+By city: [Wichita](../cities/wichita-ks.md) (16), [Topeka](../cities/topeka-ks.md) (10), [Kansas City](../cities/kansas-city-ks.md) (8), [Lenexa](../cities/lenexa-ks.md) (8), [Overland Park](../cities/overland-park-ks.md) (7)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (46), [Surgical technologists](#surgical-technologists) (34), [Sterile processing technicians](#sterile-processing-technicians) (11)
+Jump to: [Respiratory therapists](#respiratory-therapists) (47), [Surgical technologists](#surgical-technologists) (32), [Sterile processing technicians](#sterile-processing-technicians) (11)
 
 ## Respiratory therapists
 
-**46 open in Kansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $36.03 and $43.50, with $40.60 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/kansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**47 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $36.03 and $43.50, with $40.60 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/kansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Ascension | [Registered Respiratory Therapist](https://carejobs.now/jobs/ascension/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wichita, Derby and 1 more, KS | $21.36-$50.71/hr | Dec 29 |
+| Hutchinson Regional Healthcare System | [Respiratory Therapist](https://carejobs.now/jobs/hutchinson-regional-healthcare-system/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hutchinson, KS |  | Dec 29 |
 | AdventHealth | [Registered Respiratory Therapist South Overland Park](https://carejobs.now/jobs/adventhealth/registered-respiratory-therapist-south-overland-park?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Overland Park, KS | $26.66-$54.55/hr | Dec 27 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Wichita, KS](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-wichita-ks?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wichita, KS | $1401/wk | Dec 26 |
 | AdventHealth | [Respiratory Therapist, StaffFlex Contract](https://carejobs.now/jobs/adventhealth/respiratory-therapist-staffflex-contract?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shawnee Mission, KS | $53.10-$61.88/hr | Dec 23 |
 | Quipt Home Medical | [Respiratory Therapist](https://carejobs.now/jobs/quipt-home-medical/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lenexa, KS |  | Dec 22 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Wichita, KS - $1427 Est. Wkly - Wichita, KS](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-wichita-ks-1427-est-wkly-wichita-ks?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wichita, KS | $1427.8/wk | Dec 21 |
-| Ascension | [Registered Respiratory Therapist](https://carejobs.now/jobs/ascension/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wichita, Derby and 1 more, KS | $21.36-$50.71/hr | Dec 19 |
 | PromptCare Companies | [Respiratory Therapist](https://carejobs.now/jobs/promptcare-companies/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lenexa, KS |  | Dec 18 |
 | Citizens Health | [Registered Respiratory Therapist - RRT](https://carejobs.now/jobs/citizens-health/registered-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Colby, KS |  | Dec 18 |
 | Prime Healthcare | [Registered Respiratory Therapist](https://carejobs.now/jobs/prime-healthcare/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, KS |  | Dec 17 |
@@ -60,18 +61,16 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (46), [Surgical techn
 | Stormont Vail Health | [Respiratory Therapist - Respiratory Care - FT - Night](https://carejobs.now/jobs/stormont-vail-health/respiratory-therapist-respiratory-care-ft-night?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Topeka, KS |  | Sep 29 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Wichita, KS](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-wichita-ks?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wichita, KS | $1532/wk | Sep 25 |
 | ClearSky Health | [Respiratory Therapist -- Full Time](https://carejobs.now/jobs/clearsky-health/respiratory-therapist-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Elwood, KS |  | Sep 16 |
-| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Wichita, KS](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-wichita-ks?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wichita, KS | $1403/wk | Aug 27 |
 
 ## Surgical technologists
 
-**34 open in Kansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $32.29 and $34.67, with $34.67 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/kansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**32 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $32.29 and $34.67, with $34.67 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/kansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Susan B. Allen Memorial Hospital | [Surgery - Surgical Technologist](https://carejobs.now/jobs/susan-b-allen-memorial-hospital/surgery-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | El Dorado, KS |  | Dec 18 |
 | The University of Kansas Health System | [Surgical Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, Olathe and 1 more, KS |  | Dec 15 |
 | Prime Healthcare | [Certified Surgical Technologist](https://carejobs.now/jobs/prime-healthcare/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, KS |  | Dec 15 |
-| Cross Country Healthcare | [Travel Operating Room Tech - Labor And Delivery Department - Wichita, KS](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-labor-and-delivery-department-wichita-ks?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wichita, KS | $1479/wk | Dec 14 |
 | AdventHealth | [Certified Surgical Technologist II Part Time- Prairie Star Ambulatory Surgery Center](https://carejobs.now/jobs/adventhealth/certified-surgical-technologist-ii-part-time-prairie-star-ambulatory-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lenexa, KS | $24.24 - $45.09/hour | Dec 11 |
 | AdventHealth | [Certified Surgical Technologist - Prairie Star Ambulatroy Surgery Center](https://carejobs.now/jobs/adventhealth/certified-surgical-technologist-prairie-star-ambulatroy-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lenexa, KS | $24.24 - $45.09/hour | Dec 11 |
 | AdventHealth | [Non-Certified Surgical Tech - Prairie Star Ambulatory Surgery Center](https://carejobs.now/jobs/adventhealth/non-certified-surgical-tech-prairie-star-ambulatory-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lenexa, KS | $21.16 - $39.35/hour | Dec 11 |
@@ -85,7 +84,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (46), [Surgical techn
 | Stormont Vail Health | [Surgical Technologist - Surgery Main OR - FT](https://carejobs.now/jobs/stormont-vail-health/surgical-technologist-surgery-main-or-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Topeka, KS |  | Nov 3 |
 | McPherson Hospital | [Surgical Technologist](https://carejobs.now/jobs/mcpherson-hospital/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | McPherson, KS |  | Oct 29 |
 | Stormont Vail Health | [Lead Surgical Technologist - Surgery Main OR - FT - Day](https://carejobs.now/jobs/stormont-vail-health/lead-surgical-technologist-surgery-main-or-ft-day?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Topeka, KS |  | Oct 27 |
-| Scott County Hospital | [Surgical Tech - Part Time](https://carejobs.now/jobs/scott-county-hospital/surgical-tech-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Scott City, KS |  | Oct 21 |
 | Children's Mercy KC | [Surgical Technician II - Children's Mercy Kansas](https://carejobs.now/jobs/childrens-mercy-kc/surgical-technician-ii-children-s-mercy-kansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Overland Park, KS | $26.65/hr | Oct 19 |
 | HaysMed | [Technician-OR Scrub](https://carejobs.now/jobs/haysmed/technician-or-scrub?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hays, KS | $25-$38/hr | Oct 8 |
 | Meade District Hospital | [Experienced Scrub Tech](https://carejobs.now/jobs/meade-district-hospital/experienced-scrub-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Meade, KS |  | Sep 28 |
@@ -95,11 +93,11 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (46), [Surgical techn
 
 ## Sterile processing technicians
 
-**11 open in Kansas. Updated Dec 29, 2026.** The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/kansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**11 open in Kansas. Updated Dec 30, 2026.** The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/kansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Ascension | [Sterile Processing Technician](https://carejobs.now/jobs/ascension/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Manhattan, KS | $17.71-$24.85/hr | Dec 23 |
+| Ascension | [Sterile Processing Technician](https://carejobs.now/jobs/ascension/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Manhattan, KS | $17.71-$24.85/hr | Dec 28 |
 | Stormont Vail Health | [Sterile Processing Tech - Sterile Processing - FT - Night](https://carejobs.now/jobs/stormont-vail-health/sterile-processing-tech-sterile-processing-ft-night?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Topeka, KS |  | Dec 23 |
 | The University of Kansas Health System | [Sterile Processing Technician](https://carejobs.now/jobs/the-university-of-kansas-health-system/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, KS |  | Dec 18 |
 | AdventHealth | [OR Instrument/Sterile Processing Tech - Prairie Star Ambulatory Surgery Center](https://carejobs.now/jobs/adventhealth/or-instrument-sterile-processing-tech-prairie-star-ambulatory-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lenexa, KS | $17.70 - $28.31/hour | Dec 11 |

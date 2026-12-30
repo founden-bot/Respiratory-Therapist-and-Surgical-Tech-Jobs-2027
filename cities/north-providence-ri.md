@@ -5,9 +5,9 @@ description: "5 open respiratory therapist and surgical tech jobs in North Provi
 
 # Respiratory Therapist and Surgical Tech Jobs in North Providence, RI (2027)
 
-**5 open respiratory therapist and surgical tech jobs in North Providence, RI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Rhode Island: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/rhode-island?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/rhode-island?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/rhode-island?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**5 open respiratory therapist and surgical tech jobs in North Providence, RI, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Rhode Island: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/rhode-island?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/rhode-island?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/rhode-island?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Rhode Island](../states/rhode-island.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 

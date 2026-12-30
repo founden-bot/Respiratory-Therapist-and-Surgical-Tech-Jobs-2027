@@ -7,25 +7,29 @@ description: "366 open respiratory therapist and surgical tech jobs in Massachus
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Boston](../cities/boston-ma.md) (25), [Barnstable](../cities/barnstable-ma.md) (7), [Brockton](../cities/brockton-ma.md) (5), [Falmouth](../cities/falmouth-ma.md) (5), [Worcester](../cities/worcester-ma.md) (5)
+By city: [Boston](../cities/boston-ma.md) (25), [Barnstable](../cities/barnstable-ma.md) (6), [Brockton](../cities/brockton-ma.md) (5), [Falmouth](../cities/falmouth-ma.md) (5), [Springfield](../cities/springfield-ma.md) (5), [Worcester](../cities/worcester-ma.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (147), [Surgical technologists](#surgical-technologists) (160), [Sterile processing technicians](#sterile-processing-technicians) (59)
+Jump to: [Respiratory therapists](#respiratory-therapists) (148), [Surgical technologists](#surgical-technologists) (159), [Sterile processing technicians](#sterile-processing-technicians) (59)
 
 ## Respiratory therapists
 
-**147 open in Massachusetts. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.50 and $50.21, with $46.31 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/massachusetts?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**148 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $43.50 and $50.21, with $46.17 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/massachusetts?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Advantis Medical | [Travel Registered Respiratory Therapist - Salem, MA](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-salem-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Salem, MA | $2149/wk | Dec 29 |
+| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Salem, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-salem-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Salem, MA | $2080/wk | Dec 29 |
+| Advantis Medical | [Travel Registered Respiratory Therapist - Oak Bluffs, MA](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-oak-bluffs-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oak Bluffs, MA | $2,165-$2,302/wk | Dec 29 |
+| Cross Country Healthcare | [Travel Respiratory Therapist - Neonatal Intensive Care Unit - Springfield, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-neonatal-intensive-care-unit-springfield-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, MA | $2602/wk | Dec 29 |
+| TRS Healthcare | [Travel Registered Respiratory Therapist - PICU - Plymouth, MA](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-picu-plymouth-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Plymouth, MA | $2577.96/wk | Dec 29 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Boston, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-boston-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston, MA | $2,082-$2,883/wk | Dec 28 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Boston, MA](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-boston-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston, MA | $2,444-$2,556/wk | Dec 28 |
 | UMass Memorial Health | [Respiratory Therapist - Harrington Hospital, Southbridge Campus - Per Diem, Various Shifts](https://carejobs.now/jobs/umass-memorial-health/respiratory-therapist-harrington-hospital-southbridge-campus-per-diem-various-shifts?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Southbridge, MA | $29.08 - $52.34/hour | Dec 28 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Boston, MA](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-boston-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston, MA | $2,168-$2,819/wk | Dec 24 |
-| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Hyannis, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-hyannis-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Barnstable, MA | $2,401-$2,459/wk | Dec 23 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Hyannis, MA](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-hyannis-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Barnstable, MA | $2535.84/wk | Dec 23 |
 | Beth Israel Lahey Health | [Respiratory Therapist Full-Time](https://carejobs.now/jobs/beth-israel-lahey-health/respiratory-therapist-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Milton, MA | $42.42 - $63.03/hour | Dec 23 |
 | Marquis Health Consulting Services | [Respiratory Therapist](https://carejobs.now/jobs/marquis-health-consulting-services/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lancaster, MA | $40-$55/hr | Dec 23 |
@@ -37,26 +41,22 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (147), [Surgical tech
 | Mass General Brigham | [Registered Respiratory Therapist (RRT) - Martha's Vineyard Hospital](https://carejobs.now/jobs/mass-general-brigham/registered-respiratory-therapist-rrt-martha-s-vineyard-hospital?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oak Bluffs, MA | $32.03 - $66.30/Hourly | Dec 18 |
 | Mass General Brigham | [Respiratory Therapist](https://carejobs.now/jobs/mass-general-brigham/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Weymouth, Boston and 2 more, MA |  | Dec 18 |
 | MerrimackHealth | [Respiratory Therapist RRT](https://carejobs.now/jobs/merrimackhealth/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Haverhill, Lawrence and 1 more, MA | $34.89-$52.85/hr | Dec 18 |
-| Cross Country Healthcare | [Travel Respiratory Therapist Registered - North Adams, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-north-adams-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | North Adams, MA | $2,264-$2,524/wk | Dec 17 |
 | Dana-Farber Cancer Institute | [Respiratory Therapist](https://carejobs.now/jobs/dana-farber-cancer-institute/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston, MA | $98,500.00 - $110,100.00/year | Dec 16 |
-| Advantis Medical | [Travel Registered Respiratory Therapist - Attleboro, MA](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-attleboro-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Attleboro, MA | $2093/wk | Dec 15 |
-| Advantis Medical | [Travel Registered Respiratory Therapist - Oak Bluffs, MA](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-oak-bluffs-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oak Bluffs, MA | $2165/wk | Dec 15 |
 | Cape Cod Healthcare | [Pulmonary Rehab Respiratory Therapist](https://carejobs.now/jobs/cape-cod-healthcare/pulmonary-rehab-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Falmouth, MA |  | Dec 15 |
 | Boston Medical Center | [Registered Respiratory Therapist](https://carejobs.now/jobs/boston-medical-center/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston, MA | $45.10 - $60.69/hour | Dec 15 |
 | UMass Memorial Health | [Registered Respiratory Therapist MRMC - Per Diem](https://carejobs.now/jobs/umass-memorial-health/registered-respiratory-therapist-mrmc-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Milford, MA | $30.53 - $54.96/hour | Dec 15 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Boston, MA](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-boston-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston, MA | $2348/wk | Dec 15 |
 | University of Massachusetts Medical School | [Respiratory Therapist - Per Diem Devens MA](https://carejobs.now/jobs/university-of-massachusetts-medical-school/respiratory-therapist-per-diem-devens-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Devens, MA | $45.67-$52.88/hr | Dec 12 |
 | PAM Health | [Respiratory Care Practitioner (RCP) - FT Days / Stoughton Specialty](https://carejobs.now/jobs/pam-health/respiratory-care-practitioner-rcp-ft-days-stoughton-specialty?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Stoughton, MA | $40-$49/hr | Dec 12 |
-| TRS Healthcare | [Travel Registered Respiratory Therapist - General - Groton, MA](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-groton-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Groton, MA | $2793.6/wk | Dec 11 |
 | PAM Health | [Respiratory Care Practitioner/Registered Respiratory Therapist (RCP/RRT) - FT Nights / Stoughton Specialty](https://carejobs.now/jobs/pam-health/respiratory-care-practitioner-registered-respiratory-therapist-rcp-rrt-ft-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Stoughton, MA | $48-$60/hr | Dec 9 |
 | Boston Children's Hospital | [Respiratory Therapist I](https://carejobs.now/jobs/boston-childrens-hospital/respiratory-therapist-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston, MA | $33.6-$53.77/hr | Dec 7 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Pittsfield, MA](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-pittsfield-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pittsfield, MA | $2208/wk | Dec 7 |
 | Vibra Healthcare | [RT Respiratory Therapist Full Time Nights](https://carejobs.now/jobs/vibra-healthcare/rt-respiratory-therapist-full-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Bedford, MA |  | Dec 3 |
 | PAM Health | [Respiratory Care Practitioner (RCP) - PRN Days / Stoughton Specialty](https://carejobs.now/jobs/pam-health/respiratory-care-practitioner-rcp-prn-days-stoughton-specialty?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Stoughton, MA | $60/hr | Dec 3 |
 | Southcoast Health System | [Respiratory Therapist](https://carejobs.now/jobs/southcoast-health-system/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fall River, New Bedford and 1 more, MA | $33.39-$52.74/hr | Dec 3 |
+| Tufts Medicine | [Respiratory Therapist (M/W) - SEIU - Day shift- 36 hours per week](https://carejobs.now/jobs/tufts-medicine/respiratory-therapist-m-w-seiu-day-shift-36-hours-per-week?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Melrose, MA | $35.72 - $44.41/hour | Dec 2 |
 | Beth Israel Lahey Health | [Respiratory Therapist (Per Diem Nights)](https://carejobs.now/jobs/beth-israel-lahey-health/respiratory-therapist-per-diem-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Needham, MA | $39.59 - $58.83/hour | Dec 2 |
 | Cambridge Health Alliance | [Respiratory Therapist](https://carejobs.now/jobs/cambridge-health-alliance/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Everett and Cambridge, MA |  | Dec 2 |
-| Tufts Medicine | [Respiratory Therapist (M/W) - SEIU - Day shift- 36 hours per week](https://carejobs.now/jobs/tufts-medicine/respiratory-therapist-m-w-seiu-day-shift-36-hours-per-week?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Melrose, MA | $35.72 - $44.41/hour | Dec 1 |
 | Cape Cod Healthcare | [Respiratory Therapist - CRT OR RRT (Per Diem)](https://carejobs.now/jobs/cape-cod-healthcare/respiratory-therapist-crt-or-rrt-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Falmouth, MA |  | Nov 28 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Southbridge, MA](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-southbridge-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Southbridge, MA | $2890/wk | Nov 27 |
 | Holyoke Medical Center | [Respiratory Therapist](https://carejobs.now/jobs/holyoke-medical-center/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Holyoke, MA | $32.97-$47.89/hr | Nov 25 |
@@ -64,14 +64,15 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (147), [Surgical tech
 
 ## Surgical technologists
 
-**160 open in Massachusetts. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $37.57 and $42.89, with $40.53 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/massachusetts?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**159 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $37.57 and $42.89, with $40.53 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/massachusetts?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Cross Country Healthcare | [Travel Operating Room Tech - Winchester, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-winchester-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Winchester, MA | $2549/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Burlington, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-burlington-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Burlington, MA | $2274/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Tech - Jamaica Plains, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-tech-jamaica-plains-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jamaica Plains, MA | $1256/wk | Dec 28 |
-| Advantis Medical | [Travel Certified Surgical Tech - Boston, MA](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-boston-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston, MA | $1,506-$2,262/wk | Dec 25 |
+| Emerson Hospital | [OR Nursing and Surgical Tech Careers](https://carejobs.now/jobs/emerson-hospital/or-nursing-and-surgical-tech-careers?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Concord, MA |  | Dec 28 |
+| Advantis Medical | [Travel Certified Surgical Tech - Boston, MA](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-boston-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston, MA | $1,901-$2,262/wk | Dec 25 |
 | Brown University Health | [SAH Surgical Tech - Fall River, MA](https://carejobs.now/jobs/brown-university-health/sah-surgical-tech-fall-river-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fall River, MA |  | Dec 25 |
 | TRS Healthcare | [Travel Surgical Tech - OR - Operating Room - Boston, MA](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-operating-room-boston-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston, MA | $1801.8/wk | Dec 24 |
 | Mass General Brigham | [Operating Room Surgical Technologist BWH](https://carejobs.now/jobs/mass-general-brigham/operating-room-surgical-technologist-bwh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston, MA | $35 - $42.83/Hourly | Dec 23 |
@@ -95,7 +96,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (147), [Surgical tech
 | TRS Healthcare | [Travel Surgical Tech - OR - Operating Room - Hyannis, MA](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-operating-room-hyannis-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Barnstable, MA | $1852.5/wk | Dec 10 |
 | Southcoast Health System | [Surgical Technologist I](https://carejobs.now/jobs/southcoast-health-system/surgical-technologist-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Bedford, MA | $31.98-$48.79/hr | Dec 2 |
 | Emerson Hospital | [Surgical Technician -Operating Department $10,000 Sign on Bonus!](https://carejobs.now/jobs/emerson-hospital/surgical-technician-operating-department-10-000-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Concord, MA | $35-$49/hr | Nov 30 |
-| Emerson Hospital | [Surgical Technician - Operating Department $7,500 Sign on Bonus!](https://carejobs.now/jobs/emerson-hospital/surgical-technician-operating-department-7-500-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Concord, MA | $35-$49/hr | Nov 30 |
 | Tufts Medicine | [Surgical Technician - Operating Room - Day Shift](https://carejobs.now/jobs/tufts-medicine/surgical-technician-operating-room-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Melrose, MA | $29.42 - $36.57/hour | Nov 27 |
 | Berkshire Health Systems | [Operating Room Tech](https://carejobs.now/jobs/berkshire-health-systems/operating-room-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pittsfield, MA | $27.61-$42.58/hr | Nov 20 |
 | Boston Medical Center | [Certified Surgical Technologist (40 Hours, Days/Evenings)](https://carejobs.now/jobs/boston-medical-center/certified-surgical-technologist-40-hours-days-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Brockton, MA | $35.68 - $53.02/hour | Nov 18 |
@@ -111,7 +111,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (147), [Surgical tech
 
 ## Sterile processing technicians
 
-**59 open in Massachusetts. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $26.28 and $30.80, with $28.33 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/massachusetts?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**59 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $26.28 and $30.80, with $28.33 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/massachusetts?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

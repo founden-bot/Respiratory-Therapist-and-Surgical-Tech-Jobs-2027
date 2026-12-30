@@ -1,19 +1,20 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Knoxville, TN (2027)"
-description: "15 open respiratory therapist and surgical tech jobs in Knoxville, Tennessee, with the pay each posting states. Updated every day."
+description: "16 open respiratory therapist and surgical tech jobs in Knoxville, Tennessee, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Knoxville, TN (2027)
 
-**15 open respiratory therapist and surgical tech jobs in Knoxville, TN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Tennessee: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**16 open respiratory therapist and surgical tech jobs in Knoxville, TN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Tennessee: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Tennessee](../states/tennessee.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | ARMStaffing | [Travel Sterile Processing Tech Sterile Processing Tech - Knoxville, TN - $943 Est. Wkly - Knoxville, TN](https://carejobs.now/jobs/armstaffing/travel-sterile-processing-tech-sterile-processing-tech-knoxville-tn-943-est-wkly?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $943.3/wk | Dec 29 |
+| TRS Healthcare | [Travel Registered Respiratory Therapist - General - Knoxville, TN](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-knoxville-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1927.08/wk | Dec 29 |
 | East Tennessee Children's Hospital | [Respiratory Therapist (RRT/CRT) Part Time, Dayshift](https://carejobs.now/jobs/east-tennessee-childrens-hospital/respiratory-therapist-rrt-crt-part-time-dayshift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 28 |
 | CHS (Community Health Systems) | [Respiratory Therapist RRT PRN](https://carejobs.now/jobs/chs-community-health-systems/respiratory-therapist-rrt-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 22 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Knoxville, TN - $1728 Est. Wkly - Knoxville, TN](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-knoxville-tn-1728-est-wkly-knoxville-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1728.8/wk | Dec 19 |

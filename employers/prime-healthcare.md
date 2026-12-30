@@ -5,9 +5,9 @@ description: "Open respiratory therapist and surgical tech jobs at Prime Healthc
 
 # Prime Healthcare: respiratory therapist and surgical tech jobs (2027)
 
-**24 open respiratory therapist and surgical tech jobs at Prime Healthcare on this list. Updated Dec 29, 2026.** [Prime Healthcare on CareJobs.Now](https://carejobs.now/employers/prime-healthcare?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**25 open respiratory therapist and surgical tech jobs at Prime Healthcare on this list. Updated Dec 30, 2026.** [Prime Healthcare on CareJobs.Now](https://carejobs.now/employers/prime-healthcare?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -15,6 +15,7 @@ description: "Open respiratory therapist and surgical tech jobs at Prime Healthc
 |---|---|---|---|
 | [Certified Surgical Tech III](https://carejobs.now/jobs/prime-healthcare/certified-surgical-tech-iii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Weslaco, TX |  | Dec 17 |
 | [Registered Respiratory Therapist](https://carejobs.now/jobs/prime-healthcare/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chicago and Elgin, IL |  | Dec 17 |
+| [Respiratory Care Practitioner - Sub Acute](https://carejobs.now/jobs/prime-healthcare/respiratory-care-practitioner-sub-acute?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Anaheim, CA |  | Dec 17 |
 | [Certified OR Tech](https://carejobs.now/jobs/prime-healthcare/certified-or-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Joliet, IL |  | Dec 16 |
 | [Certified Respiratory Therapist](https://carejobs.now/jobs/prime-healthcare/certified-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bridgton, ME |  | Dec 16 |
 | [Lead Central Sterile Tech - Medical Supplies](https://carejobs.now/jobs/prime-healthcare/lead-central-sterile-tech-medical-supplies?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Passaic, NJ |  | Dec 16 |

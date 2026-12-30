@@ -5,17 +5,17 @@ description: "Open respiratory therapist and surgical tech jobs at Northwell Hea
 
 # Northwell Health: respiratory therapist and surgical tech jobs (2027)
 
-**12 open respiratory therapist and surgical tech jobs at Northwell Health on this list. Updated Dec 29, 2026.** [Northwell Health on CareJobs.Now](https://carejobs.now/employers/northwell-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**12 open respiratory therapist and surgical tech jobs at Northwell Health on this list. Updated Dec 30, 2026.** [Northwell Health on CareJobs.Now](https://carejobs.now/employers/northwell-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Respiratory Therapist](https://carejobs.now/jobs/northwell-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Queens, Tarrytown and 1 more, NY | $79880-$136340/yr | Dec 28 |
+| [$3,011/Weekly - Travel Respiratory Therapist (NICU/PICU) - FlexStaff](https://carejobs.now/jobs/northwell-health/3-011-weekly-travel-respiratory-therapist-nicu-picu-flexstaff?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Staten Island, NY |  | Dec 29 |
+| [Surgical Technologist - Cert](https://carejobs.now/jobs/northwell-health/surgical-technologist-cert?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New York, Queens and 1 more, NY | $39.51-$59.92/hr | Dec 29 |
 | [Surgical Tech - Operating Room (OR)](https://carejobs.now/jobs/northwell-health/surgical-tech-operating-room-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sleepy Hollow, NY | $51.54-$64.34/hr | Dec 28 |
-| [Surgical Technologist - Cert](https://carejobs.now/jobs/northwell-health/surgical-technologist-cert?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New York, Queens and 1 more, NY | $39.51-$59.92/hr | Dec 28 |
 | [Registered Respiratory Therapist - Poughkeepsie - FlexStaff](https://carejobs.now/jobs/northwell-health/registered-respiratory-therapist-poughkeepsie-flexstaff?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Poughkeepsie, NY | $52-$90/hr | Dec 22 |
 | [Travel - Respiratory Therapist (RRT) - FlexStaff - $2,686 /wk](https://carejobs.now/jobs/northwell-health/travel-respiratory-therapist-rrt-flexstaff-2-686-wk?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Poughkeepsie, NY |  | Dec 22 |
 | [Certified Surgical Technologist Hospital Contract](https://carejobs.now/jobs/northwell-health/certified-surgical-technologist-hospital-contract?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Valley Stream and Queens, NY | $52-$95/hr | Dec 21 |

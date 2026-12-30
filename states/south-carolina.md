@@ -1,30 +1,31 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in South Carolina (2027)"
-description: "236 open respiratory therapist and surgical tech jobs in South Carolina, at MUSC Health, McLeod Health, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "231 open respiratory therapist and surgical tech jobs in South Carolina, at MUSC Health, McLeod Health, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in South Carolina (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Charleston](../cities/charleston-sc.md) (14), [Greenville](../cities/greenville-sc.md) (13), [Florence](../cities/florence-sc.md) (12), [Spartanburg](../cities/spartanburg-sc.md) (6), [Aiken](../cities/aiken-sc.md) (5), [Anderson](../cities/anderson-sc.md) (5), [Rock Hill](../cities/rock-hill-sc.md) (5)
+By city: [Charleston](../cities/charleston-sc.md) (15), [Greenville](../cities/greenville-sc.md) (13), [Florence](../cities/florence-sc.md) (12), [Spartanburg](../cities/spartanburg-sc.md) (6), [Aiken](../cities/aiken-sc.md) (5), [Anderson](../cities/anderson-sc.md) (5), [Rock Hill](../cities/rock-hill-sc.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (104), [Surgical technologists](#surgical-technologists) (109), [Sterile processing technicians](#sterile-processing-technicians) (23)
+Jump to: [Respiratory therapists](#respiratory-therapists) (100), [Surgical technologists](#surgical-technologists) (108), [Sterile processing technicians](#sterile-processing-technicians) (23)
 
 ## Respiratory therapists
 
-**104 open in South Carolina. Updated Dec 29, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/south-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**100 open in South Carolina. Updated Dec 30, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/south-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| McLeod Health | [Respiratory Therapist (FT Nights) - Cheraw](https://carejobs.now/jobs/mcleod-health/respiratory-therapist-ft-nights-cheraw?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cheraw, SC |  | Dec 29 |
+| McLeod Health | [Respiratory Therapist (PRN) - Cheraw](https://carejobs.now/jobs/mcleod-health/respiratory-therapist-prn-cheraw?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cheraw, SC |  | Dec 29 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Fort Mill, SC](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-fort-mill-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Mill, SC | $1723/wk | Dec 29 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Florence, SC](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-florence-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Florence, SC | $2060/wk | Dec 28 |
-| Spartanburg Regional Healthcare System | [Registered Respiratory Therapist (RRT)](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/registered-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spartanburg and Gaffney, SC |  | Dec 28 |
-| Spartanburg Regional Healthcare System | [Registered Respiratory Therapist (RRT) (part-time)](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/registered-respiratory-therapist-rrt-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Union, SC |  | Dec 28 |
+| Spartanburg Regional Healthcare System | [Registered Respiratory Therapist (RRT)](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/registered-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spartanburg, SC |  | Dec 28 |
 | AdaptHealth | [Field Respiratory Therapist](https://carejobs.now/jobs/adapthealth/field-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | North Charleston, SC |  | Dec 28 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Florence, SC](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-florence-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Florence, SC | $2144.16/wk | Dec 28 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Charleston, SC - $1719 Est. Wkly - Charleston, SC](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-charleston-sc-1719-est-wkly-charleston?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Charleston, SC | $1719.32/wk | Dec 24 |
@@ -37,7 +38,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (104), [Surgical tech
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Fort Mill, SC](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-fort-mill-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Mill, SC | $1601/wk | Dec 22 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Fort Mill, SC](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-fort-mill-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Mill, SC | $1,464-$1,795/wk | Dec 22 |
 | Aegis Therapies | [Respiratory Therapist - PRN](https://carejobs.now/jobs/aegis-therapies/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Myrtle Beach, SC |  | Dec 18 |
-| ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Hartsville, SC - $2087 Est. Wkly - Hartsville, SC](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-hartsville-sc-2087-est-wkly-hartsville?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hartsville, SC | $2087.8/wk | Dec 18 |
 | Bon Secours | [Respiratory Care Practitioner - St. Francis Downtown - PRN](https://carejobs.now/jobs/bon-secours/respiratory-care-practitioner-st-francis-downtown-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Greenville, SC |  | Dec 18 |
 | Cross Country Healthcare | [Travel Respiratory Therapist - Hartsville, SC](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-hartsville-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hartsville, SC | $2008/wk | Dec 17 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Hartsville, SC](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-hartsville-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hartsville, SC | $2130/wk | Dec 17 |
@@ -60,19 +60,22 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (104), [Surgical tech
 | MUSC Health | [Registered Respiratory Therapist II- Full-Time](https://carejobs.now/jobs/musc-health/registered-respiratory-therapist-ii-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbia, SC |  | Dec 2 |
 | MUSC Health | [Respiratory Therapist/FT/Nights 7p-7a (Florence, SC)](https://carejobs.now/jobs/musc-health/respiratory-therapist-ft-nights-7p-7a-florence-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Florence, SC |  | Dec 2 |
 | Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Irmo and Rock Hill, SC |  | Nov 19 |
-| McLeod Health | [Respiratory Therapist (FT Nights) - Clarendon](https://carejobs.now/jobs/mcleod-health/respiratory-therapist-ft-nights-clarendon?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Manning, SC |  | Nov 13 |
+| Roper St. Francis Healthcare | [Respiratory Care Practitioner - Roper Hospital - PRN](https://carejobs.now/jobs/roper-st-francis-healthcare/respiratory-care-practitioner-roper-hospital-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Charleston, SC |  | Nov 12 |
 
 ## Surgical technologists
 
-**109 open in South Carolina. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.06 and $34.06, with $30.13 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/south-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**108 open in South Carolina. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $29.06 and $34.06, with $30.13 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/south-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| McLeod Health | [Medical Surgical Technician, PRN, Medical, Seacoast](https://carejobs.now/jobs/mcleod-health/medical-surgical-technician-prn-medical-seacoast?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Little River, SC |  | Dec 29 |
+| Eye Health America | [Surgical Technician](https://carejobs.now/jobs/eye-health-america/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Greenville, SC |  | Dec 29 |
+| Spartanburg Regional Healthcare System | [CST-Mary Black Surgery](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/cst-mary-black-surgery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spartanburg, SC |  | Dec 29 |
+| McLeod Health | [Medical Surgical Technician PRN 3rd Medical Surgical Unit](https://carejobs.now/jobs/mcleod-health/medical-surgical-technician-prn-3rd-medical-surgical-unit?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Loris, SC |  | Dec 29 |
+| MUSC Health | [Certified Surgical Tech (CST) MUSC Florence Main Operating Room FT](https://carejobs.now/jobs/musc-health/certified-surgical-tech-cst-musc-florence-main-operating-room-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Florence, SC |  | Dec 29 |
+| MUSC Health | [Certified Surgical Technologist (CST) MUSC Florence Main Operating Room - PRN](https://carejobs.now/jobs/musc-health/certified-surgical-technologist-cst-musc-florence-main-operating-room-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Florence, SC |  | Dec 29 |
 | McLeod Health | [Medical Surgical Technician - Emergency Services - night shift](https://carejobs.now/jobs/mcleod-health/medical-surgical-technician-emergency-services-night-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Florence, SC |  | Dec 28 |
 | TRS Healthcare | [Travel Surgical Tech - OR - CVOR - Greenville, SC](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-cvor-greenville-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Greenville, SC | $2188.02/wk | Dec 25 |
-| McLeod Health | [Medical Surgical Technician - BLS - 3rd Medical Surgical Unit](https://carejobs.now/jobs/mcleod-health/medical-surgical-technician-bls-3rd-medical-surgical-unit?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Loris, SC |  | Dec 23 |
-| Spartanburg Regional Healthcare System | [CST](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/cst?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spartanburg, SC |  | Dec 23 |
-| McLeod Health | [Medical Surgical Technician - Inland - Cardiovascular Surgery - PRN](https://carejobs.now/jobs/mcleod-health/medical-surgical-technician-inland-cardiovascular-surgery-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Florence, SC |  | Dec 23 |
 | Bon Secours | [Surgical Technologist Certified - St. Francis Downtown](https://carejobs.now/jobs/bon-secours/surgical-technologist-certified-st-francis-downtown?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Greenville, SC |  | Dec 22 |
 | Roper St. Francis Healthcare | [Certified Surgical Technician (CST) - Operating Room (OR) - Mt. Pleasant Hospital](https://carejobs.now/jobs/roper-st-francis-healthcare/certified-surgical-technician-cst-operating-room-or-mt-pleasant-hospital?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mount Pleasant, SC |  | Dec 21 |
 | ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Charleston, SC - $1288 Est. Wkly - Charleston, SC](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-charleston-sc-1288-est-wkly-charleston-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Charleston, SC | $1288.82/wk | Dec 20 |
@@ -83,7 +86,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (104), [Surgical tech
 | Cross Country Healthcare | [Travel Operating Room Tech - Operating Room Scrub Only - Summerville, SC](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-operating-room-scrub-only-summerville-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Summerville, SC | $1972/wk | Dec 17 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Charleston, SC](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-charleston-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Charleston, SC | $1,952-$1,966/wk | Dec 17 |
 | Advantis Medical | [Travel Certified Surgical Tech - Charleston, SC](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-charleston-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Charleston, SC | $1,336-$2,045/wk | Dec 17 |
-| Advantis Medical | [Travel Certified Surgical Tech - Summerville, SC](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-summerville-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Summerville, SC | $2046/wk | Dec 17 |
 | ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Charleston, SC - $1432 Est. Wkly - Charleston, SC](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-charleston-sc-1432-est-wkly-charleston-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Charleston, SC | $1432.74/wk | Dec 17 |
 | Bon Secours | [Surgical Technologist Certified - St. Francis Eastside](https://carejobs.now/jobs/bon-secours/surgical-technologist-certified-st-francis-eastside?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Greenville, SC |  | Dec 17 |
 | TRS Healthcare | [Travel Certified Surgical Tech - OR - Operating Room - Charleston, SC](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-operating-room-charleston-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Charleston, SC | $1,234-$1,346/wk | Dec 16 |
@@ -92,12 +94,9 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (104), [Surgical tech
 | TRS Healthcare | [Travel Surgical Tech - OR - CVOR - Charleston, SC](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-cvor-charleston-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Charleston, SC | $1746/wk | Dec 9 |
 | Roper St. Francis Healthcare | [Certified Surgical Technician (CST) - Operating Room (OR) - Mount Pleasant Hospital](https://carejobs.now/jobs/roper-st-francis-healthcare/certified-surgical-technician-cst-operating-room-or-mount-pleasant-hospital?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mount Pleasant, SC |  | Dec 8 |
 | MUSC Health | [Certified Surgical Technologist - Dialysis Access Institute](https://carejobs.now/jobs/musc-health/certified-surgical-technologist-dialysis-access-institute?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Orangeburg, SC |  | Dec 7 |
-| MUSC Health | [Certified Surgical Technologist (CST) MUSC Marion Operating Room - FT](https://carejobs.now/jobs/musc-health/certified-surgical-technologist-cst-musc-marion-operating-room-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mullins, SC |  | Dec 4 |
-| MUSC Health | [GI Tech Specialist (CST) MUSC Florence Endoscopy Unit - FT](https://carejobs.now/jobs/musc-health/gi-tech-specialist-cst-musc-florence-endoscopy-unit-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Florence, SC |  | Dec 4 |
 | Newberry County Memorial Hospital | [SURGICAL TECHNICIAN (Full-Time- Call)](https://carejobs.now/jobs/newberry-county-memorial-hospital/surgical-technician-full-time-call?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | South Carolina |  | Nov 24 |
 | Newberry County Memorial Hospital | [SURGICAL TECHNICIAN (Full-Time) - Sign On Bonus](https://carejobs.now/jobs/newberry-county-memorial-hospital/surgical-technician-full-time-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | South Carolina |  | Nov 24 |
 | AnMed | [Certified Surgical Technologist - Operating Room](https://carejobs.now/jobs/anmed/certified-surgical-technologist-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Anderson, SC |  | Nov 18 |
-| Eye Health America | [Surgical Technician](https://carejobs.now/jobs/eye-health-america/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Greenville, SC |  | Nov 10 |
 | Clemson Eye | [Surgical Technician](https://carejobs.now/jobs/clemson-eye/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Greenville, SC |  | Nov 10 |
 | Prisma Health | [Certified Surgical Tech, FT, Days, Patewood Memorial OR](https://carejobs.now/jobs/prisma-health/certified-surgical-tech-ft-days-patewood-memorial-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Greenville, SC |  | Nov 9 |
 | Prisma Health | [Certified Surgical Tech (CST), PRN, Weekends](https://carejobs.now/jobs/prisma-health/certified-surgical-tech-cst-prn-weekends?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Greenville, SC |  | Nov 3 |
@@ -108,10 +107,11 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (104), [Surgical tech
 | Spartanburg Regional Healthcare System | [Certified Surgical Tech (CST) - Mary Black](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/certified-surgical-tech-cst-mary-black?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spartanburg, SC |  | Aug 25 |
 | Advocate Health | [Surgical Technologist Ambulatory](https://carejobs.now/jobs/advocate-health/surgical-technologist-ambulatory?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rock Hill, SC | $24.1-$36.15/hr | Aug 6 |
 | Atlas Healthcare Partners | [PRN Surgical Technologist-Ambulatory Surgery Center](https://carejobs.now/jobs/atlas-healthcare-partners/prn-surgical-technologist-ambulatory-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lexington, SC | $38/hr | Jun 24 |
+| Tidelands Health | [OB Scrub Technologist](https://carejobs.now/jobs/tidelands-health/ob-scrub-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murrells Inlet, SC |  | Apr 27 |
 
 ## Sterile processing technicians
 
-**23 open in South Carolina. Updated Dec 29, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/south-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**23 open in South Carolina. Updated Dec 30, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/south-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

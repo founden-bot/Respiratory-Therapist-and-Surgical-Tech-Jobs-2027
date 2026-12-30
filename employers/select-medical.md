@@ -5,9 +5,9 @@ description: "Open respiratory therapist and surgical tech jobs at Select Medica
 
 # Select Medical: respiratory therapist and surgical tech jobs (2027)
 
-**17 open respiratory therapist and surgical tech jobs at Select Medical on this list. Updated Dec 29, 2026.** [Select Medical on CareJobs.Now](https://carejobs.now/employers/select-medical?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**17 open respiratory therapist and surgical tech jobs at Select Medical on this list. Updated Dec 30, 2026.** [Select Medical on CareJobs.Now](https://carejobs.now/employers/select-medical?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -27,6 +27,6 @@ description: "Open respiratory therapist and surgical tech jobs at Select Medica
 | [Respiratory Therapist - Full-time Day Shift](https://carejobs.now/jobs/select-medical/respiratory-therapist-full-time-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL |  | Dec 15 |
 | [Respiratory Therapist - Full-time Night Shift](https://carejobs.now/jobs/select-medical/respiratory-therapist-full-time-night-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springdale, AR |  | Dec 15 |
 | [Respiratory Therapist - Per Diem](https://carejobs.now/jobs/select-medical/respiratory-therapist-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springdale, AR |  | Dec 15 |
-| [Respiratory Therapist - Full-Time Days](https://carejobs.now/jobs/select-medical/respiratory-therapist-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | East Chicago, IN |  | Dec 12 |
+| [Respiratory Therapist - Full-Time Days](https://carejobs.now/jobs/select-medical/respiratory-therapist-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Morgantown, WV |  | Dec 12 |
 | [Respiratory Therapist - Per Night Shift - $2,500 Sign-On Bonus](https://carejobs.now/jobs/select-medical/respiratory-therapist-per-night-shift-2-500-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilmington, DE | $46.00 per hour | Nov 25 |
 | [Respiratory Therapist (RT) - Per Diem](https://carejobs.now/jobs/select-medical/respiratory-therapist-rt-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Des Moines and Davenport, IA | $38-$40/hr | Nov 3 |
