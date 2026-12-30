@@ -64,16 +64,15 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (269), [Surgical tech
 
 ## Surgical technologists
 
-**164 open in Pennsylvania. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $27.60 and $35.13, with $29.23 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/pennsylvania?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**164 open in Pennsylvania. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $27.60 and $35.13, with $29.23 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/pennsylvania?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Geisinger | [Surgical Technologist - Day/Evening Rotating Start Times - Operating Room](https://carejobs.now/jobs/geisinger/surgical-technologist-day-evening-rotating-start-times-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilkes-Barre, PA |  | Dec 17 |
+| Geisinger | [Surgical Technologist - CST - Days/Evenings - Operating Room](https://carejobs.now/jobs/geisinger/surgical-technologist-cst-days-evenings-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilkes-Barre, PA |  | Nov 3 |
+| Geisinger | [Surgical Technologist - CST - Days/Evenings Weekender – Operating Room](https://carejobs.now/jobs/geisinger/surgical-technologist-cst-days-evenings-weekender-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Scranton, PA |  | Aug 14 |
 | Geisinger | [Surgical Technologist - CST - Part Time Days/Evenings Weekender - Operating Room](https://carejobs.now/jobs/geisinger/surgical-technologist-cst-part-time-days-evenings-weekender-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Scranton, PA |  | Aug 14 |
 | Geisinger | [Regional Surgical Technologist](https://carejobs.now/jobs/geisinger/regional-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Muncy, PA |  | Nov 23 |
-| Geisinger | [Surgical Technologist - CST - Days/Evenings Weekender – Operating Room](https://carejobs.now/jobs/geisinger/surgical-technologist-cst-days-evenings-weekender-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Scranton, PA |  | Aug 14 |
-| Geisinger | [Surgical Technologist - Day Shift - Operating Room](https://carejobs.now/jobs/geisinger/surgical-technologist-day-shift-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Scranton, PA |  | Aug 14 |
-| Geisinger | [Surgical Technologist - CST - Days/Evenings - Operating Room](https://carejobs.now/jobs/geisinger/surgical-technologist-cst-days-evenings-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilkes-Barre, PA |  | Nov 3 |
 | Geisinger | [Surgical Technologist Days/Evenings - Labor & Delivery Unit](https://carejobs.now/jobs/geisinger/surgical-technologist-days-evenings-labor-delivery-unit?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilkes-Barre, PA |  | Dec 2 |
 | ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Pittsburgh, PA - $2218 Est. Wkly - Pittsburgh, PA](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-pittsburgh-pa-2218-est-wkly-pittsburgh-pa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pittsburgh, PA | $2218/wk | Dec 30 |
 | LifePoint Health | [Surgical Technician](https://carejobs.now/jobs/lifepoint-health/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Roaring Spring, PA |  | Dec 29 |
