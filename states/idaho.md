@@ -1,45 +1,60 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Idaho (2027)"
-description: "56 open respiratory therapist and surgical tech jobs in Idaho, at Trinity Health, Cross Country Healthcare, ScionHealth and others, with the pay each posting states. Updated every day."
+description: "84 open respiratory therapist and surgical tech jobs in Idaho, at Trinity Health, Cross Country Healthcare, Kootenai Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Idaho (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Boise](../cities/boise-id.md) (16), [Lewiston](../cities/lewiston-id.md) (6)
+By city: [Boise](../cities/boise-id.md) (24), [Ketchum](../cities/ketchum-id.md) (11), [Mountain Home](../cities/mountain-home-id.md) (8), [Coeur d'Alene](../cities/coeur-d-alene-id.md) (7), [Lewiston](../cities/lewiston-id.md) (6)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (29), [Surgical technologists](#surgical-technologists) (22), [Sterile processing technicians](#sterile-processing-technicians) (5)
+Jump to: [Respiratory therapists](#respiratory-therapists) (44), [Surgical technologists](#surgical-technologists) (27), [Sterile processing technicians](#sterile-processing-technicians) (13)
 
 ## Respiratory therapists
 
-**29 open in Idaho. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $42.03 and $60.25, with $51.16 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/idaho?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**44 open in Idaho. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $42.03 and $60.25, with $51.16 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/idaho?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mountain Home, ID | $1,470-$3,357/wk | Dec 31 |
+| Trustaff | [Respiratory Therapist (CRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID | $1,523-$2,930/wk | Dec 30 |
+| AHS Staffing | [Respiratory Therapist](https://carejobs.now/jobs/ahs-staffing/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Dec 30 |
+| ADN Healthcare | [Travel Respiratory Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mountain Home, ID |  | Dec 30 |
+| ADN Healthcare | [Travel Respiratory Therapist - Neonatal ICU Respiratory Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-respiratory-therapist-neonatal-icu-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID | $1,361-$3,307/wk | Dec 30 |
+| Health Advocates Network | [Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Dec 30 |
+| Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise and Mountain Home, ID |  | Dec 30 |
+| Concentric Healthcare Solutions | [Respiratory Therapist - ER](https://carejobs.now/jobs/concentric-healthcare-solutions/respiratory-therapist-er?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Caldwell, ID |  | Dec 30 |
+| Concentric Healthcare Solutions | [Travel - RRT - Respiratory Therapist (754) - 7:00PM - 7:00AM](https://carejobs.now/jobs/concentric-healthcare-solutions/travel-rrt-respiratory-therapist-754-7-00pm-7-00am?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Idaho Falls, ID |  | Dec 30 |
+| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Dec 30 |
+| Converdia Health Staffing | [Travel Respiratory Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID | $1,298-$3,732/wk | Dec 30 |
+| THP Healthcare Staffing | [Travel Respiratory Therapy - Registered Respiratory Therapist](https://carejobs.now/jobs/thp-healthcare-staffing/travel-respiratory-therapy-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID | $1,443-$3,651/wk | Dec 30 |
+| Kootenai Health | [Respiratory Care Practitioner- Registered](https://carejobs.now/jobs/kootenai-health/respiratory-care-practitioner-registered?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Coeur d'Alene, ID |  | Dec 30 |
+| Trinity Health | [Registered Respiratory Therapist Endoscopy](https://carejobs.now/jobs/trinity-health/registered-respiratory-therapist-endoscopy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Dec 30 |
+| Trinity Health | [Travel Respiratory Therapist, RT](https://carejobs.now/jobs/trinity-health/travel-respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Dec 30 |
 | Bingham Memorial Hospital | [Respiratory Therapist](https://carejobs.now/jobs/bingham-memorial-hospital/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Idaho |  | Dec 28 |
-| Trinity Health | [Travel Respiratory Therapist, RT](https://carejobs.now/jobs/trinity-health/travel-respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Dec 24 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Registered Respiratory Therapist - Boise, ID](https://carejobs.now/jobs/epic-travel-staffing/travel-registered-respiratory-therapist-boise-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID | $2030-$2280/wk | Dec 24 |
 | Trinity Health | [Travel Respiratory Therapist, RRT](https://carejobs.now/jobs/trinity-health/travel-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Dec 23 |
 | Intermountain Health | [Registered Respiratory Therapist](https://carejobs.now/jobs/intermountain-health/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Burley, ID | $32.34 - $49.94/hour | Dec 22 |
 | Intermountain Health | [Registered Respiratory Therapist PRN](https://carejobs.now/jobs/intermountain-health/registered-respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Burley, ID | $29.72-$54.93/hr | Dec 21 |
 | TRS Healthcare | [Travel Certified Respiratory Therapist - Pediatric Intensive Care Unit - Boise, ID](https://carejobs.now/jobs/trs-healthcare/travel-certified-respiratory-therapist-pediatric-intensive-care-unit-boise-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID | $2122.56/wk | Dec 17 |
+| GHR Healthcare | [Travel RRT Hospital - Mountain Home, ID](https://carejobs.now/jobs/ghr-healthcare-llc/travel-rrt-hospital-mountain-home-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mountain Home, ID | $1,870 - $2,010/week | Dec 17 |
 | Ernest Health | [Respiratory Therapist](https://carejobs.now/jobs/ernest-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Post Falls, ID |  | Dec 16 |
 | Vibra Healthcare | [Respiratory Therapist Full-time Nights](https://carejobs.now/jobs/vibra-healthcare/respiratory-therapist-full-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Dec 14 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Boise, ID](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-boise-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID | $2064/wk | Dec 12 |
 | Ardent Health | [Respiratory Therapist / RRT or CRT](https://carejobs.now/jobs/ardent-health/respiratory-therapist-rrt-or-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pocatello, ID |  | Dec 10 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Registered Respiratory Therapist - Mountain Home, ID](https://carejobs.now/jobs/epic-travel-staffing/travel-registered-respiratory-therapist-mountain-home-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mountain Home, ID | $2180-$2430/wk | Dec 10 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Mountain Home, ID](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-mountain-home-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mountain Home, ID | $2257.2/wk | Dec 10 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Boise, ID](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-boise-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID | $2045/wk | Dec 7 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Mountain Home, ID](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-mountain-home-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mountain Home, ID | $2293/wk | Dec 7 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Mountain Home, ID](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-mountain-home-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mountain Home, ID | $2199/wk | Dec 6 |
 | ScionHealth | [Registered Respiratory Therapist (RRT) Full-Time Days](https://carejobs.now/jobs/scionhealth/registered-respiratory-therapist-rrt-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lewiston, ID |  | Nov 27 |
 | Vibra Healthcare | [RT Respiratory Therapist PRN](https://carejobs.now/jobs/vibra-healthcare/rt-respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Nov 25 |
-| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Nov 19 |
 | Vibra Healthcare | [RT Respiratory Therapist Traveler](https://carejobs.now/jobs/vibra-healthcare/rt-respiratory-therapist-traveler?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lewiston, ID |  | Nov 3 |
-| Trinity Health | [Respiratory Therapist, RT, Per Diem](https://carejobs.now/jobs/trinity-health/respiratory-therapist-rt-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID | $61/hr | Oct 21 |
 | Kalesta Healthcare Group | [Respiratory Therapist (Relocation to Seattle)](https://carejobs.now/jobs/kalesta-healthcare-group/respiratory-therapist-relocation-to-seattle?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID | $60/hr | Oct 18 |
 | Ardent Health | [Respiratory Therapist - NICU/Flight](https://carejobs.now/jobs/ardent-health/respiratory-therapist-nicu-flight?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pocatello, ID |  | Sep 10 |
 | North Canyon Medical Center | [Respiratory Therapist / PRN](https://carejobs.now/jobs/north-canyon-medical-center/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gooding, ID |  | Sep 2 |
@@ -48,10 +63,15 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (29), [Surgical techn
 
 ## Surgical technologists
 
-**22 open in Idaho. Updated Dec 30, 2026.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/idaho?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**27 open in Idaho. Updated Dec 31, 2026.** The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/idaho?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Trustaff | [Surgical Tech](https://carejobs.now/jobs/trustaff/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum and Nampa, ID | $1,164-$2,516/wk | Dec 31 |
+| Convergence Medical Staffing | [Travel Certified Surgical Tech - Operating Room](https://carejobs.now/jobs/convergence-medical-staffing/travel-certified-surgical-tech-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Idaho | $1,407-$2,487/wk | Dec 30 |
+| THP Healthcare Staffing | [Travel Surgical Services - Surgical/OR Tech](https://carejobs.now/jobs/thp-healthcare-staffing/travel-surgical-services-surgical-or-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nampa, ID | $1,489-$2,326/wk | Dec 30 |
+| Coast Medical Service | [Allied: Surgical Tech](https://carejobs.now/jobs/coast-medical-service/allied-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum and Nampa, ID |  | Dec 30 |
+| Atlas MedStaff | [CST: CST](https://carejobs.now/jobs/atlas-medstaff/cst-cst?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum, ID |  | Dec 29 |
 | Kootenai Health | [Certified Surgical Technologist II](https://carejobs.now/jobs/kootenai-health/certified-surgical-technologist-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Coeur d'Alene, ID |  | Dec 29 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Nampa, ID](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-nampa-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nampa, ID | $1730/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Ketchum, ID](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-ketchum-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum, ID | $2173/wk | Dec 28 |
@@ -71,11 +91,19 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (29), [Surgical techn
 
 ## Sterile processing technicians
 
-**5 open in Idaho. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/idaho?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**13 open in Idaho. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/idaho?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Health Advocates Network | [Sterile Processing Tech](https://carejobs.now/jobs/health-advocates-network/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum, ID |  | Dec 30 |
+| Talent4Health | [Travel Sterile Processing Technician](https://carejobs.now/jobs/talent4health/travel-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum, ID | $1,156-$1,622/wk | Dec 30 |
+| Concentric Healthcare Solutions | [Sterile Processing Technician](https://carejobs.now/jobs/concentric-healthcare-solutions/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Coeur d'Alene, ID |  | Dec 30 |
+| Converdia Health Staffing | [Travel Sterile Processing Tech](https://carejobs.now/jobs/converdia-health-staffing/travel-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum, ID | $906-$1,402/wk | Dec 30 |
+| THP Healthcare Staffing | [Travel Surgical Services - Sterile Processing Tech (SPT)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-surgical-services-sterile-processing-tech-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum, ID | $1,042-$1,420/wk | Dec 30 |
+| Coast Medical Service | [Allied: Sterile Processing Tech](https://carejobs.now/jobs/coast-medical-service/allied-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum, ID |  | Dec 30 |
+| Prolink Staffing | [Allied Health - Sterile Processing Tech - Coeur d'Alene, ID](https://carejobs.now/jobs/prolink-staffing/allied-health-sterile-processing-tech-coeur-d-alene-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Coeur d'Alene, ID | $2000/wk | Dec 30 |
 | Kootenai Health | [Sterile Processing Tech I](https://carejobs.now/jobs/kootenai-health/sterile-processing-tech-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Coeur d'Alene, ID |  | Dec 29 |
+| Anders Group | [Travel Sterile Processing Tech](https://carejobs.now/jobs/anders-group/travel-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum, ID |  | Dec 22 |
 | Trinity Health | [Experienced Central Processing Lab Tech - part time evenings (Boise)](https://carejobs.now/jobs/trinity-health/experienced-central-processing-lab-tech-part-time-evenings-boise?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Dec 7 |
 | Kootenai Health | [Sterile Processing Tech II](https://carejobs.now/jobs/kootenai-health/sterile-processing-tech-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Coeur d'Alene, ID |  | Nov 30 |
 | Trinity Health | [Lead, Sterile Processing Tech Full time Days](https://carejobs.now/jobs/trinity-health/lead-sterile-processing-tech-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Nov 2 |

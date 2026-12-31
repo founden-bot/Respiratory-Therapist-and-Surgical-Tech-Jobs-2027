@@ -1,23 +1,23 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Oklahoma (2027)"
-description: "130 open respiratory therapist and surgical tech jobs in Oklahoma, at Mercy, Ascension, INTEGRIS Health and others, with the pay each posting states. Updated every day."
+description: "167 open respiratory therapist and surgical tech jobs in Oklahoma, at Mercy, Ascension, INTEGRIS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Oklahoma (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Tulsa](../cities/tulsa-ok.md) (32), [Oklahoma City](../cities/oklahoma-city-ok.md) (20), [Ada](../cities/ada-ok.md) (5)
+By city: [Tulsa](../cities/tulsa-ok.md) (34), [Oklahoma City](../cities/oklahoma-city-ok.md) (22), [Ada](../cities/ada-ok.md) (6), [Ardmore](../cities/ardmore-ok.md) (6)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (85), [Surgical technologists](#surgical-technologists) (30), [Sterile processing technicians](#sterile-processing-technicians) (15)
+Jump to: [Respiratory therapists](#respiratory-therapists) (118), [Surgical technologists](#surgical-technologists) (33), [Sterile processing technicians](#sterile-processing-technicians) (16)
 
 ## Respiratory therapists
 
-**85 open in Oklahoma. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.00 and $36.64, with $35.04 in the middle. The 47 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/oklahoma?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**118 open in Oklahoma. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $29.82 and $42.21, with $35.02 in the middle. The 47 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/oklahoma?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -29,52 +29,55 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (85), [Surgical techn
 | Mercy | [NICU Reg Respiratory Therapist - Part Time Nights Sign On](https://carejobs.now/jobs/mercy/nicu-reg-respiratory-therapist-part-time-nights-sign-on?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK |  | Aug 14 |
 | Mercy | [Respiratory Therapist - GIG/Flex/Per Diem/PRN - Ada, OK and Surrounding Communities](https://carejobs.now/jobs/mercy/respiratory-therapist-gig-flex-per-diem-prn-ada-ok-and-surrounding-communities?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ada, OK | $35/hr | Jul 14 |
 | Mercy | [Respiratory Therapist - GIG/Flex/Per Diem/PRN - Ardmore, OK and Surrounding Communities](https://carejobs.now/jobs/mercy/respiratory-therapist-gig-flex-per-diem-prn-ardmore-ok-and-surrounding-communities?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ardmore, OK | $35/hr | Jul 8 |
+| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City and Tulsa, OK | $1,470-$3,357/wk | Dec 31 |
+| Ventura MedStaff | [Travel Respiratory Therapist - Oklahoma City, OK](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-oklahoma-city-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK | $2,109-$2,733/wk | Dec 31 |
+| AHS Staffing | [Respiratory Care Practitioner RRT - OUMC - FS](https://carejobs.now/jobs/ahs-staffing/respiratory-care-practitioner-rrt-oumc-fs?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK | $26.03/hr | Dec 30 |
+| AHS Staffing | [Respiratory Care Practitioner RRT - Peds - FS](https://carejobs.now/jobs/ahs-staffing/respiratory-care-practitioner-rrt-peds-fs?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK | $29.95-$30.99/hr | Dec 30 |
+| AHS Staffing | [Respiratory Therapist - 4544](https://carejobs.now/jobs/ahs-staffing/respiratory-therapist-4544?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK | $22.56/hr | Dec 30 |
+| Voca Healthcare | [Travel Respiratory Therapist](https://carejobs.now/jobs/voca-healthcare/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK | $43.48-$81.28/hr | Dec 30 |
+| ADN Healthcare | [Travel Respiratory Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK |  | Dec 30 |
+| Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, Ardmore and 2 more, OK |  | Dec 30 |
+| CHS (Community Health Systems) | [Respiratory Therapist - Nights - $20,000 Sign-on Bonus](https://carejobs.now/jobs/chs-community-health-systems/respiratory-therapist-nights-20-000-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Durant, OK |  | Dec 30 |
+| Talent4Health | [Travel Allied Health Professional - RRT](https://carejobs.now/jobs/talent4health/travel-allied-health-professional-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK | $1,714-$3,083/wk | Dec 30 |
+| Gifted Healthcare | [PRN Respiratory Registered Respiratory Therapist - Tahlequah, OK](https://carejobs.now/jobs/gifted-healthcare/prn-respiratory-registered-respiratory-therapist-tahlequah-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tahlequah, OK |  | Dec 30 |
+| Gifted Healthcare | [Travel Pediatric Registered Respiratory Therapist - Oklahoma City, OK](https://carejobs.now/jobs/gifted-healthcare/travel-pediatric-registered-respiratory-therapist-oklahoma-city-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK |  | Dec 30 |
+| Gifted Healthcare | [Travel Respiratory Registered Respiratory Therapist - Woodward, OK](https://carejobs.now/jobs/gifted-healthcare/travel-respiratory-registered-respiratory-therapist-woodward-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Woodward, OK |  | Dec 30 |
+| Concentric Healthcare Solutions | [Respiratory Therapist](https://carejobs.now/jobs/concentric-healthcare-solutions/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lawton, OK |  | Dec 30 |
+| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Broken Arrow and Owasso, OK |  | Dec 30 |
+| Modern Healthcare Solutions | [Travel Registered Respiratory Therapist](https://carejobs.now/jobs/modern-healthcare-solutions/travel-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK | $1,676-$3,107/wk | Dec 30 |
+| Skyline Med Staff | [Travel Therapy - RRT](https://carejobs.now/jobs/skyline-med-staff/travel-therapy-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Woodward, OK | $1,648-$2,722/wk | Dec 30 |
+| Astrya Global | [Travel Allied - RRT](https://carejobs.now/jobs/astrya-global/travel-allied-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ada, OK | $51.50-$65/hr | Dec 30 |
+| Coast Medical Service | [Allied: Respiratory Therapist](https://carejobs.now/jobs/coast-medical-service/allied-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK |  | Dec 30 |
+| Wayward Medical | [Travel RRT: General](https://carejobs.now/jobs/wayward/travel-rrt-general?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ada and Oklahoma City, OK |  | Dec 30 |
+| Anders Group | [Travel Respiratory Therapist](https://carejobs.now/jobs/anders-group/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK |  | Dec 30 |
+| Lucid Staffing Solutions | [Travel Respiratory Therapist (RT): General - Tulsa, OK](https://carejobs.now/jobs/lucid-staffing-solutions/travel-respiratory-therapist-rt-general-tulsa-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK | $1849.32/week | Dec 30 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Ada, OK - $1700 Est. Wkly - Ada, OK](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-ada-ok-1700-est-wkly-ada-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ada, OK | $1700.8/wk | Dec 30 |
-| Ventura MedStaff | [Travel Respiratory Therapist - Oklahoma City, OK](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-oklahoma-city-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK | $2,109-$2,733/wk | Dec 30 |
 | Ascension | [Registered Respiratory Therapist](https://carejobs.now/jobs/ascension/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bartlesville, Tulsa and 1 more, OK | $21.36-$50.71/hr | Dec 29 |
+| Malone Healthcare | [Respiratory Therapist - Tulsa, OK](https://carejobs.now/jobs/malone-healthcare/respiratory-therapist-tulsa-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK |  | Dec 29 |
+| Atlas MedStaff | [Respiratory Therapist: Certified Respiratory Therapist](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-certified-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ardmore, OK |  | Dec 29 |
+| Atlas MedStaff | [Respiratory Therapist: Respiratory Therapist](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK |  | Dec 29 |
 | SSM Health | [Respiratory Care Practitioner (RRT)](https://carejobs.now/jobs/ssm-health/respiratory-care-practitioner-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City and Midwest City, OK |  | Dec 29 |
-| Ventura MedStaff | [Travel Respiratory Therapist - Tulsa, OK](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-tulsa-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK | $1709/wk | Dec 29 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Tulsa, OK](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-tulsa-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK | $1,892-$2,081/wk | Dec 28 |
 | TRS Healthcare | [Travel Certified Respiratory Therapist - General - Tulsa, OK](https://carejobs.now/jobs/trs-healthcare/travel-certified-respiratory-therapist-general-tulsa-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK | $2197.08/wk | Dec 28 |
 | Ascension | [Registered Respiratory Therapist Travel](https://carejobs.now/jobs/ascension/registered-respiratory-therapist-travel?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK | $39.18-$75.37/hr | Dec 28 |
-| AdaptHealth | [Field Respiratory Therapist](https://carejobs.now/jobs/adapthealth/field-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK |  | Dec 28 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Ardmore, OK](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-ardmore-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ardmore, OK | $1751/wk | Dec 25 |
 | Stillwater Medical | [Respiratory Therapist, CRT or RRT](https://carejobs.now/jobs/stillwater-medical/respiratory-therapist-crt-or-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Stillwater, OK |  | Dec 23 |
-| CHS (Community Health Systems) | [Respiratory Therapist - Nights - $20,000 Sign-On Bonus](https://carejobs.now/jobs/chs-community-health-systems/respiratory-therapist-nights-20-000-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Durant, OK |  | Dec 22 |
 | INTEGRIS Health | [Respiratory Therapist RRT PRN](https://carejobs.now/jobs/integris-health/respiratory-therapist-rrt-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma |  | Dec 22 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Woodward, OK](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-woodward-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Woodward, OK | $1985/wk | Dec 22 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Woodward, OK](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-woodward-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Woodward, OK | $2011.68/wk | Dec 22 |
 | Saint Francis Health System | [Respiratory Therapist](https://carejobs.now/jobs/saint-francis-health-system/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa and Muskogee, OK |  | Dec 22 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Registered Respiratory Therapist - Tulsa, OK](https://carejobs.now/jobs/epic-travel-staffing/travel-registered-respiratory-therapist-tulsa-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK | $1647-$1897/wk | Dec 21 |
 | TRS Healthcare | [Travel Certified Respiratory Therapist - Pediatric Intensive Care Unit - Tulsa, OK](https://carejobs.now/jobs/trs-healthcare/travel-certified-respiratory-therapist-pediatric-intensive-care-unit-tulsa-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK | $2467.8/wk | Dec 21 |
-| Advantis Medical | [Travel Registered Respiratory Therapist - Oklahoma City, OK](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-oklahoma-city-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK | $2,130-$2,326/wk | Dec 17 |
-| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Tulsa, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-tulsa-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK | $1,485-$1,757/wk | Dec 17 |
-| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Oklahoma City, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-oklahoma-city-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK | $2374/wk | Dec 17 |
-| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Ada, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-ada-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ada, OK | $1827/wk | Dec 17 |
-| ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Oklahoma City, OK - $2101 Est. Wkly - Oklahoma City, OK](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-oklahoma-city-ok-2101-est-wkly?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK | $2101.8/wk | Dec 17 |
-| Select Medical | [Respiratory Therapist / Nights](https://carejobs.now/jobs/select-medical/respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK |  | Dec 16 |
-| Select Medical | [Respiratory Therapist - Per Diem](https://carejobs.now/jobs/select-medical/respiratory-therapist-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa and Oklahoma City, OK |  | Dec 15 |
-| INTEGRIS Health | [Respiratory Therapist RRT WO](https://carejobs.now/jobs/integris-health/respiratory-therapist-rrt-wo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma |  | Dec 14 |
-| Saint Francis Health System | [Respiratory Therapist - PICU](https://carejobs.now/jobs/saint-francis-health-system/respiratory-therapist-picu?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK |  | Dec 11 |
-| Universal Health Services | [Respiratory Therapist - FT -Night Shift](https://carejobs.now/jobs/universal-health-services/respiratory-therapist-ft-night-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Enid, OK |  | Dec 10 |
-| Universal Health Services | [Respiratory Therapist- Respiratory Dept-PRN-Varied Shifts](https://carejobs.now/jobs/universal-health-services/respiratory-therapist-respiratory-dept-prn-varied-shifts?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Enid, OK |  | Dec 10 |
-| OSU Medical Center | [Respiratory Therapist (In House Traveler)](https://carejobs.now/jobs/osu-medical-center/respiratory-therapist-in-house-traveler?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK |  | Dec 10 |
-| ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Tulsa, OK - $1686 Est. Wkly - Tulsa, OK](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-tulsa-ok-1686-est-wkly-tulsa-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK | $1686.8/wk | Dec 10 |
-| INTEGRIS Health | [Respiratory Therapist RRT](https://carejobs.now/jobs/integris-health/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City and Ponca City, OK |  | Dec 7 |
-| Ardent Health | [Respiratory Therapist](https://carejobs.now/jobs/ardent-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Owasso and Claremore, OK |  | Dec 7 |
-| Norman Regional Health System | [Registered Respiratory Therapist (RRT) - PRN - Nights](https://carejobs.now/jobs/norman-regional-health-system/registered-respiratory-therapist-rrt-prn-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Norman, OK |  | Nov 26 |
-| Saint Francis Health System | [Respiratory Therapist I - Pediatric Pulmonology](https://carejobs.now/jobs/saint-francis-health-system/respiratory-therapist-i-pediatric-pulmonology?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK |  | Nov 25 |
-| OSU Medical Center | [Respiratory Therapist (Nights)](https://carejobs.now/jobs/osu-medical-center/respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK |  | Nov 24 |
-| Norman Regional Health System | [Respiratory Therapist (RRT) - Pulmonology Clinic - PRN](https://carejobs.now/jobs/norman-regional-health-system/respiratory-therapist-rrt-pulmonology-clinic-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Norman, OK | $25.74-$42.03/hr | Nov 24 |
-| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Broken Arrow and Owasso, OK |  | Nov 19 |
-| Ascension | [Respiratory Therapist](https://carejobs.now/jobs/ascension/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa and Sapulpa, OK | $29.09-$46.10/hr | Nov 18 |
-| SSM Health | [Respiratory Care Practitioner (CRT)](https://carejobs.now/jobs/ssm-health/respiratory-care-practitioner-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK |  | Nov 13 |
 
 ## Surgical technologists
 
-**30 open in Oklahoma. Updated Dec 30, 2026.** The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/oklahoma?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**33 open in Oklahoma. Updated Dec 31, 2026.** The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/oklahoma?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| AHS Staffing | [Surgical Technician](https://carejobs.now/jobs/ahs-staffing/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK | $13.82-$16.78/hr | Dec 30 |
+| AHS Staffing | [Surgical Technician Adult Surgery OUMC - FS](https://carejobs.now/jobs/ahs-staffing/surgical-technician-adult-surgery-oumc-fs?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK | $15/hr | Dec 30 |
+| Malone Healthcare | [Surgical Tech - Elk City, OK](https://carejobs.now/jobs/malone-healthcare/surgical-tech-elk-city-ok?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Elk City, OK | $1,563.77/week | Dec 30 |
 | Ascension | [Certified Surgical Tech](https://carejobs.now/jobs/ascension/certified-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jenks, OK | $23.84-$38.78/hr | Dec 29 |
 | Saint Francis Health System | [Scrub Technician- Endoscopy](https://carejobs.now/jobs/saint-francis-health-system/scrub-technician-endoscopy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springer and Tulsa, OK |  | Dec 29 |
 | SSM Health | [Surgical Technologist Certified](https://carejobs.now/jobs/ssm-health/surgical-technologist-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK |  | Dec 24 |
@@ -101,10 +104,11 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (85), [Surgical techn
 
 ## Sterile processing technicians
 
-**15 open in Oklahoma. Updated Dec 30, 2026.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/oklahoma?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**16 open in Oklahoma. Updated Dec 31, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/oklahoma?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| AHS Staffing | [Central Sterile Technician Certified](https://carejobs.now/jobs/ahs-staffing/central-sterile-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK | $1004.64/week | Dec 30 |
 | Ascension | [Sterile Processing Coordinator](https://carejobs.now/jobs/ascension/sterile-processing-coordinator?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jenks, OK | $21.98-$30.65/hr | Dec 29 |
 | SSM Health | [Sterile Processing Technician Certified](https://carejobs.now/jobs/ssm-health/sterile-processing-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK |  | Dec 29 |
 | Ascension | [Technician Sterile Processing](https://carejobs.now/jobs/ascension/technician-sterile-processing?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tulsa, OK | $17.71-$24.85/hr | Dec 28 |

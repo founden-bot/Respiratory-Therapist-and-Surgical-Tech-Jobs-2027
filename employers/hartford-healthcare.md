@@ -5,9 +5,9 @@ description: "Open respiratory therapist and surgical tech jobs at Hartford Heal
 
 # Hartford HealthCare: respiratory therapist and surgical tech jobs (2027)
 
-**9 open respiratory therapist and surgical tech jobs at Hartford HealthCare on this list. Updated Dec 30, 2026.** [Hartford HealthCare on CareJobs.Now](https://carejobs.now/employers/hartford-healthcare?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**9 open respiratory therapist and surgical tech jobs at Hartford HealthCare on this list. Updated Dec 31, 2026.** [Hartford HealthCare on CareJobs.Now](https://carejobs.now/employers/hartford-healthcare?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 

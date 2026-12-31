@@ -1,33 +1,37 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Alabama (2027)"
-description: "183 open respiratory therapist and surgical tech jobs in Alabama, at CHS (Community Health Systems), UAB Medicine, USA Health and others, with the pay each posting states. Updated every day."
+description: "189 open respiratory therapist and surgical tech jobs in Alabama, at CHS (Community Health Systems), UAB Medicine, Baptist Health Montgomery and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Alabama (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Birmingham](../cities/birmingham-al.md) (20), [Mobile](../cities/mobile-al.md) (14), [Montgomery](../cities/montgomery-al.md) (10), [Huntsville](../cities/huntsville-al.md) (5)
+By city: [Birmingham](../cities/birmingham-al.md) (22), [Montgomery](../cities/montgomery-al.md) (12), [Mobile](../cities/mobile-al.md) (11), [Huntsville](../cities/huntsville-al.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (113), [Surgical technologists](#surgical-technologists) (52), [Sterile processing technicians](#sterile-processing-technicians) (18)
+Jump to: [Respiratory therapists](#respiratory-therapists) (115), [Surgical technologists](#surgical-technologists) (56), [Sterile processing technicians](#sterile-processing-technicians) (18)
 
 ## Respiratory therapists
 
-**113 open in Alabama. Updated Dec 30, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/alabama?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**115 open in Alabama. Updated Dec 31, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/alabama?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Dothan, AL | $1,470-$3,357/wk | Dec 31 |
+| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gadsden, Huntsville and 1 more, AL |  | Dec 30 |
+| Gifted Healthcare | [PRN Respiratory Registered Respiratory Therapist - Birmingham, AL](https://carejobs.now/jobs/gifted-healthcare/prn-respiratory-registered-respiratory-therapist-birmingham-al?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL |  | Dec 30 |
+| Southeast Health | [Registered Respiratory Therapist](https://carejobs.now/jobs/southeast-health/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alabama |  | Dec 30 |
 | Jackson Hospital and Clinic | [Respiratory Therapist Night Shift- Internal Contract](https://carejobs.now/jobs/jackson-hospital-and-clinic/respiratory-therapist-night-shift-internal-contract?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Montgomery, AL |  | Dec 29 |
+| Atlas MedStaff | [Respiratory Therapist: Respiratory Therapist](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Dothan, AL |  | Dec 29 |
 | ScionHealth | [Respiratory Therapist Full Time/Night](https://carejobs.now/jobs/scionhealth/respiratory-therapist-full-time-night?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Selma, AL |  | Dec 29 |
 | CHS (Community Health Systems) | [Respiratory Therapist RRT PRN](https://carejobs.now/jobs/chs-community-health-systems/respiratory-therapist-rrt-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Foley, AL |  | Dec 22 |
 | CHS (Community Health Systems) | [Respiratory Therapy Tech PRN](https://carejobs.now/jobs/chs-community-health-systems/respiratory-therapy-tech-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL |  | Dec 22 |
 | CHS (Community Health Systems) | [Respiratory Therapist PRN](https://carejobs.now/jobs/chs-community-health-systems/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Dothan, AL |  | Dec 21 |
 | Ochsner Health | [Respiratory Therapist (CRT/RRT)](https://carejobs.now/jobs/ochsner-health/respiratory-therapist-crt-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Butler, AL |  | Dec 17 |
-| Southeast Health | [Registered Respiratory Therapist](https://carejobs.now/jobs/southeast-health/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alabama |  | Dec 17 |
 | Rotech Healthcare | [Respiratory Therapist (PRN)](https://carejobs.now/jobs/rotech-healthcare/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL |  | Dec 16 |
 | Select Medical | [Respiratory Therapist - Per Diem Dayshift](https://carejobs.now/jobs/select-medical/respiratory-therapist-per-diem-dayshift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL | $35-$43/hr | Dec 16 |
 | Select Medical | [Respiratory Therapist - Per Diem Nightshift](https://carejobs.now/jobs/select-medical/respiratory-therapist-per-diem-nightshift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL | $35-$43/hr | Dec 16 |
@@ -48,7 +52,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (113), [Surgical tech
 | Ventura MedStaff | [Travel Respiratory Therapist - Montgomery, AL](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-montgomery-al?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Montgomery, AL | $2041/wk | Nov 28 |
 | LifePoint Health | [Respiratory Therapist, Registered (RRT) PRN](https://carejobs.now/jobs/lifepoint-health/respiratory-therapist-registered-rrt-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Florence, AL |  | Nov 23 |
 | Infirmary Health | [Respiratory Therapist](https://carejobs.now/jobs/infirmary-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bay Minette and Mobile, AL |  | Nov 19 |
-| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gadsden, Huntsville and 1 more, AL |  | Nov 19 |
 | Tanner Health | [Registered Respiratory Therapist (RRT) - Cardiopulmonary (Nights) (PRN)](https://carejobs.now/jobs/tanner-health/registered-respiratory-therapist-rrt-cardiopulmonary-nights-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wedowee, AL |  | Nov 19 |
 | DCH Health Care Authority | [Sleep Tech II / CRT](https://carejobs.now/jobs/dch-health-care-authority/sleep-tech-ii-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tuscaloosa, AL |  | Nov 14 |
 | Baptist Health Montgomery | [Registered Respiratory Therapist](https://carejobs.now/jobs/baptist-health-montgomery/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Montgomery and Prattville, AL |  | Nov 13 |
@@ -58,28 +61,29 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (113), [Surgical tech
 | UAB Medicine | [Registered Respiratory Therapist - Regional Neonatal Intensive Care Unit - Flexi (870)](https://carejobs.now/jobs/uab-medicine/registered-respiratory-therapist-regional-neonatal-intensive-care-unit-flexi-870?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL | $27.85 - $45.25 / hour | Nov 6 |
 | DCH Health Care Authority | [Certified Respiratory Therapist](https://carejobs.now/jobs/dch-health-care-authority/certified-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tuscaloosa, AL |  | Oct 30 |
 | Elite Nursing and Rehabilitation | [Respiratory Therapist](https://carejobs.now/jobs/elite-nursing-and-rehabilitation/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL |  | Oct 29 |
-| UAB Medicine | [Certified Respiratory Therapist - Regional Neonatal Intensive Care Unit - Flexi (871)](https://carejobs.now/jobs/uab-medicine/certified-respiratory-therapist-regional-neonatal-intensive-care-unit-flexi-871?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL | $25.25 - $41.05 / Hour | Oct 27 |
-| USA Health | [Respiratory Therapist I - Prov Respiratory Therapy - Providence](https://carejobs.now/jobs/usa-health/respiratory-therapist-i-prov-respiratory-therapy-providence?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mobile, AL |  | Oct 26 |
-| USA Health | [Respiratory Therapist I - UH Freestanding ED FED - University Hospital](https://carejobs.now/jobs/usa-health/respiratory-therapist-i-uh-freestanding-ed-fed-university-hospital?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mobile, AL |  | Oct 22 |
 
 ## Surgical technologists
 
-**52 open in Alabama. Updated Dec 30, 2026.** The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/alabama?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**56 open in Alabama. Updated Dec 31, 2026.** The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/alabama?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Gifted Healthcare | [Local Ortho Certified Surgical Technologist (CST) - Birmingham, AL](https://carejobs.now/jobs/gifted-healthcare/local-ortho-certified-surgical-technologist-cst-birmingham-al?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL |  | Dec 30 |
+| Amare Medical Network | [Travel Certified Surgical Tech-OR](https://carejobs.now/jobs/amare-medical-network/travel-certified-surgical-tech-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Montgomery, AL | $46.52/hr | Dec 30 |
+| Coast Medical Service | [Allied: Surgical Tech](https://carejobs.now/jobs/coast-medical-service/allied-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL |  | Dec 30 |
 | CHS (Community Health Systems) | [Surgical Tech](https://carejobs.now/jobs/chs-community-health-systems/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Foley and Enterprise, AL |  | Dec 29 |
 | Southeast Health | [Surgical Technician (non- certified)-3](https://carejobs.now/jobs/southeast-health/surgical-technician-non-certified-3?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alabama |  | Dec 23 |
 | Advantis Medical | [Travel Surgical Tech - Birmingham, AL](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-birmingham-al?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL | $1,836-$1,999/wk | Dec 22 |
 | Baptist Health Montgomery | [OR Scrub Technician Night Shift 7on 7 off](https://carejobs.now/jobs/baptist-health-montgomery/or-scrub-technician-night-shift-7on-7-off?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Montgomery, AL |  | Dec 21 |
 | CHS (Community Health Systems) | [Surgical Scrub Tech - $7500 Sign on Bonus](https://carejobs.now/jobs/chs-community-health-systems/surgical-scrub-tech-7500-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL |  | Dec 18 |
 | CHS (Community Health Systems) | [Certified Surgical Technologist - Surgical Institute of Alabama - Sign On Bonus Available!](https://carejobs.now/jobs/chs-community-health-systems/certified-surgical-technologist-surgical-institute-of-alabama-sign-on-bonus-available?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vestavia Hills, AL |  | Dec 17 |
+| GHR Healthcare | [Travel OR Tech OR - Cullman, AL](https://carejobs.now/jobs/ghr-healthcare-llc/travel-or-tech-or-cullman-al?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cullman, AL | $1,866 - $2,074/week | Dec 17 |
 | Baptist Health Montgomery | [OR Scrub Technician MSC](https://carejobs.now/jobs/baptist-health-montgomery/or-scrub-technician-msc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alabama |  | Dec 16 |
 | East Alabama Medical Center | [Obstetrical Scrub Tech II - Labor & Delivery](https://carejobs.now/jobs/east-alabama-medical-center/obstetrical-scrub-tech-ii-labor-delivery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Opelika, AL |  | Dec 15 |
 | Jackson Hospital and Clinic | [CVOR-Surgical Tech/ORT FT](https://carejobs.now/jobs/jackson-hospital-and-clinic/cvor-surgical-tech-ort-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Montgomery, AL |  | Dec 12 |
 | DCH Health Care Authority | [Surgical Tech I](https://carejobs.now/jobs/dch-health-care-authority/surgical-tech-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tuscaloosa, AL |  | Dec 12 |
+| GLC Group (GLC On-The-Go) | [Surgical Technologist - Operating Room (OR) - Montgomery, AL](https://carejobs.now/jobs/glc-on-the-go/surgical-technologist-operating-room-or-montgomery-al?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Montgomery, AL | $1,400-$1,643/wk | Dec 10 |
 | UAB Medicine | [ST - Surgical Tech - Days](https://carejobs.now/jobs/uab-medicine/st-surgical-tech-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL |  | Dec 7 |
-| Fresenius Medical Care | [Surgical Tech Vascular Surgery Center - Mobile, AL](https://carejobs.now/jobs/fresenius-medical-care/surgical-tech-vascular-surgery-center-mobile-al?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mobile, AL |  | Dec 3 |
 | UAB Medicine | [Certified Surgical Technologist - Highlands Operating Room - Multiple Shifts](https://carejobs.now/jobs/uab-medicine/certified-surgical-technologist-highlands-operating-room-multiple-shifts?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL | $22.35 - $36.35 / hour | Dec 3 |
 | Baptist Health Montgomery | [OR Scrub Technician](https://carejobs.now/jobs/baptist-health-montgomery/or-scrub-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Montgomery, AL |  | Dec 2 |
 | UAB Medicine | [CST - Certified Surgical Tech - OR Days](https://carejobs.now/jobs/uab-medicine/cst-certified-surgical-tech-or-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hoover, AL |  | Nov 18 |
@@ -99,7 +103,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (113), [Surgical tech
 
 ## Sterile processing technicians
 
-**18 open in Alabama. Updated Dec 30, 2026.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/alabama?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**18 open in Alabama. Updated Dec 31, 2026.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/alabama?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

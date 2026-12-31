@@ -1,35 +1,46 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Mississippi (2027)"
-description: "132 open respiratory therapist and surgical tech jobs in Mississippi, at Baptist Memorial Health Care, University of Mississippi Medical Center, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
+description: "145 open respiratory therapist and surgical tech jobs in Mississippi, at Baptist Memorial Health Care, University of Mississippi Medical Center, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Mississippi (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Jackson](../cities/jackson-ms.md) (23), [Flowood](../cities/flowood-ms.md) (9), [Gulfport](../cities/gulfport-ms.md) (6), [Vicksburg](../cities/vicksburg-ms.md) (6), [Hattiesburg](../cities/hattiesburg-ms.md) (5)
+By city: [Jackson](../cities/jackson-ms.md) (27), [Flowood](../cities/flowood-ms.md) (13), [Gulfport](../cities/gulfport-ms.md) (7), [Vicksburg](../cities/vicksburg-ms.md) (7)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (83), [Surgical technologists](#surgical-technologists) (37), [Sterile processing technicians](#sterile-processing-technicians) (12)
+Jump to: [Respiratory therapists](#respiratory-therapists) (95), [Surgical technologists](#surgical-technologists) (38), [Sterile processing technicians](#sterile-processing-technicians) (12)
 
 ## Respiratory therapists
 
-**83 open in Mississippi. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.85 and $53.00, with $41.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/mississippi?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**95 open in Mississippi. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $38.42 and $63.50, with $52.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/mississippi?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Flowood and Vicksburg, MS | $1,470-$3,357/wk | Dec 31 |
+| Trustaff | [Respiratory Therapist (CRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS | $1,523-$2,930/wk | Dec 30 |
+| AHS Staffing | [CHS Travel:Registered Respiratory Therapist (RRT) DAYS](https://carejobs.now/jobs/ahs-staffing/chs-travel-registered-respiratory-therapist-rrt-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vicksburg, MS |  | Dec 30 |
+| Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vicksburg, Flowood and 1 more, MS |  | Dec 30 |
+| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gulfport, MS |  | Dec 30 |
+| Gifted Healthcare | [Travel Respiratory Registered Respiratory Therapist - Jackson, MS](https://carejobs.now/jobs/gifted-healthcare/travel-respiratory-registered-respiratory-therapist-jackson-ms?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Dec 30 |
+| Convergence Medical Staffing | [Travel Registered Respiratory Therapist - Respiratory Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-registered-respiratory-therapist-respiratory-therapy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vicksburg and Flowood, MS | $1,410-$3,090/wk | Dec 30 |
+| THP Healthcare Staffing | [Travel Respiratory Therapy - Registered Respiratory Therapist](https://carejobs.now/jobs/thp-healthcare-staffing/travel-respiratory-therapy-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Flowood, MS | $1,443-$3,651/wk | Dec 30 |
+| TGL MedStaff | [Travel Respiratory Therapist / RRT](https://carejobs.now/jobs/tgl-medstaff/travel-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Dec 30 |
+| Baptist Memorial Health Care | [Therapist-Respiratory Registered](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-respiratory-registered?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Meridian, Yazoo City and 2 more, MS |  | Dec 30 |
+| Prolink Staffing | [Allied Health - Respiratory Therapist - Gulfport, MS](https://carejobs.now/jobs/prolink-staffing/allied-health-respiratory-therapist-gulfport-ms?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gulfport, MS | $1695.96-$1928.68/wk | Dec 30 |
+| iDEAL Hire | [Respiratory Therapist - Plymouth, MS](https://carejobs.now/jobs/ideal-hire/respiratory-therapist-plymouth-ms?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Plymouth, MS | $2646/wk | Dec 29 |
 | Memorial Health System (Gulfport) | [Respiratory Therapist - Respiratory Therapy - Days - MFT - Biloxi Location](https://carejobs.now/jobs/memorial-health-system-gulfport/respiratory-therapist-respiratory-therapy-days-mft-biloxi-location?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Biloxi, MS |  | Dec 28 |
+| iDEAL Hire | [Respiratory Therapist - Boston, MS](https://carejobs.now/jobs/ideal-hire/respiratory-therapist-boston-ms?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston, MS | $2520/wk | Dec 28 |
 | North Mississippi Health Services | [Registered Respiratory Therapist](https://carejobs.now/jobs/north-mississippi-health-services/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baldwyn, MS | $24.55-$36.83/hr | Dec 28 |
-| University of Mississippi Medical Center | [Respiratory Therapist - Grenada Respiratory Therapy - Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/respiratory-therapist-grenada-respiratory-therapy-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grenada, MS |  | Dec 27 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Jackson, MS](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-jackson-ms?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS | $1,770-$1,976/wk | Dec 23 |
 | TRS Healthcare | [Travel Certified Respiratory Therapist - General - Jackson, MS](https://carejobs.now/jobs/trs-healthcare/travel-certified-respiratory-therapist-general-jackson-ms?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS | $1857.96/wk | Dec 23 |
 | Quipt Home Medical | [Respiratory Therapist](https://carejobs.now/jobs/quipt-home-medical/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Flowood, MS |  | Dec 22 |
 | CHS (Community Health Systems) | [Respiratory Therapist, Nights - $10,000 Sign-On Bonus](https://carejobs.now/jobs/chs-community-health-systems/respiratory-therapist-nights-10-000-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Flowood, MS |  | Dec 22 |
 | Memorial Health System (Gulfport) | [Respiratory Therapist - Respiratory Therapy - Days- PRN- Biloxi Location](https://carejobs.now/jobs/memorial-health-system-gulfport/respiratory-therapist-respiratory-therapy-days-prn-biloxi-location?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Biloxi, MS |  | Dec 22 |
-| Baptist Memorial Health Care | [Therapist-Respiratory Registered](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-respiratory-registered?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Yazoo City, Jackson and 1 more, MS |  | Dec 22 |
 | CHS (Community Health Systems) | [Respiratory Therapist PRN](https://carejobs.now/jobs/chs-community-health-systems/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vicksburg, MS |  | Dec 21 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Gulfport, MS](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-gulfport-ms?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gulfport, MS | $1578/wk | Dec 19 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Jackson, MS - $1546 Est. Wkly - Jackson, MS](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-jackson-ms-1546-est-wkly-jackson-ms?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS | $1546.8/wk | Dec 19 |
@@ -50,36 +61,29 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (83), [Surgical techn
 | University of Mississippi Medical Center | [Registered Respiratory Therapist - Vent Specialist - Pediatrics - Main Campus - Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/registered-respiratory-therapist-vent-specialist-pediatrics-main-campus-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Dec 15 |
 | Ochsner Health | [DME- Respiratory Therapist -(CRT/RRT)](https://carejobs.now/jobs/ochsner-health/dme-respiratory-therapist-crt-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Meridian, MS |  | Dec 14 |
 | Memorial Health System (Gulfport) | [Respiratory Therapist - Respiratory Care - Days - PT+20](https://carejobs.now/jobs/memorial-health-system-gulfport/respiratory-therapist-respiratory-care-days-pt-20?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gulfport, MS |  | Dec 10 |
-| ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Vicksburg, MS - $1546 Est. Wkly - Vicksburg, MS](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-vicksburg-ms-1546-est-wkly-vicksburg-ms?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vicksburg, MS | $1546.8/wk | Dec 10 |
-| University of Mississippi Medical Center | [Registered Respiratory Therapist-ECMO Specialist - Children's of Mississippi - Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/registered-respiratory-therapist-ecmo-specialist-children-s-of-mississippi-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Dec 10 |
-| Advantis Medical | [Travel Registered Respiratory Therapist - Vicksburg, MS](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-vicksburg-ms?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vicksburg, MS | $1575/wk | Dec 9 |
-| CHS (Community Health Systems) | [Respiratory Therapist RRT](https://carejobs.now/jobs/chs-community-health-systems/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hattiesburg, MS |  | Dec 9 |
-| TRS Healthcare | [Travel Registered Respiratory Therapist - General - Vicksburg, MS](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-vicksburg-ms?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vicksburg, MS | $1538.28/wk | Dec 9 |
-| Ventura MedStaff | [Travel Respiratory Therapist - Vicksburg, MS](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-vicksburg-ms?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vicksburg, MS | $1506/wk | Dec 9 |
-| Ochsner Health | [Respiratory Therapist (CRT/RRT)-Days-FT](https://carejobs.now/jobs/ochsner-health/respiratory-therapist-crt-rrt-days-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Morton, MS |  | Dec 7 |
-| Ochsner Health | [Respiratory Therapist (CRT/RRT)- PRN](https://carejobs.now/jobs/ochsner-health/respiratory-therapist-crt-rrt-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bay St. Louis, MS |  | Dec 7 |
-| Nexion Health | [Respiratory Therapist (PRN): Crystal Rehabilitation and Healthcare Center](https://carejobs.now/jobs/nexion-health/respiratory-therapist-prn-crystal-rehabilitation-and-healthcare-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Greenwood, MS |  | Dec 2 |
-| Forrest General Hospital | [Respiratory Therapist-RRT](https://carejobs.now/jobs/forrest-general-hospital/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hattiesburg, MS |  | Nov 30 |
-| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gulfport, MS |  | Nov 19 |
 
 ## Surgical technologists
 
-**37 open in Mississippi. Updated Dec 30, 2026.** The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/mississippi?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**38 open in Mississippi. Updated Dec 31, 2026.** The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/mississippi?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Trustaff | [OR Tech - CVOR](https://carejobs.now/jobs/trustaff/or-tech-cvor?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS | $1,736-$2,760/wk | Dec 30 |
+| Gifted Healthcare | [Travel CVOR Certified Surgical Technologist (CST) - Jackson, MS](https://carejobs.now/jobs/gifted-healthcare/travel-cvor-certified-surgical-technologist-cst-jackson-ms?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Dec 30 |
+| Concentric Healthcare Solutions | [CHS Travel:Certified Surgical Technician (CST)/ (OR) DAYS plus call](https://carejobs.now/jobs/concentric-healthcare-solutions/chs-travel-certified-surgical-technician-cst-or-days-plus-call?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vicksburg, MS |  | Dec 30 |
+| TGL MedStaff | [Travel Surg Tech-CVOR](https://carejobs.now/jobs/tgl-medstaff/travel-surg-tech-cvor?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS | $1,277-$2,320/wk | Dec 30 |
+| Baptist Memorial Health Care | [Technologist-Surgical II](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-surgical-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Albany, Starkville and 2 more, MS |  | Dec 30 |
 | CHS (Community Health Systems) | [Surgical Tech](https://carejobs.now/jobs/chs-community-health-systems/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Vicksburg and Flowood, MS |  | Dec 29 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Operating Room Open Heart - Jackson, MS](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-operating-room-open-heart-jackson-ms?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS | $2,255-$2,668/wk | Dec 29 |
 | Forrest General Hospital | [Surgical Tech](https://carejobs.now/jobs/forrest-general-hospital/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hattiesburg, MS |  | Dec 29 |
 | CHS (Community Health Systems) | [Surgical Technologist - Advanced Surgical Care](https://carejobs.now/jobs/chs-community-health-systems/surgical-technologist-advanced-surgical-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Flowood, MS |  | Dec 28 |
 | North Mississippi Health Services | [CV Surgical Technologist](https://carejobs.now/jobs/north-mississippi-health-services/cv-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tupelo, MS | $25.78 - $32.23/hour | Dec 28 |
-| University of Mississippi Medical Center | [Surgical Tech I - Children's Operating Room - Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/surgical-tech-i-children-s-operating-room-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Dec 27 |
 | University of Mississippi Medical Center | [Surgical Tech-PRN - Wiser Operating Room - Rotating Shift](https://carejobs.now/jobs/university-of-mississippi-medical-center/surgical-tech-prn-wiser-operating-room-rotating-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Dec 27 |
 | University of Mississippi Medical Center | [Wiser Operating Room - Surgical Tech I - Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/wiser-operating-room-surgical-tech-i-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Dec 27 |
 | Surgery Partners | [Surgical Tech PRN- Baptist Surgery Center](https://carejobs.now/jobs/surgery-partners/surgical-tech-prn-baptist-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Madison, MS |  | Dec 22 |
 | Baptist Memorial Health Care | [Surgical Technologist II-PRN-BMH:RANKIN](https://carejobs.now/jobs/baptist-memorial-health-care/surgical-technologist-ii-prn-bmh-rankin?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Brandon, MS |  | Dec 17 |
+| University of Mississippi Medical Center | [Surgical Tech I - Day Surgery Center Operating Room - Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/surgical-tech-i-day-surgery-center-operating-room-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Dec 15 |
 | North Mississippi Health Services | [Surgical Tech- Tupelo Urology](https://carejobs.now/jobs/north-mississippi-health-services/surgical-tech-tupelo-urology?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tupelo, MS | $22.27 - $27.84/hour | Dec 3 |
-| Baptist Memorial Health Care | [Technologist-Surgical II](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-surgical-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Starkville, Columbus and 1 more, MS |  | Nov 13 |
 | Baptist Memorial Health Care | [Technologist-Surgical II - L&D PRN](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-surgical-ii-l-d-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Starkville, MS |  | Nov 13 |
 | Singing River Health System | [Surgical Technologist / Part-Time / Operating Room](https://carejobs.now/jobs/singing-river-health-system/surgical-technologist-part-time-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ocean Springs, MS |  | Nov 11 |
 | North Mississippi Health Services | [Surgical Tech](https://carejobs.now/jobs/north-mississippi-health-services/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tupelo, MS | $24.55 - $30.69/hour | Nov 5 |
@@ -96,7 +100,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (83), [Surgical techn
 
 ## Sterile processing technicians
 
-**12 open in Mississippi. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/mississippi?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**12 open in Mississippi. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/mississippi?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -110,6 +114,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (83), [Surgical techn
 | Singing River Health System | [Sterile Processing Tech - Full Time](https://carejobs.now/jobs/singing-river-health-system/sterile-processing-tech-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pascagoula, MS |  | Oct 22 |
 | University of Mississippi Medical Center | [Sterile Processing Tech II - Sterile Processing Staff](https://carejobs.now/jobs/university-of-mississippi-medical-center/sterile-processing-tech-ii-sterile-processing-staff?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Sep 25 |
 | Healthier Mississippi People | [Sterile Processing Technician I](https://carejobs.now/jobs/healthier-mississippi-people/sterile-processing-technician-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Sep 15 |
-| University of Mississippi Medical Center | [Sterile Processing Specialist](https://carejobs.now/jobs/university-of-mississippi-medical-center/sterile-processing-specialist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Aug 27 |
+| University of Mississippi Medical Center | [Sterile Processing Specialist - Children's Sterile Processing - Main Campus - Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/sterile-processing-specialist-children-s-sterile-processing-main-campus-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Aug 27 |
 | Magnolia Regional Health Center | [Sterile Processing Technician](https://carejobs.now/jobs/magnolia-regional-health-center/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Corinth, MS |  | Feb 9, 2026 |
 

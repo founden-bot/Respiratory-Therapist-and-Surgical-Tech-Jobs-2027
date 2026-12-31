@@ -1,23 +1,23 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Delaware (2027)"
-description: "20 open respiratory therapist and surgical tech jobs in Delaware, at ChristianaCare, Nemours Children's Health, Bayhealth and others, with the pay each posting states. Updated every day."
+description: "23 open respiratory therapist and surgical tech jobs in Delaware, at ChristianaCare, Nemours Children's Health, Bayhealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Delaware (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Wilmington](../cities/wilmington-de.md) (9), [Newark](../cities/newark-de.md) (8)
+By city: [Newark](../cities/newark-de.md) (9), [Wilmington](../cities/wilmington-de.md) (9)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (12), [Surgical technologists](#surgical-technologists) (8)
+Jump to: [Respiratory therapists](#respiratory-therapists) (12), [Surgical technologists](#surgical-technologists) (11)
 
 ## Respiratory therapists
 
-**12 open in Delaware. Updated Dec 30, 2026.** The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/delaware?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**12 open in Delaware. Updated Dec 31, 2026.** The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/delaware?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -35,15 +35,16 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (12), [Surgical techn
 
 ## Surgical technologists
 
-**8 open in Delaware. Updated Dec 30, 2026.** The 7 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/delaware?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**11 open in Delaware. Updated Dec 31, 2026.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/delaware?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ChristianaCare | [Surgical Technologist II - (Vascular) - Newark - Full Time](https://carejobs.now/jobs/christianacare/surgical-technologist-ii-vascular-newark-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newark, DE | $27.86 - $41.78/hour | Dec 30 |
 | Trinity Health | [Travel Surgical Technologist, CST](https://carejobs.now/jobs/trinity-health/travel-surgical-technologist-cst?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilmington, DE | $50-$55/hr | Dec 29 |
 | ChristianaCare | [Surgical Technologist II - Newark - Full-Time](https://carejobs.now/jobs/christianacare/surgical-technologist-ii-newark-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newark, DE | $27.86 - $41.78/hour | Dec 22 |
 | Nemours Children's Health | [Surgical Technologist Lead](https://carejobs.now/jobs/nemours/surgical-technologist-lead?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilmington, DE |  | Dec 10 |
 | ChristianaCare | [Surgical Technologist II - Labor and Delivery - OB - Overnight](https://carejobs.now/jobs/christianacare/surgical-technologist-ii-labor-and-delivery-ob-overnight?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newark, DE | $27.86 - $41.78/hour | Dec 9 |
-| ChristianaCare | [Surgical Technologist I - Newark - Full-Time](https://carejobs.now/jobs/christianacare/surgical-technologist-i-newark-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newark, DE | $26.03 - $39.05/hour | Dec 7 |
 | Bayhealth | [Surgical Technologist](https://carejobs.now/jobs/bayhealth/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Dover and Milford, DE |  | Oct 20 |
 | Vision Innovation Partners | [Surgical Technician](https://carejobs.now/jobs/vision-innovation-partners/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newark, DE |  | Oct 19 |
+| AB Staffing Solutions | [Surgical Technologist - Newark, DE](https://carejobs.now/jobs/ab-staffing-solutions/surgical-technologist-newark-de?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newark, DE |  | Mar 12 |
 

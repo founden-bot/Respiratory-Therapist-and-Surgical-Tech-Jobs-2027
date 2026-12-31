@@ -5,9 +5,9 @@ description: "Open respiratory therapist and surgical tech jobs at UAB Medicine,
 
 # UAB Medicine: respiratory therapist and surgical tech jobs (2027)
 
-**8 open respiratory therapist and surgical tech jobs at UAB Medicine on this list. Updated Dec 30, 2026.** [UAB Medicine on CareJobs.Now](https://carejobs.now/employers/uab-medicine?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**7 open respiratory therapist and surgical tech jobs at UAB Medicine on this list. Updated Dec 31, 2026.** [UAB Medicine on CareJobs.Now](https://carejobs.now/employers/uab-medicine?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -20,4 +20,3 @@ description: "Open respiratory therapist and surgical tech jobs at UAB Medicine,
 | [CST - Certified Surgical Tech - OR Days](https://carejobs.now/jobs/uab-medicine/cst-certified-surgical-tech-or-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hoover, AL |  | Nov 18 |
 | [Scope Reprocessing Tech - Central Sterile Supply - Main -Multiple Shifts Available](https://carejobs.now/jobs/uab-medicine/scope-reprocessing-tech-central-sterile-supply-main-multiple-shifts-available?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL | $16.25 - $26.45 / hour | Nov 10 |
 | [Registered Respiratory Therapist - Regional Neonatal Intensive Care Unit - Flexi (870)](https://carejobs.now/jobs/uab-medicine/registered-respiratory-therapist-regional-neonatal-intensive-care-unit-flexi-870?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL | $27.85 - $45.25 / hour | Nov 6 |
-| [Certified Respiratory Therapist - Regional Neonatal Intensive Care Unit - Flexi (871)](https://carejobs.now/jobs/uab-medicine/certified-respiratory-therapist-regional-neonatal-intensive-care-unit-flexi-871?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL | $25.25 - $41.05 / Hour | Oct 27 |

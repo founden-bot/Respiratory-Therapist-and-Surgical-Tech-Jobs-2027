@@ -1,29 +1,46 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Washington, DC (2027)"
-description: "23 open respiratory therapist and surgical tech jobs in Washington, District of Columbia, with the pay each posting states. Updated every day."
+description: "40 open respiratory therapist and surgical tech jobs in Washington, District of Columbia, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Washington, DC (2027)
 
-**23 open respiratory therapist and surgical tech jobs in Washington, DC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in District of Columbia: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/district-of-columbia?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/district-of-columbia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**40 open respiratory therapist and surgical tech jobs in Washington, DC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in District of Columbia: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/district-of-columbia?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/district-of-columbia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in District of Columbia](../states/district-of-columbia.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,470-$3,357/wk | Dec 31 |
+| ADN Healthcare | [Travel Respiratory Therapist - Neonatal ICU Respiratory Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-respiratory-therapist-neonatal-icu-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,361-$3,307/wk | Dec 30 |
+| AHS Staffing | [RRT PICU Respiratory / Neuro Diagnostics](https://carejobs.now/jobs/ahs-staffing/rrt-picu-respiratory-neuro-diagnostics?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
+| AHS Staffing | [RRT-NICU Respiratory / Neuro Diagnostics](https://carejobs.now/jobs/ahs-staffing/rrt-nicu-respiratory-neuro-diagnostics?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
+| AHS Staffing | [Respiratory / Neuro Diagnostics - RRT PICU @ Childrens National Hospital](https://carejobs.now/jobs/ahs-staffing/respiratory-neuro-diagnostics-rrt-picu-childrens-national-hospital?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $22.47/hr | Dec 30 |
+| Amergis Healthcare Staffing | [Respiratory Therapist (RT)](https://carejobs.now/jobs/amergis/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
+| Health Carousel Travel Nursing | [Travel Registered Respiratory Therapist - NICU](https://carejobs.now/jobs/health-carousel/travel-registered-respiratory-therapist-nicu?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,287-$3,153/wk | Dec 30 |
+| Skyline Med Staff | [Travel Therapy - RRT](https://carejobs.now/jobs/skyline-med-staff/travel-therapy-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,648-$2,722/wk | Dec 30 |
+| Trustaff | [Respiratory Therapist (CRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,523-$2,930/wk | Dec 30 |
+| Atlas MedStaff | [Respiratory Therapist: ER](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-er?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 29 |
 | Human Touch Health Care | [Assistive Technology Professional (ATP) – DME/CRT Mobility Specialist](https://carejobs.now/jobs/human-touch-health-care/assistive-technology-professional-atp-dme-crt-mobility-specialist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $100-$275/hr | Dec 28 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Registered Respiratory Therapist - Washington, DC](https://carejobs.now/jobs/epic-travel-staffing/travel-registered-respiratory-therapist-washington-dc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,116-$3,451/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Washington, DC](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-washington-dc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,189-$2,420/wk | Dec 26 |
+| Revolution Healthcare Services | [Respiratory Therapy: Registered Respiratory Therapist - Washington, DC](https://carejobs.now/jobs/revolution-healthcare-services/respiratory-therapy-registered-respiratory-therapist-washington-dc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $18/hr | Dec 26 |
+| Health Carousel Travel Nursing | [Travel Registered Respiratory Therapist](https://carejobs.now/jobs/health-carousel/travel-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,302-$3,612/wk | Dec 23 |
 | Capitol City Rehabilitation and Nursing | [Respiratory Therapist (RT)](https://carejobs.now/jobs/capitol-city-rehabilitation-and-nursing/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $43-$47/hr | Dec 22 |
 | Children's National Hospital | [Certified Respiratory Therapist - Level I](https://carejobs.now/jobs/childrens-national-hospital/certified-respiratory-therapist-level-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $35.06 - $69.55/hour | Dec 22 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Washington, DC](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-washington-dc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,838-$3,377/wk | Dec 22 |
 | Children's National Hospital | [Respiratory Care Services - Clinical Specialist](https://carejobs.now/jobs/childrens-national-hospital/respiratory-care-services-clinical-specialist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $97,947.20 - $163,238.40/year | Dec 21 |
 | Universal Health Services | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/universal-health-services/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 12 |
 | Universal Health Services | [Respiratory Therapist (RRT) Day Shifts and Nights Shifts Available](https://carejobs.now/jobs/universal-health-services/respiratory-therapist-rrt-day-shifts-and-nights-shifts-available?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $39.96-$59.95/hr | Dec 12 |
+| GLC Group (GLC On-The-Go) | [RRT Respiratory Therapist - Neurology - Washington, DC](https://carejobs.now/jobs/glc-on-the-go/rrt-respiratory-therapist-neurology-washington-dc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 11 |
+| CrossMed | [Allied CST](https://carejobs.now/jobs/crossmed/allied-cst?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,089-$2,728/wk | Dec 10 |
+| CrossMed | [Allied Respiratory Therapist](https://carejobs.now/jobs/crossmed/allied-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,247-$3,166/wk | Dec 10 |
 | MedStar Health | [Respiratory Therapist - PRN](https://carejobs.now/jobs/medstar-health/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $36.57-$66.98/hr | Dec 10 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Washington, DC](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-washington-dc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1661/wk | Dec 4 |
 | Johns Hopkins Medicine | [Respiratory Care Practitioner PRN - Washington, DC](https://carejobs.now/jobs/johns-hopkins-medicine/respiratory-care-practitioner-prn-washington-dc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 3 |
+| Health Carousel Travel Nursing | [Travel Registered Respiratory Therapist - PICU](https://carejobs.now/jobs/health-carousel/travel-registered-respiratory-therapist-picu?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,359-$2,566/wk | Dec 2 |
 | MedStar Health | [Respiratory Therapist - Nights](https://carejobs.now/jobs/medstar-health/respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $34.16-$64.71/hr | Nov 30 |
 | MedStar Health | [Surgical Tech](https://carejobs.now/jobs/medstar-health/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $29.43-$55.36/hr | Nov 30 |
 | Johns Hopkins Medicine | [Surgical Technologist II Certified - Washington, DC](https://carejobs.now/jobs/johns-hopkins-medicine/surgical-technologist-ii-certified-washington-dc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Nov 24 |

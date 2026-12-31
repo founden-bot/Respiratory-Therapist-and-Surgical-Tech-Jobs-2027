@@ -5,9 +5,9 @@ description: "Open respiratory therapist and surgical tech jobs at Fairview Heal
 
 # Fairview Health Services: respiratory therapist and surgical tech jobs (2027)
 
-**9 open respiratory therapist and surgical tech jobs at Fairview Health Services on this list. Updated Dec 30, 2026.** [Fairview Health Services on CareJobs.Now](https://carejobs.now/employers/fairview-health-services?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**8 open respiratory therapist and surgical tech jobs at Fairview Health Services on this list. Updated Dec 31, 2026.** [Fairview Health Services on CareJobs.Now](https://carejobs.now/employers/fairview-health-services?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -21,4 +21,3 @@ description: "Open respiratory therapist and surgical tech jobs at Fairview Heal
 | [Instrument Technician - UMMC West Bank CPC](https://carejobs.now/jobs/fairview-health-services/instrument-technician-ummc-west-bank-cpc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $23.32-$30.67/hr | Dec 8 |
 | [Instrument Technician - Weekends - UMMC East Bank](https://carejobs.now/jobs/fairview-health-services/instrument-technician-weekends-ummc-east-bank?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $22.96-$32.42/hr | Dec 8 |
 | [Surgical Technologist - UMMC East Bank](https://carejobs.now/jobs/fairview-health-services/surgical-technologist-ummc-east-bank?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $37.67-$54.42/hr | Dec 8 |
-| [Surgical Technologist - Southdale Hospital](https://carejobs.now/jobs/fairview-health-services/surgical-technologist-southdale-hospital?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Edina, MN | $37.67-$54.42/hr | Oct 29 |
