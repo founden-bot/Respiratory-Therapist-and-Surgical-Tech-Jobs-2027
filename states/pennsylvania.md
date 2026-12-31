@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Philadelphia](../cities/philadelphia-pa.md) (12), [Pittsburgh](../cities/pittsburgh-pa.md) (10), [Bethlehem](../cities/bethlehem-pa.md) (9), [Allentown](../cities/allentown-pa.md) (8), [Danville](../cities/danville-pa.md) (5), [Wilkes-Barre](../cities/wilkes-barre-pa.md) (5)
+By city: [Philadelphia](../cities/philadelphia-pa.md) (12), [Pittsburgh](../cities/pittsburgh-pa.md) (10), [Bethlehem](../cities/bethlehem-pa.md) (9), [Allentown](../cities/allentown-pa.md) (8), [Danville](../cities/danville-pa.md) (5)
 
 Jump to: [Respiratory therapists](#respiratory-therapists) (269), [Surgical technologists](#surgical-technologists) (164), [Sterile processing technicians](#sterile-processing-technicians) (50)
 
@@ -64,16 +64,11 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (269), [Surgical tech
 
 ## Surgical technologists
 
-**164 open in Pennsylvania. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $27.60 and $35.13, with $29.23 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/pennsylvania?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**164 open in Pennsylvania. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $27.60 and $35.13, with $29.23 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/pennsylvania?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Geisinger | [Surgical Technologist - Day/Evening Rotating Start Times - Operating Room](https://carejobs.now/jobs/geisinger/surgical-technologist-day-evening-rotating-start-times-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilkes-Barre, PA |  | Dec 17 |
-| Geisinger | [Surgical Technologist - CST - Days/Evenings - Operating Room](https://carejobs.now/jobs/geisinger/surgical-technologist-cst-days-evenings-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilkes-Barre, PA |  | Nov 3 |
-| Geisinger | [Surgical Technologist - CST - Days/Evenings Weekender – Operating Room](https://carejobs.now/jobs/geisinger/surgical-technologist-cst-days-evenings-weekender-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Scranton, PA |  | Aug 14 |
-| Geisinger | [Surgical Technologist - CST - Part Time Days/Evenings Weekender - Operating Room](https://carejobs.now/jobs/geisinger/surgical-technologist-cst-part-time-days-evenings-weekender-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Scranton, PA |  | Aug 14 |
 | Geisinger | [Regional Surgical Technologist](https://carejobs.now/jobs/geisinger/regional-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Muncy, PA |  | Nov 23 |
-| Geisinger | [Surgical Technologist Days/Evenings - Labor & Delivery Unit](https://carejobs.now/jobs/geisinger/surgical-technologist-days-evenings-labor-delivery-unit?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilkes-Barre, PA |  | Dec 2 |
 | ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Pittsburgh, PA - $2218 Est. Wkly - Pittsburgh, PA](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-pittsburgh-pa-2218-est-wkly-pittsburgh-pa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pittsburgh, PA | $2218/wk | Dec 30 |
 | LifePoint Health | [Surgical Technician](https://carejobs.now/jobs/lifepoint-health/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Roaring Spring, PA |  | Dec 29 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Pittsburgh, PA](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-pittsburgh-pa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pittsburgh, PA | $2212/wk | Dec 29 |
@@ -98,6 +93,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (269), [Surgical tech
 | Allegheny Health Network | [Surgical Technologist II - Jefferson Hills, PA](https://carejobs.now/jobs/allegheny-health-network/surgical-technologist-ii-jefferson-hills-pa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jefferson Hills, PA |  | Dec 17 |
 | St. Luke's University Health Network | [Surgical Technician Certified, Operating Room (Full Time, Days)](https://carejobs.now/jobs/st-lukes-university-health-network/surgical-technician-certified-operating-room-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sellersville and Harleysville, PA |  | Dec 17 |
 | Temple Health | [OR Surgical Tech, Full-time 40 hours Rotating shift, Fox Chase Cancer Center](https://carejobs.now/jobs/temple-health/or-surgical-tech-full-time-40-hours-rotating-shift-fox-chase-cancer-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Philadelphia, PA |  | Dec 17 |
+| Geisinger | [Surgical Technologist - Day/Evening Rotating Start Times - Operating Room](https://carejobs.now/jobs/geisinger/surgical-technologist-day-evening-rotating-start-times-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilkes-Barre, PA |  | Dec 17 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Monroeville, PA](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-monroeville-pa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Monroeville, PA | $1948/wk | Dec 15 |
 | Tower Health | [Surgical Technologist - Per Diem](https://carejobs.now/jobs/tower-health/surgical-technologist-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pottstown, PA |  | Dec 11 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Operating Room Open Heart - Altoona, PA](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-operating-room-open-heart-altoona-pa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Altoona, PA | $2128/wk | Dec 10 |
@@ -108,6 +104,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (269), [Surgical tech
 | Guthrie | [Surgical Technologist - OR - Full Time](https://carejobs.now/jobs/guthrie/surgical-technologist-or-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sayre, PA |  | Dec 8 |
 | Penn State Health | [Surgical Technologist - Operating Room](https://carejobs.now/jobs/penn-state-health/surgical-technologist-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hershey, PA |  | Dec 7 |
 | Advantis Medical | [Travel Certified Surgical Tech - York, PA](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-york-pa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | York, PA | $1731/wk | Dec 5 |
+| Geisinger | [Surgical Technologist Days/Evenings - Labor & Delivery Unit](https://carejobs.now/jobs/geisinger/surgical-technologist-days-evenings-labor-delivery-unit?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilkes-Barre, PA |  | Dec 2 |
 | Trinity Health | [Surgical Technologist - $10,000 New Hire Bonus](https://carejobs.now/jobs/trinity-health/surgical-technologist-10-000-new-hire-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Langhorne, PA |  | Nov 25 |
 | Geisinger | [Ambulatory Surgical Technologist](https://carejobs.now/jobs/geisinger/ambulatory-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Danville, PA |  | Nov 23 |
 | Lehigh Valley Health Network | [Surgical Technician](https://carejobs.now/jobs/lehigh-valley-health-network/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Allentown, East Stroudsburg and 2 more, PA |  | Nov 19 |
