@@ -5,15 +5,15 @@ description: "14 open respiratory therapist and surgical tech jobs in Shreveport
 
 # Respiratory Therapist and Surgical Tech Jobs in Shreveport, LA (2027)
 
-**14 open respiratory therapist and surgical tech jobs in Shreveport, LA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Louisiana: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**14 open respiratory therapist and surgical tech jobs in Shreveport, LA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Louisiana: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Louisiana](../states/louisiana.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| ADN Healthcare | [Travel Respiratory Therapist - Neonatal ICU Respiratory Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-respiratory-therapist-neonatal-icu-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,361-$3,307/wk | Dec 30 |
+| ADN Healthcare | [Travel Respiratory Therapist - Neonatal ICU Respiratory Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-respiratory-therapist-neonatal-icu-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,361-$3,307/wk | Jan 1 |
 | Malone Healthcare | [Respiratory Therapist - Shreveport, LA](https://carejobs.now/jobs/malone-healthcare/respiratory-therapist-shreveport-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,448.01/week | Dec 30 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - NICU - Shreveport, LA](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-nicu-shreveport-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 29 |
 | CHRISTUS Health | [Surgical Technologist Certified - LDRPN - Shreveport, LA](https://carejobs.now/jobs/christus-health/surgical-technologist-certified-ldrpn-shreveport-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 14 |

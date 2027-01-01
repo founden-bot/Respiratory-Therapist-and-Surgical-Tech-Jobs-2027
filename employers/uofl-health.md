@@ -5,14 +5,15 @@ description: "Open respiratory therapist and surgical tech jobs at UofL Health, 
 
 # UofL Health: respiratory therapist and surgical tech jobs (2027)
 
-**8 open respiratory therapist and surgical tech jobs at UofL Health on this list. Updated Dec 31, 2026.** [UofL Health on CareJobs.Now](https://carejobs.now/employers/uofl-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**9 open respiratory therapist and surgical tech jobs at UofL Health on this list. Updated Jan 1, 2027.** [UofL Health on CareJobs.Now](https://carejobs.now/employers/uofl-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Sterile Process Tech I, Jewish Hospital, 10:30p-7a - Louisville, KY](https://carejobs.now/jobs/uofl-health/sterile-process-tech-i-jewish-hospital-10-30p-7a-louisville-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Dec 31 |
 | [Respiratory Therapist, Frazier Rehab Institute, Pulmonary Rehab, PRN - Louisville, KY](https://carejobs.now/jobs/uofl-health/respiratory-therapist-frazier-rehab-institute-pulmonary-rehab-prn-louisville-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Dec 29 |
 | [Respiratory Therapist, Jewish Hospital, 6a-6p - Louisville, KY](https://carejobs.now/jobs/uofl-health/respiratory-therapist-jewish-hospital-6a-6p-louisville-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Dec 21 |
 | [Respiratory Therapist, South Hospital, 6p-6a - Shepherdsville, KY](https://carejobs.now/jobs/uofl-health/respiratory-therapist-south-hospital-6p-6a-shepherdsville-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shepherdsville, KY |  | Dec 21 |

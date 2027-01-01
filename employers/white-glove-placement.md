@@ -5,16 +5,16 @@ description: "Open respiratory therapist and surgical tech jobs at White Glove P
 
 # White Glove Placement: respiratory therapist and surgical tech jobs (2027)
 
-**6 open respiratory therapist and surgical tech jobs at White Glove Placement on this list. Updated Dec 31, 2026.** [White Glove Placement on CareJobs.Now](https://carejobs.now/employers/white-glove-placement?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**6 open respiratory therapist and surgical tech jobs at White Glove Placement on this list. Updated Jan 1, 2027.** [White Glove Placement on CareJobs.Now](https://carejobs.now/employers/white-glove-placement?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Respiratory Therapist - Charlottesville, VA](https://carejobs.now/jobs/white-glove-placement/respiratory-therapist-charlottesville-va?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Charlottesville, VA | $2323-$2417/wk | Jan 1 |
 | [OR Tech - Weston, FL](https://carejobs.now/jobs/white-glove-placement/or-tech-weston-fl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Weston, FL | $1658-$1712/wk | Dec 31 |
-| [Respiratory Therapist - Cleveland, OH](https://carejobs.now/jobs/white-glove-placement/respiratory-therapist-cleveland-oh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cleveland, OH | $2117-$2195/wk | Dec 30 |
 | [OR Tech - Littleton, NH](https://carejobs.now/jobs/white-glove-placement/or-tech-littleton-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Littleton, NH | $2246-$2340/wk | Dec 26 |
 | [OR Tech - Morristown, VT](https://carejobs.now/jobs/white-glove-placement/or-tech-morristown-vt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Morristown, VT | $2054-$2125/wk | Dec 26 |
 | [Respiratory Therapist - Bridgeport, CT](https://carejobs.now/jobs/white-glove-placement/respiratory-therapist-bridgeport-ct?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bridgeport, CT | $2373-$2475/wk | Dec 26 |

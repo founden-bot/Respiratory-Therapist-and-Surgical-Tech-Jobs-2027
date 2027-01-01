@@ -5,16 +5,15 @@ description: "Open respiratory therapist and surgical tech jobs at Banner Health
 
 # Banner Health: respiratory therapist and surgical tech jobs (2027)
 
-**12 open respiratory therapist and surgical tech jobs at Banner Health on this list. Updated Dec 31, 2026.** [Banner Health on CareJobs.Now](https://carejobs.now/employers/banner-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**12 open respiratory therapist and surgical tech jobs at Banner Health on this list. Updated Jan 1, 2027.** [Banner Health on CareJobs.Now](https://carejobs.now/employers/banner-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Registered Respiratory Therapist](https://carejobs.now/jobs/banner-health/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, Mesa and 2 more, AZ |  | Dec 30 |
-| [Sterile Processing Technician III PHX Trauma](https://carejobs.now/jobs/banner-health/sterile-processing-technician-iii-phx-trauma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ |  | Dec 28 |
 | [Surgical Technologist CVOR Cardiovascular Operating Room](https://carejobs.now/jobs/banner-health/surgical-technologist-cvor-cardiovascular-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ |  | Dec 28 |
 | [Senior Intraop Surgical Technologist Neuro](https://carejobs.now/jobs/banner-health/senior-intraop-surgical-technologist-neuro?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ |  | Dec 23 |
 | [Sterile Processing Technician](https://carejobs.now/jobs/banner-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gilbert, AZ |  | Dec 21 |
@@ -25,3 +24,4 @@ description: "Open respiratory therapist and surgical tech jobs at Banner Health
 | [Respiratory Therapist RRT Nights](https://carejobs.now/jobs/banner-health/respiratory-therapist-rrt-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fallon, NV |  | Nov 23 |
 | [Registered Respiratory Therapist RRT](https://carejobs.now/jobs/banner-health/registered-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Worland and Wheatland, WY |  | Nov 3 |
 | [Registered Respiratory Therapist Part-Time](https://carejobs.now/jobs/banner-health/registered-respiratory-therapist-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fallon, NV |  | Oct 26 |
+| [Sterile Processing Technician II NS](https://carejobs.now/jobs/banner-health/sterile-processing-technician-ii-ns?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sun City West, AZ |  | Oct 23 |

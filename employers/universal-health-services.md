@@ -5,16 +5,16 @@ description: "Open respiratory therapist and surgical tech jobs at Universal Hea
 
 # Universal Health Services: respiratory therapist and surgical tech jobs (2027)
 
-**16 open respiratory therapist and surgical tech jobs at Universal Health Services on this list. Updated Dec 31, 2026.** [Universal Health Services on CareJobs.Now](https://carejobs.now/employers/universal-health-services?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**16 open respiratory therapist and surgical tech jobs at Universal Health Services on this list. Updated Jan 1, 2027.** [Universal Health Services on CareJobs.Now](https://carejobs.now/employers/universal-health-services?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Sterile Processing Technician (Certified)](https://carejobs.now/jobs/universal-health-services/sterile-processing-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Washington, DC | $19-$31.31/hr | Dec 15 |
 | [OR/Surgical Tech (Certified) (Per Diem)](https://carejobs.now/jobs/universal-health-services/or-surgical-tech-certified-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Las Vegas, NV | $30.75-$40.75/hr | Dec 17 |
-| [Sterile Processing Technician (Certified)](https://carejobs.now/jobs/universal-health-services/sterile-processing-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Las Vegas, NV | $19-$31.31/hr | Dec 15 |
 | [Sterile Processing Technician Non-Certified (Full Time Varied)](https://carejobs.now/jobs/universal-health-services/sterile-processing-technician-non-certified-full-time-varied?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Las Vegas, NV | $19-$25.17/hr | Dec 14 |
 | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/universal-health-services/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Washington, DC |  | Dec 12 |
 | [Respiratory Therapist (RRT) Day Shifts and Nights Shifts Available](https://carejobs.now/jobs/universal-health-services/respiratory-therapist-rrt-day-shifts-and-nights-shifts-available?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Washington, DC | $39.96-$59.95/hr | Dec 12 |

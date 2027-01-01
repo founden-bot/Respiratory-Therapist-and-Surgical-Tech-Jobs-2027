@@ -5,15 +5,17 @@ description: "Open respiratory therapist and surgical tech jobs at Surgery Partn
 
 # Surgery Partners: respiratory therapist and surgical tech jobs (2027)
 
-**23 open respiratory therapist and surgical tech jobs at Surgery Partners on this list. Updated Dec 31, 2026.** [Surgery Partners on CareJobs.Now](https://carejobs.now/employers/surgery-partners?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**25 open respiratory therapist and surgical tech jobs at Surgery Partners on this list. Updated Jan 1, 2027.** [Surgery Partners on CareJobs.Now](https://carejobs.now/employers/surgery-partners?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Certified Surgical Tech- Bahamas Surgery Center](https://carejobs.now/jobs/surgery-partners/certified-surgical-tech-bahamas-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bakersfield, CA |  | Dec 29 |
+| [Certified Surgical Tech - Part Time - Avenues Surgery Center](https://carejobs.now/jobs/surgery-partners/certified-surgical-tech-part-time-avenues-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Salt Lake City, UT |  | Dec 31 |
+| [Surgical Tech - Per Diem - SSC Bvrly Hills Brighton](https://carejobs.now/jobs/surgery-partners/surgical-tech-per-diem-ssc-bvrly-hills-brighton?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Beverly Hills, CA |  | Dec 31 |
+| [Surgical Technician- FT- Overland Park KS ASC](https://carejobs.now/jobs/surgery-partners/surgical-technician-ft-overland-park-ks-asc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Overland Park, KS |  | Dec 31 |
 | [Sterile Processing Tech - PRN](https://carejobs.now/jobs/surgery-partners/sterile-processing-tech-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Durham, NC |  | Dec 29 |
 | [Surgical Tech PT - Warrensburg](https://carejobs.now/jobs/surgery-partners/surgical-tech-pt-warrensburg?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Warrensburg, MO |  | Dec 29 |
 | [Surgical Technologist - Full Time - $7500 Sign on Bonus!](https://carejobs.now/jobs/surgery-partners/surgical-technologist-full-time-7500-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Durham, NC |  | Dec 29 |
@@ -29,10 +31,10 @@ description: "Open respiratory therapist and surgical tech jobs at Surgery Partn
 | [Certified Scrub Technician - Layton Surgery Center](https://carejobs.now/jobs/surgery-partners/certified-scrub-technician-layton-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Layton, UT |  | Dec 18 |
 | [Certified Surgical Tech PRN](https://carejobs.now/jobs/surgery-partners/certified-surgical-tech-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | West Chester, PA |  | Dec 18 |
 | [Certified Surgical Tech PRN- West Chester ASC](https://carejobs.now/jobs/surgery-partners/certified-surgical-tech-prn-west-chester-asc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | West Chester, PA |  | Dec 18 |
-| [Certified Surgical Tech](https://carejobs.now/jobs/surgery-partners/certified-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sandy, UT |  | Dec 16 |
 | [Sterile Processing Tech - Alta View Surgery Center](https://carejobs.now/jobs/surgery-partners/sterile-processing-tech-alta-view-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sandy, UT |  | Dec 16 |
 | [Certified Sterile Processing Tech - Valley ASC St Charles](https://carejobs.now/jobs/surgery-partners/certified-sterile-processing-tech-valley-asc-st-charles?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Charles, IL |  | Dec 15 |
 | [Sterile Processing Tech](https://carejobs.now/jobs/surgery-partners/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Doral, FL |  | Dec 9 |
 | [Certified Scrub Technician FT](https://carejobs.now/jobs/surgery-partners/certified-scrub-technician-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Franklin, TN |  | Dec 1 |
+| [Sterile Processing Tech (Full-Time)](https://carejobs.now/jobs/surgery-partners/sterile-processing-tech-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Addison, TX |  | Dec 1 |
 | [Sterile Processing Tech - Full Time - Weekend Shifts Optional!](https://carejobs.now/jobs/surgery-partners/sterile-processing-tech-full-time-weekend-shifts-optional?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Durham, NC |  | Nov 30 |
 | [Central Processing Technician](https://carejobs.now/jobs/surgery-partners/central-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. George, UT |  | Nov 16 |

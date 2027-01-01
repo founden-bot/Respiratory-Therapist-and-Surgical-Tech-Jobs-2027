@@ -1,37 +1,39 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Minnesota (2027)"
-description: "159 open respiratory therapist and surgical tech jobs in Minnesota, at Mayo Clinic, Fairview Health Services, CentraCare and others, with the pay each posting states. Updated every day."
+description: "164 open respiratory therapist and surgical tech jobs in Minnesota, at Mayo Clinic, Fairview Health Services, CentraCare and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Minnesota (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Minneapolis](../cities/minneapolis-mn.md) (28), [Duluth](../cities/duluth-mn.md) (10), [St. Paul](../cities/st-paul-mn.md) (10), [Bemidji](../cities/bemidji-mn.md) (8), [Maple Grove](../cities/maple-grove-mn.md) (6), [St. Cloud](../cities/st-cloud-mn.md) (6), [Rochester](../cities/rochester-mn.md) (5)
+By city: [Minneapolis](../cities/minneapolis-mn.md) (26), [St. Paul](../cities/st-paul-mn.md) (12), [Duluth](../cities/duluth-mn.md) (10), [Bemidji](../cities/bemidji-mn.md) (8), [Maple Grove](../cities/maple-grove-mn.md) (6), [St. Cloud](../cities/st-cloud-mn.md) (6), [Rochester](../cities/rochester-mn.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (64), [Surgical technologists](#surgical-technologists) (62), [Sterile processing technicians](#sterile-processing-technicians) (33)
+Jump to: [Respiratory therapists](#respiratory-therapists) (67), [Surgical technologists](#surgical-technologists) (64), [Sterile processing technicians](#sterile-processing-technicians) (33)
 
 ## Respiratory therapists
 
-**64 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $46.69 and $53.35, with $49.04 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/minnesota?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**67 open in Minnesota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $45.92 and $53.35, with $49.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/minnesota?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Maple Grove and Minneapolis, MN | $1,470-$3,357/wk | Dec 31 |
-| Trustaff | [Respiratory Therapist (CRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $1,523-$2,930/wk | Dec 30 |
-| AHS Staffing | [Registered Respiratory Therapist - General](https://carejobs.now/jobs/ahs-staffing/registered-respiratory-therapist-general?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Maple Grove and Minneapolis, MN |  | Dec 30 |
-| Voca Healthcare | [Travel Respiratory Therapist](https://carejobs.now/jobs/voca-healthcare/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bemidji, MN | $43.48-$81.28/hr | Dec 30 |
-| Talent4Health | [Travel Respiratory Therapist (RRT)](https://carejobs.now/jobs/talent4health/travel-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Osseo, MN | $2,021-$2,530/wk | Dec 30 |
-| Concentric Healthcare Solutions | [Respiratory Therapist](https://carejobs.now/jobs/concentric-healthcare-solutions/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Maple Grove, MN |  | Dec 30 |
-| Converdia Health Staffing | [Travel Respiratory Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bemidji, MN | $1,298-$3,732/wk | Dec 30 |
+| AHS Staffing | [Registered Respiratory Therapist - General](https://carejobs.now/jobs/ahs-staffing/registered-respiratory-therapist-general?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Maple Grove and Minneapolis, MN |  | Jan 1 |
+| AHS Staffing | [Respiratory / Neuro Diagnostics - RRT @ Abbott Northwestern Hospital](https://carejobs.now/jobs/ahs-staffing/respiratory-neuro-diagnostics-rrt-abbott-northwestern-hospital?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $21.49/hr | Jan 1 |
+| Voca Healthcare | [Travel Respiratory Therapist](https://carejobs.now/jobs/voca-healthcare/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bemidji, MN | $43.48-$81.28/hr | Jan 1 |
+| Talent4Health | [Travel Respiratory Therapist (RRT)](https://carejobs.now/jobs/talent4health/travel-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Osseo, MN | $2,021-$2,550/wk | Jan 1 |
+| Converdia Health Staffing | [Travel Respiratory Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bemidji, MN | $1,298-$3,732/wk | Jan 1 |
+| Concentric Healthcare Solutions | [Respiratory Therapist](https://carejobs.now/jobs/concentric-healthcare-solutions/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Maple Grove, MN |  | Jan 1 |
+| Convergence Medical Staffing | [Travel Registered Respiratory Therapist - Respiratory Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-registered-respiratory-therapist-respiratory-therapy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $1,410-$3,090/wk | Jan 1 |
+| Trustaff | [Respiratory Therapist (CRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $1,470-$2,930/wk | Jan 1 |
+| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis and Maple Grove, MN | $1,470-$3,617/wk | Jan 1 |
 | Malone Healthcare | [Respiratory Therapist - Minneapolis, MN](https://carejobs.now/jobs/malone-healthcare/respiratory-therapist-minneapolis-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $2,419.91/week | Dec 30 |
+| Atlas MedStaff | [Respiratory Therapist: Respiratory Therapist](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bemidji, MN |  | Dec 30 |
+| Atlas MedStaff | [Respiratory Therapist: ICU/CCU/Critical Care](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-icu-ccu-critical-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN |  | Dec 30 |
 | Children's Minnesota | [Respiratory Therapist](https://carejobs.now/jobs/childrens-minnesota/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Paul, MN | $44-$56.62/hr | Dec 29 |
-| Atlas MedStaff | [Respiratory Therapist: ICU/CCU/Critical Care](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-icu-ccu-critical-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN |  | Dec 29 |
-| Atlas MedStaff | [Respiratory Therapist: Respiratory Therapist](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bemidji, MN |  | Dec 29 |
 | Mayo Clinic | [Respiratory Therapist](https://carejobs.now/jobs/mayo-clinic/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mankato, Red Wing and 2 more, MN | $32.43-$58.09/hr | Dec 23 |
 | Mayo Clinic | [Respiratory Therapist - Nights](https://carejobs.now/jobs/mayo-clinic/respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Prague, MN | $37.63-$56.4/hr | Dec 23 |
 | Mayo Clinic | [Respiratory Therapist - Day/Night shifts](https://carejobs.now/jobs/mayo-clinic/respiratory-therapist-day-night-shifts?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Prague, MN | $37.63-$56.4/hr | Dec 22 |
@@ -59,43 +61,43 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (64), [Surgical techn
 | Sanford Health | [Respiratory Therapist - Straight Nights](https://carejobs.now/jobs/sanford-health/respiratory-therapist-straight-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bemidji, MN |  | Nov 12 |
 | Regency Home HealthCare | [Respiratory Therapist](https://carejobs.now/jobs/regency-home-healthcare/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Austin, MN |  | Nov 11 |
 | Regency Home HealthCare | [RT (Respiratory Therapist)](https://carejobs.now/jobs/regency-home-healthcare/rt-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Paul, MN |  | Nov 11 |
-| Children's Minnesota | [Respiratory Therapist - NICU](https://carejobs.now/jobs/childrens-minnesota/respiratory-therapist-nicu?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $44-$54.62/hr | Nov 11 |
-| Allina Health | [Respiratory Therapist ECMO Specialist](https://carejobs.now/jobs/allina-health/respiratory-therapist-ecmo-specialist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $41.28 to $57.11 per hour | Nov 5 |
 
 ## Surgical technologists
 
-**62 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $35.73 and $44.04, with $39.66 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/minnesota?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**64 open in Minnesota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $35.89 and $44.04, with $39.76 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/minnesota?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Trustaff | [Surgical Tech](https://carejobs.now/jobs/trustaff/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Paul and Minneapolis, MN | $1,164-$2,516/wk | Dec 31 |
+| Talent4Health | [Travel Surgical Technologist](https://carejobs.now/jobs/talent4health/travel-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Duluth, MN | $1,532-$2,750/wk | Jan 1 |
+| Convergence Medical Staffing | [Travel Certified Surgical Tech - Operating Room](https://carejobs.now/jobs/convergence-medical-staffing/travel-certified-surgical-tech-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Paul, MN | $1,407-$2,487/wk | Jan 1 |
+| Trustaff | [Surgical Tech](https://carejobs.now/jobs/trustaff/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis and St. Paul, MN | $1,164-$2,516/wk | Dec 31 |
+| Atlas MedStaff | [OR Tech: OR Tech](https://carejobs.now/jobs/atlas-medstaff/or-tech-or-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Paul and Duluth, MN |  | Dec 31 |
 | Mayo Clinic | [Surgical Technologist](https://carejobs.now/jobs/mayo-clinic/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rochester, MN | $32.53-$46.78/hr | Dec 30 |
-| Talent4Health | [Travel Surgical Technologist](https://carejobs.now/jobs/talent4health/travel-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Duluth, MN | $1,532-$2,750/wk | Dec 30 |
 | Concentric Healthcare Solutions | [Per Diem - CST - OR (Nights) Robbinsdale, MN](https://carejobs.now/jobs/concentric-healthcare-solutions/per-diem-cst-or-nights-robbinsdale-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Robbinsdale, MN |  | Dec 30 |
-| Convergence Medical Staffing | [Travel Certified Surgical Tech - Operating Room](https://carejobs.now/jobs/convergence-medical-staffing/travel-certified-surgical-tech-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Paul, MN | $1,407-$2,487/wk | Dec 30 |
 | Favorite Staffing | [Certified Surgical Tech - Saint Paul, MN](https://carejobs.now/jobs/favorite-staffing/certified-surgical-tech-saint-paul-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Paul, MN | $1626-$1974/wk | Dec 30 |
 | HealthPartners | [Certified Surgical Technologist (CST), Ambulatory Surgery Center](https://carejobs.now/jobs/healthpartners/certified-surgical-technologist-cst-ambulatory-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Maple Grove, MN | $37.43-$50.65/hr | Dec 29 |
 | Malone Healthcare | [Surgical Tech - Buffalo, MN](https://carejobs.now/jobs/malone-healthcare/surgical-tech-buffalo-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Buffalo, MN | $1,882.88/week | Dec 29 |
 | Malone Healthcare | [Surgical Tech - Duluth, MN](https://carejobs.now/jobs/malone-healthcare/surgical-tech-duluth-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Duluth, MN | $2,131.74/week | Dec 29 |
 | Malone Healthcare | [Surgical Tech - Minneapolis, MN](https://carejobs.now/jobs/malone-healthcare/surgical-tech-minneapolis-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $1,225.98/week | Dec 29 |
-| Atlas MedStaff | [OR Tech: OR Tech](https://carejobs.now/jobs/atlas-medstaff/or-tech-or-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Paul and Duluth, MN |  | Dec 29 |
 | Sanford Health | [Surgical Technologist - Detroit Lakes Same Day Surgery Center](https://carejobs.now/jobs/sanford-health/surgical-technologist-detroit-lakes-same-day-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Detroit Lakes, MN | $24/hour | Dec 29 |
 | Advantis Medical | [Travel Surgical Tech - Plymouth, MN](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-plymouth-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Plymouth, MN | $1,185-$1,324/wk | Dec 28 |
 | Advantis Medical | [Travel Certified Surgical Tech - St. Paul, MN](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-st-paul-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Paul, MN | $1976/wk | Dec 28 |
 | TRS Healthcare | [Travel Certified Surgical Tech - OR - Operating Room - Saint Paul, MN](https://carejobs.now/jobs/trs-healthcare/travel-certified-surgical-tech-or-operating-room-saint-paul-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Paul, MN | $1871.28/wk | Dec 28 |
+| VieMed Healthcare Staffing | [Certified OR Tech - Surgical Tech (CST) Surgical Services - Saint Paul, MN](https://carejobs.now/jobs/viemed-healthcare-staffing/certified-or-tech-surgical-tech-cst-surgical-services-saint-paul-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Paul, MN | $52.61 per hour | Dec 28 |
 | Children's Minnesota | [Surgical Technologist](https://carejobs.now/jobs/childrens-minnesota/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $32.93-$47.64/hr | Dec 24 |
+| Allina Health | [Surgical Technologist](https://carejobs.now/jobs/allina-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Paul, Minneapolis and 1 more, MN | $32.92-$50.03/hr | Dec 24 |
 | Anders Group | [Travel Surgical Tech](https://carejobs.now/jobs/anders-group/travel-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Duluth, MN |  | Dec 23 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Duluth, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-duluth-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Duluth, MN | $2213/wk | Dec 23 |
 | Avera Health | [Surgical Technician (Certified)](https://carejobs.now/jobs/avera-health/surgical-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pipestone, MN | $25.50-$39.76/hr | Dec 23 |
 | CentraCare | [Acute Surgical Technologist / Surgery / Baylor](https://carejobs.now/jobs/centracare/acute-surgical-technologist-surgery-baylor?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Cloud, MN | $31.26-$46.9/hr | Dec 22 |
 | Advantis Medical | [Travel Certified Surgical Tech - Plymouth, MN](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-plymouth-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Plymouth, MN | $2206/wk | Dec 21 |
+| GLC Group (GLC On-The-Go) | [Certified OR Tech - Surgical Tech (CST) - Operating Room (OR) - Minneapolis, MN](https://carejobs.now/jobs/glc-on-the-go/certified-or-tech-surgical-tech-cst-operating-room-or-minneapolis-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $2,086 - $2,196/week | Dec 21 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Tech - Rochester, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-tech-rochester-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rochester, MN | $1,311-$1,317/wk | Dec 21 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Surgical Technician/Operating Rm Tech - Detroit Lake, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-surgical-technician-operating-rm-tech-detroit-lake-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Detroit Lake, MN | $2167/wk | Dec 21 |
 | Essentia Health | [Surgical Tech - Full Time - Day Shift - Duluth, MN](https://carejobs.now/jobs/essentia-health/surgical-tech-full-time-day-shift-duluth-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Duluth, MN |  | Dec 17 |
 | Mayo Clinic | [Surgical Technologist - Operating Room - CST](https://carejobs.now/jobs/mayo-clinic/surgical-technologist-operating-room-cst?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Red Wing, MN | $32.43-$48.66/hr | Dec 16 |
 | Mayo Clinic | [Surgical Technologist - Internal Travel Team - CST](https://carejobs.now/jobs/mayo-clinic/surgical-technologist-internal-travel-team-cst?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mankato, MN | $16.03 per hour | Dec 16 |
 | Hennepin Healthcare | [Surgical Technologist, Casual](https://carejobs.now/jobs/hennepin-healthcare/surgical-technologist-casual?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $35.4-$44.34/hr | Dec 15 |
-| Allina Health | [Surgical Technologist](https://carejobs.now/jobs/allina-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, Cambridge and 1 more, MN | $32.92-$48.96/hr | Dec 15 |
 | Aspirus Health | [Surgery Technologist - Operating Rooms](https://carejobs.now/jobs/aspirus/surgery-technologist-operating-rooms?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Duluth, MN | $28.82 - $41.81 Hourly | Dec 15 |
 | CentraCare | [Surgical Technologist / Sauk Centre](https://carejobs.now/jobs/centracare/surgical-technologist-sauk-centre?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sauk Centre, MN | $31.26-$46.9/hr | Dec 14 |
 | Fairview Health Services | [Surgical Technician-Casual](https://carejobs.now/jobs/fairview-health-services/surgical-technician-casual?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grand Rapids, MN | $31.52-$39.93/hr | Dec 14 |
@@ -106,12 +108,10 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (64), [Surgical techn
 | CentraCare | [Surgical Technologist / Plaza Surgery Center](https://carejobs.now/jobs/centracare/surgical-technologist-plaza-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Cloud, MN | $30.07-$45.1/hr | Dec 9 |
 | Fairview Health Services | [Surgical Technologist - UMMC East Bank](https://carejobs.now/jobs/fairview-health-services/surgical-technologist-ummc-east-bank?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $37.67-$54.42/hr | Dec 8 |
 | HealthPartners | [Certified Surgical Technologist](https://carejobs.now/jobs/healthpartners/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Paul, MN | $37.43-$50.65/hr | Nov 24 |
-| Forefront Dermatology | [Part-Time Scrub Technician](https://carejobs.now/jobs/forefront-dermatology/part-time-scrub-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $35 to $42 per hour | Nov 12 |
-| Allina Health | [Surgical Technologist Senior Cardiovascular](https://carejobs.now/jobs/allina-health/surgical-technologist-senior-cardiovascular?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $37.90 to $50.42 per hour | Nov 10 |
 
 ## Sterile processing technicians
 
-**33 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $22.90 and $27.17, with $25.37 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/minnesota?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**33 open in Minnesota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.90 and $27.17, with $25.37 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/minnesota?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -126,7 +126,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (64), [Surgical techn
 | Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Rochester, MN](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-rochester-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rochester, MN | $1,309-$1,672/wk | Dec 11 |
 | CrossMed | [Allied Sterile Processing Tech](https://carejobs.now/jobs/crossmed/allied-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis and St. Cloud, MN | $890-$1,711/wk | Dec 10 |
 | Essentia Health | [Sterile Processing Technician - Part Time Flex - Day Shift - Detroit Lakes, MN](https://carejobs.now/jobs/essentia-health/sterile-processing-technician-part-time-flex-day-shift-detroit-lakes-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Detroit Lakes, MN | $18.16 - $27.24/hour | Dec 9 |
-| Allina Health | [Sterile Processing Technician](https://carejobs.now/jobs/allina-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Buffalo and Minneapolis, MN | $22.97-$30.32/hr | Dec 9 |
+| Allina Health | [Sterile Processing Technician](https://carejobs.now/jobs/allina-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Buffalo, MN | $22.97 to $29.41 per hour | Dec 9 |
 | Mayo Clinic | [Sterile Processing Technician (Paid Training Provided)](https://carejobs.now/jobs/mayo-clinic/sterile-processing-technician-paid-training-provided?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rochester, MN | $21.96-$29.02/hr | Dec 8 |
 | Fairview Health Services | [Instrument Technician - Weekends - UMMC East Bank](https://carejobs.now/jobs/fairview-health-services/instrument-technician-weekends-ummc-east-bank?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $22.96-$32.42/hr | Dec 8 |
 | Fairview Health Services | [Instrument Technician - UMMC West Bank CPC](https://carejobs.now/jobs/fairview-health-services/instrument-technician-ummc-west-bank-cpc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Minneapolis, MN | $23.32-$30.67/hr | Dec 8 |

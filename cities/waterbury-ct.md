@@ -1,13 +1,13 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Waterbury, CT (2027)"
-description: "6 open respiratory therapist and surgical tech jobs in Waterbury, Connecticut, with the pay each posting states. Updated every day."
+description: "5 open respiratory therapist and surgical tech jobs in Waterbury, Connecticut, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Waterbury, CT (2027)
 
-**6 open respiratory therapist and surgical tech jobs in Waterbury, CT, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Connecticut: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/connecticut?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/connecticut?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/connecticut?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**5 open respiratory therapist and surgical tech jobs in Waterbury, CT, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Connecticut: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/connecticut?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/connecticut?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/connecticut?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Connecticut](../states/connecticut.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -17,5 +17,4 @@ description: "6 open respiratory therapist and surgical tech jobs in Waterbury, 
 | Trinity Health | [Travel Respiratory Therapist, RT](https://carejobs.now/jobs/trinity-health/travel-respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
 | Trinity Health | [Respiratory Therapist RRT / CRT FT](https://carejobs.now/jobs/trinity-health/respiratory-therapist-rrt-crt-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $31.80-46.00 per hour | Dec 28 |
 | Advantis Medical | [Travel Certified Surgical Tech - Waterbury, CT](https://carejobs.now/jobs/advantis-medical/travel-certified-surgical-tech-waterbury-ct?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2051/wk | Dec 17 |
-| Trinity Health | [Central Sterile Supply Tech](https://carejobs.now/jobs/trinity-health/central-sterile-supply-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $18.05-$25.60 per hour | Dec 13 |
 | Trinity Health | [Surgical Technologist](https://carejobs.now/jobs/trinity-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 11 |

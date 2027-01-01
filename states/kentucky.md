@@ -7,28 +7,31 @@ description: "219 open respiratory therapist and surgical tech jobs in Kentucky,
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Louisville](../cities/louisville-ky.md) (29), [Lexington](../cities/lexington-ky.md) (15), [Somerset](../cities/somerset-ky.md) (13), [Prestonsburg](../cities/prestonsburg-ky.md) (11), [Fort Thomas](../cities/fort-thomas-ky.md) (9), [Paducah](../cities/paducah-ky.md) (8)
+By city: [Louisville](../cities/louisville-ky.md) (30), [Lexington](../cities/lexington-ky.md) (15), [Somerset](../cities/somerset-ky.md) (14), [Prestonsburg](../cities/prestonsburg-ky.md) (11), [Fort Thomas](../cities/fort-thomas-ky.md) (9), [Paducah](../cities/paducah-ky.md) (8), [Edgewood](../cities/edgewood-ky.md) (5)
 
 Jump to: [Respiratory therapists](#respiratory-therapists) (110), [Surgical technologists](#surgical-technologists) (82), [Sterile processing technicians](#sterile-processing-technicians) (27)
 
 ## Respiratory therapists
 
-**110 open in Kentucky. Updated Dec 31, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/kentucky?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**110 open in Kentucky. Updated Jan 1, 2027.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/kentucky?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Thomas, KY | $1,470-$3,357/wk | Dec 31 |
-| Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Somerset, Fort Thomas and 1 more, KY |  | Dec 30 |
-| Amergis Healthcare Staffing | [Respiratory Therapist (RT)](https://carejobs.now/jobs/amergis/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Dec 30 |
+| Amergis Healthcare Staffing | [Respiratory Therapist (RT)](https://carejobs.now/jobs/amergis/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Jan 1 |
+| Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Somerset, Fort Thomas and 1 more, KY |  | Jan 1 |
+| Converdia Health Staffing | [Travel Respiratory Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Somerset, KY | $1,298-$3,732/wk | Jan 1 |
+| THP Healthcare Staffing | [Travel Respiratory Therapy - Registered Respiratory Therapist](https://carejobs.now/jobs/thp-healthcare-staffing/travel-respiratory-therapy-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Somerset, KY | $1,443-$3,651/wk | Jan 1 |
+| TGL MedStaff | [Travel Respiratory Therapist / RRT](https://carejobs.now/jobs/tgl-medstaff/travel-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Somerset, KY |  | Jan 1 |
+| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Thomas, KY | $1,470-$3,617/wk | Jan 1 |
+| Anders Group | [Travel Respiratory Therapist](https://carejobs.now/jobs/anders-group/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Somerset, KY |  | Jan 1 |
+| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Edgewood, KY |  | Dec 31 |
+| St. Elizabeth Healthcare | [Asst Respiratory Care](https://carejobs.now/jobs/st-elizabeth-healthcare/asst-respiratory-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Edgewood, KY |  | Dec 31 |
+| St. Elizabeth Healthcare | [Reg Respiratory Therapist I](https://carejobs.now/jobs/st-elizabeth-healthcare/reg-respiratory-therapist-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Thomas and Williamstown, KY |  | Dec 31 |
 | Gifted Healthcare | [PRN Respiratory Registered Respiratory Therapist - Fort Thomas, KY](https://carejobs.now/jobs/gifted-healthcare/prn-respiratory-registered-respiratory-therapist-fort-thomas-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Thomas, KY |  | Dec 30 |
-| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Edgewood, KY |  | Dec 30 |
-| THP Healthcare Staffing | [Travel Respiratory Therapy - Registered Respiratory Therapist](https://carejobs.now/jobs/thp-healthcare-staffing/travel-respiratory-therapy-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Somerset, KY | $1,443-$3,651/wk | Dec 30 |
-| TGL MedStaff | [Travel Respiratory Therapist / RRT](https://carejobs.now/jobs/tgl-medstaff/travel-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Somerset, KY |  | Dec 30 |
-| Anders Group | [Travel Respiratory Therapist](https://carejobs.now/jobs/anders-group/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Somerset, KY |  | Dec 30 |
 | Baptist Health (Kentucky) | [Respiratory Therapist PRN Night Shift](https://carejobs.now/jobs/baptist-health-kentucky/respiratory-therapist-prn-night-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Paducah, KY |  | Dec 30 |
 | Med Center Health | [Registered Respiratory Therapist](https://carejobs.now/jobs/med-center-health/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bowling Green, KY | $20.34-$30.5/hr | Dec 30 |
 | Med Center Health | [Respiratory Therapist](https://carejobs.now/jobs/med-center-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Scottsville, KY | $17.76-$26.64/hr | Dec 30 |
@@ -57,33 +60,31 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (110), [Surgical tech
 | Select Medical | [Respiratory Therapist - Full Time](https://carejobs.now/jobs/select-medical/respiratory-therapist-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Thomas, KY |  | Dec 17 |
 | Norton Healthcare | [Advanced Respiratory Care Practitioner, 6p-6:30a](https://carejobs.now/jobs/norton-healthcare/advanced-respiratory-care-practitioner-6p-6-30a?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Dec 16 |
 | Rotech Healthcare | [Respiratory Therapist](https://carejobs.now/jobs/rotech-healthcare/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Corbin, KY |  | Dec 15 |
-| St. Elizabeth Healthcare | [Team Lead Registered Respiratory Therapist](https://carejobs.now/jobs/st-elizabeth-healthcare/team-lead-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Thomas, KY |  | Dec 15 |
 | Select Medical | [Respiratory Therapist - Per Diem](https://carejobs.now/jobs/select-medical/respiratory-therapist-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Thomas and Danville, KY |  | Dec 15 |
-| Appalachian Regional Healthcare | [Respiratory Therapist](https://carejobs.now/jobs/appalachian-regional-healthcare/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hazard, South Williamson and 2 more, KY |  | Dec 15 |
-| Norton Healthcare | [Respiratory Care Practitioner PRN, As Needed](https://carejobs.now/jobs/norton-healthcare/respiratory-care-practitioner-prn-as-needed?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Dec 14 |
 
 ## Surgical technologists
 
-**82 open in Kentucky. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $32.15 and $44.07, with $36.69 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/kentucky?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**82 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $32.15 and $44.07, with $36.69 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/kentucky?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Voca Healthcare | [Travel Surgical Technologist](https://carejobs.now/jobs/voca-healthcare/travel-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY | $39.79-$68.05/hr | Jan 1 |
+| Health Advocates Network | [Surgical Tech](https://carejobs.now/jobs/health-advocates-network/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville and Paducah, KY |  | Jan 1 |
+| Health Advocates Network | [Surgical Tech - CVOR](https://carejobs.now/jobs/health-advocates-network/surgical-tech-cvor?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lexington and Louisville, KY |  | Jan 1 |
+| Talent4Health | [Travel Surgical Technologist](https://carejobs.now/jobs/talent4health/travel-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY | $1,532-$2,750/wk | Jan 1 |
+| Converdia Health Staffing | [Travel Surgical Tech - CVOR](https://carejobs.now/jobs/converdia-health-staffing/travel-surgical-tech-cvor?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lexington, KY | $1,548-$2,487/wk | Jan 1 |
+| Concentric Healthcare Solutions | [Certified OR Technician](https://carejobs.now/jobs/concentric-healthcare-solutions/certified-or-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Prestonsburg, KY |  | Jan 1 |
 | Trustaff | [Surgical Tech](https://carejobs.now/jobs/trustaff/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville and Paducah, KY | $1,164-$2,516/wk | Dec 31 |
-| Voca Healthcare | [Travel Surgical Technologist](https://carejobs.now/jobs/voca-healthcare/travel-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY | $39.79-$68.05/hr | Dec 30 |
-| Health Advocates Network | [Surgical Tech](https://carejobs.now/jobs/health-advocates-network/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville and Paducah, KY |  | Dec 30 |
-| Health Advocates Network | [Surgical Tech - CVOR](https://carejobs.now/jobs/health-advocates-network/surgical-tech-cvor?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lexington and Louisville, KY |  | Dec 30 |
-| Talent4Health | [Travel Surgical Technologist](https://carejobs.now/jobs/talent4health/travel-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY | $1,532-$2,750/wk | Dec 30 |
+| Atlas MedStaff | [OR Tech: OR](https://carejobs.now/jobs/atlas-medstaff/or-tech-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Dec 31 |
 | Malone Healthcare | [Surgical Tech - Louisville, KY](https://carejobs.now/jobs/malone-healthcare/surgical-tech-louisville-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY | $1,626-$1,678/wk | Dec 30 |
 | Concentric Healthcare Solutions | [Certified OR Surgical Tech](https://carejobs.now/jobs/concentric-healthcare-solutions/certified-or-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Whitesburg, KY |  | Dec 30 |
-| Concentric Healthcare Solutions | [Certified OR Technician](https://carejobs.now/jobs/concentric-healthcare-solutions/certified-or-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Prestonsburg, KY |  | Dec 30 |
 | Concentric Healthcare Solutions | [Certified Surgical Tech/ OR Tech](https://carejobs.now/jobs/concentric-healthcare-solutions/certified-surgical-tech-or-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hazard, KY |  | Dec 30 |
 | Advantis Medical | [Travel Surgical Tech - Louisville, KY](https://carejobs.now/jobs/advantis-medical/travel-surgical-tech-louisville-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY | $1,528-$1,766/wk | Dec 30 |
+| TRS Healthcare | [Travel Surgical Tech - OR - Operating Room - Louisville, KY](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-operating-room-louisville-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY | $1,271-$1,556/wk | Dec 30 |
 | Med Center Health | [Surgical Technologist](https://carejobs.now/jobs/med-center-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bowling Green and Russellville, KY |  | Dec 30 |
 | UK St. Claire | [Surgical Technologist I (Full Time)](https://carejobs.now/jobs/uk-st-claire/surgical-technologist-i-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Morehead, KY |  | Dec 30 |
-| Anders Group | [Travel Certified Surgical Tech](https://carejobs.now/jobs/anders-group/travel-certified-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Elizabethtown, KY |  | Dec 29 |
 | Malone Healthcare | [Surgical Tech - Prestonsburg, KY](https://carejobs.now/jobs/malone-healthcare/surgical-tech-prestonsburg-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Prestonsburg, KY | $1,783.26/week | Dec 29 |
 | St. Elizabeth Healthcare | [Certified Surgical Tech (CST) Surgery](https://carejobs.now/jobs/st-elizabeth-healthcare/certified-surgical-tech-cst-surgery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Edgewood, KY |  | Dec 29 |
-| UK King's Daughters | [Surgical Technologist II, Certified](https://carejobs.now/jobs/uk-kings-daughters/surgical-technologist-ii-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ukkd, KY |  | Dec 29 |
 | Deaconess Health System | [Operating Room Technician - Surgery (ORT)](https://carejobs.now/jobs/deaconess-health-system/operating-room-technician-surgery-ort?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Henderson, KY |  | Dec 28 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Operating Room Open Heart - Lexington, KY](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-operating-room-open-heart-lexington-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lexington, KY | $2448/wk | Dec 28 |
 | Owensboro Health | [Surgical Technologist](https://carejobs.now/jobs/owensboro-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Owensboro and Leitchfield, KY |  | Dec 28 |
@@ -100,7 +101,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (110), [Surgical tech
 | Norton Healthcare | [Surgical Technician or Senior Surgical Technician, 6:30a-7p](https://carejobs.now/jobs/norton-healthcare/surgical-technician-or-senior-surgical-technician-6-30a-7p?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Dec 9 |
 | GLC Group (GLC On-The-Go) | [Certified OR Tech - Surgical Tech (CST) - Prestonsburg, KY](https://carejobs.now/jobs/glc-on-the-go/certified-or-tech-surgical-tech-cst-prestonsburg-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Prestonsburg, KY | $1,856 - $1,953/week | Dec 9 |
 | EyeCare Partners | [Scrub Technician (PRN) - Eye Surgery Center of Elizabethtown - Experience Required! - Elizabethtown, KY](https://carejobs.now/jobs/eyecare-partners/scrub-technician-prn-eye-surgery-center-of-elizabethtown-experience-required?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Elizabethtown, KY |  | Dec 8 |
-| TRS Healthcare | [Travel Surgical Tech - OR - Operating Room - Louisville, KY](https://carejobs.now/jobs/trs-healthcare/travel-surgical-tech-or-operating-room-louisville-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY | $1,316-$1,556/wk | Dec 8 |
 | AdventHealth | [Certified Surgical Tech](https://carejobs.now/jobs/adventhealth/certified-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Manchester, KY | $20.64-$44.53/hr | Dec 8 |
 | LifePoint Health | [Surgical Technician - PRN](https://carejobs.now/jobs/lifepoint-health/surgical-technician-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Somerset, KY |  | Dec 7 |
 | CommonSpirit Health | [Surgical Technician Cert](https://carejobs.now/jobs/commonspirit-health/surgical-technician-cert?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lexington, KY | $23.69-$38/hr | Dec 4 |
@@ -111,20 +111,20 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (110), [Surgical tech
 
 ## Sterile processing technicians
 
-**27 open in Kentucky. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.26 and $29.04, with $26.09 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/kentucky?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**27 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.26 and $29.04, with $26.09 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/kentucky?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Voca Healthcare | [Travel Sterile Processing Technician](https://carejobs.now/jobs/voca-healthcare/travel-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lexington, KY | $17.06-$46.92/hr | Dec 30 |
-| Health Advocates Network | [Sterile Processing Tech](https://carejobs.now/jobs/health-advocates-network/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lexington and Louisville, KY |  | Dec 30 |
+| Voca Healthcare | [Travel Sterile Processing Technician](https://carejobs.now/jobs/voca-healthcare/travel-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lexington, KY | $17.06-$46.92/hr | Jan 1 |
+| Health Advocates Network | [Sterile Processing Tech](https://carejobs.now/jobs/health-advocates-network/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lexington and Louisville, KY |  | Jan 1 |
+| THP Healthcare Staffing | [Travel Surgical Services - Sterile Processing Tech (SPT)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-surgical-services-sterile-processing-tech-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Prestonsburg and Lexington, KY | $1,042-$1,420/wk | Jan 1 |
+| UofL Health | [Sterile Process Tech I, Jewish Hospital, 10:30p-7a - Louisville, KY](https://carejobs.now/jobs/uofl-health/sterile-process-tech-i-jewish-hospital-10-30p-7a-louisville-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Dec 31 |
 | Concentric Healthcare Solutions | [Central Sterile Processor/ Technician](https://carejobs.now/jobs/concentric-healthcare-solutions/central-sterile-processor-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Prestonsburg, KY |  | Dec 30 |
 | Malone Healthcare | [Sterile Processing Tech - Prestonsburg, KY](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-prestonsburg-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Prestonsburg, KY | $1,432.92/week | Dec 30 |
-| THP Healthcare Staffing | [Travel Surgical Services - Sterile Processing Tech (SPT)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-surgical-services-sterile-processing-tech-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Prestonsburg and Lexington, KY | $1,042-$1,420/wk | Dec 30 |
 | iDEAL Hire | [Sterile Processing Tech - Lexington, KY](https://carejobs.now/jobs/ideal-hire/sterile-processing-tech-lexington-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lexington, KY | $1232/wk | Dec 30 |
 | iDEAL Hire | [Sterile Processing Tech - Louisville, KY](https://carejobs.now/jobs/ideal-hire/sterile-processing-tech-louisville-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY | $1109/wk | Dec 30 |
 | Med Center Health | [Central Sterile Supply Technician](https://carejobs.now/jobs/med-center-health/central-sterile-supply-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bowling Green, KY | $11.55-$17.32/hr | Dec 30 |
 | LifePoint Health | [Central Sterile Technician, Certified](https://carejobs.now/jobs/lifepoint-health/central-sterile-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Somerset, KY |  | Dec 29 |
-| Malone Healthcare | [Sterile Processing Tech - Lexington, KY](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-lexington-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lexington, KY | $1,118.35/week | Dec 29 |
 | Malone Healthcare | [Sterile Processing Tech - Louisville, KY](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-louisville-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY | $1,139.88/week | Dec 29 |
 | Baptist Health (Kentucky) | [Sterile Processing Tech Dayshift](https://carejobs.now/jobs/baptist-health-kentucky/sterile-processing-tech-dayshift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Dec 23 |
 | GHR Healthcare | [Travel Sterile Processing Tech Hospital - Louisville, KY](https://carejobs.now/jobs/ghr-healthcare-llc/travel-sterile-processing-tech-hospital-louisville-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY | $890 - $960/week | Dec 18 |

@@ -1,51 +1,53 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Tennessee (2027)"
-description: "263 open respiratory therapist and surgical tech jobs in Tennessee, at Ascension, Vanderbilt University Medical Center, Campbell Clinic and others, with the pay each posting states. Updated every day."
+description: "264 open respiratory therapist and surgical tech jobs in Tennessee, at Ascension, Vanderbilt University Medical Center, Campbell Clinic and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Tennessee (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Knoxville](../cities/knoxville-tn.md) (18), [Murfreesboro](../cities/murfreesboro-tn.md) (16), [Nashville](../cities/nashville-tn.md) (14), [Memphis](../cities/memphis-tn.md) (13), [Chattanooga](../cities/chattanooga-tn.md) (9), [Cookeville](../cities/cookeville-tn.md) (7)
+By city: [Knoxville](../cities/knoxville-tn.md) (18), [Memphis](../cities/memphis-tn.md) (14), [Murfreesboro](../cities/murfreesboro-tn.md) (14), [Nashville](../cities/nashville-tn.md) (14), [Chattanooga](../cities/chattanooga-tn.md) (10), [Cookeville](../cities/cookeville-tn.md) (8)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (155), [Surgical technologists](#surgical-technologists) (74), [Sterile processing technicians](#sterile-processing-technicians) (34)
+Jump to: [Respiratory therapists](#respiratory-therapists) (157), [Surgical technologists](#surgical-technologists) (73), [Sterile processing technicians](#sterile-processing-technicians) (34)
 
 ## Respiratory therapists
 
-**155 open in Tennessee. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $34.83 and $39.50, with $37.00 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**157 open in Tennessee. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $34.83 and $46.00, with $37.60 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Methodist Le Bonheur Healthcare | [Registered Respiratory Therapist Senior / RRT/CRT / Le Bonheur Children's / FT](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/registered-respiratory-therapist-senior-rrt-crt-le-bonheur-children-s-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Memphis, TN |  | Nov 11 |
 | Methodist Le Bonheur Healthcare | [Registered Respiratory Therapist / LeBonheur / Nights](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/registered-respiratory-therapist-lebonheur-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Memphis, TN |  | Oct 7 |
-| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knoxville, TN | $1,470-$3,357/wk | Dec 31 |
+| Baptist Memorial Health Care | [Registered Respiratory Therapist- Memphis Lung Foundation](https://carejobs.now/jobs/baptist-memorial-health-care/registered-respiratory-therapist-memphis-lung-foundation?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Germantown, TN |  | Nov 30 |
+| Baptist Memorial Health Care | [Respiratory Registered Therapist- Full-Time Nights](https://carejobs.now/jobs/baptist-memorial-health-care/respiratory-registered-therapist-full-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Union City, TN |  | Oct 15 |
+| Voca Healthcare | [Travel Respiratory Therapist](https://carejobs.now/jobs/voca-healthcare/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN | $43.48-$81.28/hr | Jan 1 |
+| Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chattanooga, Knoxville and 2 more, TN |  | Jan 1 |
+| ADN Healthcare | [Travel Respiratory Therapist - Neonatal ICU Respiratory Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-respiratory-therapist-neonatal-icu-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN | $1,361-$3,307/wk | Jan 1 |
+| Convergence Medical Staffing | [Travel Registered Respiratory Therapist - Respiratory Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-registered-respiratory-therapist-respiratory-therapy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Memphis and Knoxville, TN | $1,410-$3,090/wk | Jan 1 |
+| THP Healthcare Staffing | [Travel Respiratory Therapy - Registered Respiratory Therapist](https://carejobs.now/jobs/thp-healthcare-staffing/travel-respiratory-therapy-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN | $1,443-$3,651/wk | Jan 1 |
+| TGL MedStaff | [Travel Respiratory Therapist / RRT](https://carejobs.now/jobs/tgl-medstaff/travel-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN |  | Jan 1 |
+| Erlanger Health | [Registered Respiratory Therapist-ECMO Specialist-Full-Time](https://carejobs.now/jobs/erlanger-health/registered-respiratory-therapist-ecmo-specialist-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chattanooga, TN |  | Jan 1 |
+| Trustaff | [Respiratory Therapist (CRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Memphis, TN | $1,470-$2,930/wk | Jan 1 |
+| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knoxville, TN | $1,470-$3,617/wk | Jan 1 |
+| Cross Country Healthcare | [Travel Respiratory Therapist Registered - Powell, TN](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-powell-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Powell, TN | $1643/wk | Dec 31 |
+| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Memphis and Johnson City, TN |  | Dec 31 |
+| AdaptHealth | [Respiratory Therapist](https://carejobs.now/jobs/adapthealth/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chattanooga, Brentwood and 2 more, TN |  | Dec 31 |
+| Malone Healthcare | [Respiratory Therapist - Murfreesboro, TN](https://carejobs.now/jobs/malone-healthcare/respiratory-therapist-murfreesboro-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN | $1,871.08/week | Dec 31 |
+| Atlas MedStaff | [Respiratory Therapist: ER](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-er?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN |  | Dec 31 |
 | iDEAL Hire | [Respiratory Therapist - Chattanooga, TN](https://carejobs.now/jobs/ideal-hire/respiratory-therapist-chattanooga-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chattanooga, TN | $1386/wk | Dec 31 |
-| Trustaff | [Respiratory Therapist (CRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Memphis, TN | $1,523-$2,930/wk | Dec 30 |
 | AHS Staffing | [Respiratory / Neuro Diagnostics - RRT Pediatrics @ Le Bonheur Childrens Hospital](https://carejobs.now/jobs/ahs-staffing/respiratory-neuro-diagnostics-rrt-pediatrics-le-bonheur-childrens-hospital?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Memphis, TN | $21.64/hr | Dec 30 |
-| AdaptHealth | [Respiratory Therapist](https://carejobs.now/jobs/adapthealth/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Brentwood, Kingsport and 2 more, TN |  | Dec 30 |
-| Voca Healthcare | [Travel Respiratory Therapist](https://carejobs.now/jobs/voca-healthcare/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN | $43.48-$81.28/hr | Dec 30 |
-| ADN Healthcare | [Travel Respiratory Therapist - Neonatal ICU Respiratory Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-respiratory-therapist-neonatal-icu-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN | $1,361-$3,307/wk | Dec 30 |
-| Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chattanooga, Knoxville and 2 more, TN |  | Dec 30 |
 | Heartbeat Health | [Respiratory Therapist (Contract)- Clarksville, TN](https://carejobs.now/jobs/heartbeat-health/respiratory-therapist-contract-clarksville-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashville, TN |  | Dec 30 |
-| Gifted Healthcare | [Local Respiratory Registered Respiratory Therapist - Murfreesboro, TN](https://carejobs.now/jobs/gifted-healthcare/local-respiratory-registered-respiratory-therapist-murfreesboro-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN |  | Dec 30 |
-| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Memphis and Johnson City, TN |  | Dec 30 |
-| Convergence Medical Staffing | [Travel Registered Respiratory Therapist - Respiratory Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-registered-respiratory-therapist-respiratory-therapy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knoxville, TN | $1,410-$3,090/wk | Dec 30 |
-| THP Healthcare Staffing | [Travel Respiratory Therapy - Registered Respiratory Therapist](https://carejobs.now/jobs/thp-healthcare-staffing/travel-respiratory-therapy-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN | $1,443-$3,651/wk | Dec 30 |
-| TGL MedStaff | [Travel Respiratory Therapist / RRT](https://carejobs.now/jobs/tgl-medstaff/travel-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN |  | Dec 30 |
-| Gifted Healthcare | [Travel Respiratory Registered Respiratory Therapist - Murfreesboro, TN](https://carejobs.now/jobs/gifted-healthcare/travel-respiratory-registered-respiratory-therapist-murfreesboro-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN |  | Dec 30 |
+| Atlas MedStaff | [Respiratory Therapist: Respiratory Therapist](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knoxville, TN |  | Dec 30 |
 | Baptist Memorial Health Care | [Therapist-Respiratory Registered](https://carejobs.now/jobs/baptist-memorial-health-care/therapist-respiratory-registered?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Memphis, TN |  | Dec 30 |
 | iDEAL Hire | [Respiratory Therapist - Sweetwater, TN](https://carejobs.now/jobs/ideal-hire/respiratory-therapist-sweetwater-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sweetwater, TN | $2016/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Respiratory Therapist - Peds - Memphis, TN](https://carejobs.now/jobs/wellspring-one/travel-allied-respiratory-therapist-peds-memphis-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Memphis, TN | $2327/wk | Dec 30 |
 | Ascension | [Registered Respiratory Therapist](https://carejobs.now/jobs/ascension/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro and McMinnville, TN | $21.36-$50.71/hr | Dec 29 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Knoxville, TN](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-knoxville-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knoxville, TN | $1927.08/wk | Dec 29 |
-| Erlanger Health | [Registered Respiratory Therapist-ECMO Specialist-Full-Time](https://carejobs.now/jobs/erlanger-health/registered-respiratory-therapist-ecmo-specialist-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chattanooga, TN |  | Dec 29 |
-| Atlas MedStaff | [Respiratory Therapist: ER](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-er?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN |  | Dec 29 |
-| Atlas MedStaff | [Respiratory Therapist: Respiratory Therapist](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knoxville, TN |  | Dec 29 |
 | Vanderbilt University Medical Center | [Respiratory Therapist Reg PRN](https://carejobs.now/jobs/vanderbilt-university-medical-center/respiratory-therapist-reg-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lebanon and Tullahoma, TN |  | Dec 29 |
 | Ascension | [Registered Respiratory Therapist Travel](https://carejobs.now/jobs/ascension/registered-respiratory-therapist-travel?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashville, TN | $39.18-$75.37/hr | Dec 28 |
 | East Tennessee Children's Hospital | [Respiratory Therapist (RRT/CRT) Part Time, Dayshift](https://carejobs.now/jobs/east-tennessee-childrens-hospital/respiratory-therapist-rrt-crt-part-time-dayshift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knoxville, TN |  | Dec 28 |
@@ -61,22 +63,20 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (155), [Surgical tech
 | Advantis Medical | [Travel Registered Respiratory Therapist - Murfreesboro, TN](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-murfreesboro-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN | $1892/wk | Dec 20 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Murfreesboro, TN](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-murfreesboro-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN | $1927.8/wk | Dec 20 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Hartsville, TN - $1672 Est. Wkly - Hartsville, TN](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-hartsville-tn-1672-est-wkly-hartsville?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hartsville, TN | $1672.8/wk | Dec 20 |
+| GLC Group (GLC On-The-Go) | [Respiratory Therapist - Cardiology - Farragut, TN](https://carejobs.now/jobs/glc-on-the-go/respiratory-therapist-cardiology-farragut-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Farragut, TN | $70/hour | Dec 19 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Knoxville, TN - $1728 Est. Wkly - Knoxville, TN](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-knoxville-tn-1728-est-wkly-knoxville-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knoxville, TN | $1728.8/wk | Dec 19 |
-| Ventura MedStaff | [Travel Respiratory Therapist - Winchester, TN](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-winchester-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Winchester, TN | $1618/wk | Dec 19 |
 
 ## Surgical technologists
 
-**74 open in Tennessee. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $30.13 and $34.78, with $31.05 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**73 open in Tennessee. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $30.13 and $34.78, with $31.05 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Health Advocates Network | [Surgical Tech - CVOR](https://carejobs.now/jobs/health-advocates-network/surgical-tech-cvor?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN |  | Dec 30 |
-| CHS (Community Health Systems) | [Certified Surgical Technologist - Middlebrook Surgery Center - PRN](https://carejobs.now/jobs/chs-community-health-systems/certified-surgical-technologist-middlebrook-surgery-center-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knoxville, TN |  | Dec 30 |
-| Lucid Staffing Solutions | [Travel Surgical Tech (CST): CVOR - Murfreesboro, TN](https://carejobs.now/jobs/lucid-staffing-solutions/travel-surgical-tech-cst-cvor-murfreesboro-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN | $2279.40/week | Dec 30 |
+| Health Advocates Network | [Surgical Tech - CVOR](https://carejobs.now/jobs/health-advocates-network/surgical-tech-cvor?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN |  | Jan 1 |
+| CHS (Community Health Systems) | [Certified Surgical Technologist - Middlebrook Surgery Center - PRN](https://carejobs.now/jobs/chs-community-health-systems/certified-surgical-technologist-middlebrook-surgery-center-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knoxville, TN |  | Dec 31 |
 | Baptist Memorial Health Care | [Technologist-Surgical II](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-surgical-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Memphis, TN |  | Dec 30 |
 | Ascension | [Certified Surgical Tech](https://carejobs.now/jobs/ascension/certified-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Smithville, TN | $23.84-$38.78/hr | Dec 29 |
 | Malone Healthcare | [Surgical Tech - Nashville, TN](https://carejobs.now/jobs/malone-healthcare/surgical-tech-nashville-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashville, TN | $1,860.85/week | Dec 28 |
-| Ascension | [Certified Surgical Technologist](https://carejobs.now/jobs/ascension/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashville, TN | $25.17-$36.93/hr | Dec 23 |
 | Ballad Health | [Surgical Technologist](https://carejobs.now/jobs/ballad-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kingsport, Elizabethton and 3 more, TN |  | Dec 22 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Operating Room Open Heart - Murfreesboro, TN](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-operating-room-open-heart-murfreesboro-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Murfreesboro, TN | $2193/wk | Dec 20 |
 | Ascension | [Certified Surgical Technologist Main OR](https://carejobs.now/jobs/ascension/certified-surgical-technologist-main-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashville, TN | $25.17-$36.93/hr | Dec 17 |
@@ -95,6 +95,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (155), [Surgical tech
 | Surgery Partners | [Certified Scrub Technician FT](https://carejobs.now/jobs/surgery-partners/certified-scrub-technician-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Franklin, TN |  | Dec 1 |
 | Campbell Clinic | [Tier 1 SC Certified Surgical Technician, Full-Time 40](https://carejobs.now/jobs/campbell-clinic/tier-1-sc-certified-surgical-technician-full-time-40?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cookeville, TN |  | Nov 30 |
 | Campbell Clinic | [Tier 1 SC Certified Surgical Technician, PRN](https://carejobs.now/jobs/campbell-clinic/tier-1-sc-certified-surgical-technician-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cookeville, TN |  | Nov 30 |
+| Ascension | [Certified Surgical Tech Joint and Ortho](https://carejobs.now/jobs/ascension/certified-surgical-tech-joint-and-ortho?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashville, TN | $25.17-$35.08/hr | Nov 24 |
 | Ballad Health | [Surgical Technologist Core Scrub](https://carejobs.now/jobs/ballad-health/surgical-technologist-core-scrub?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kingsport and Johnson City, TN |  | Nov 24 |
 | Covenant Health | [Certified Surgical Technologist, Surgery, $10K - $20K Sign-on Bonuses](https://carejobs.now/jobs/covenant-health/certified-surgical-technologist-surgery-10k-20k-sign-on-bonuses?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oak Ridge, TN |  | Nov 19 |
 | Williamson Health | [Scrub Tech Certified - Surgery Center - FT](https://carejobs.now/jobs/williamson-health/scrub-tech-certified-surgery-center-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Franklin, TN |  | Nov 17 |
@@ -110,14 +111,15 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (155), [Surgical tech
 | Covenant Health | [Certified Surgical Technologist](https://carejobs.now/jobs/covenant-health/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lenoir City and Harriman, TN |  | Oct 28 |
 | Cookeville Regional Medical Center | [Open Heart Certified Surgical Tech - Surgery](https://carejobs.now/jobs/cookeville-regional-medical-center/open-heart-certified-surgical-tech-surgery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cookeville, TN |  | Oct 21 |
 | Semmes Murphey Clinic | [Certified Surgical Technologist](https://carejobs.now/jobs/semmes-murphey-clinic/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Memphis, TN |  | Oct 20 |
+| Cookeville Regional Medical Center | [Certified Surgical Technologist- Surgery Unit](https://carejobs.now/jobs/cookeville-regional-medical-center/certified-surgical-technologist-surgery-unit?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cookeville, TN |  | Oct 7 |
 
 ## Sterile processing technicians
 
-**34 open in Tennessee. Updated Dec 31, 2026.** The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**34 open in Tennessee. Updated Jan 1, 2027.** The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/tennessee?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Health Advocates Network | [Sterile Processing Tech](https://carejobs.now/jobs/health-advocates-network/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knoxville, TN |  | Dec 30 |
+| Health Advocates Network | [Sterile Processing Tech](https://carejobs.now/jobs/health-advocates-network/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knoxville, TN |  | Jan 1 |
 | Gifted Healthcare | [Travel Sterile Processing Tech - Knoxville, TN](https://carejobs.now/jobs/gifted-healthcare/travel-sterile-processing-tech-knoxville-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knoxville, TN |  | Dec 30 |
 | Methodist Le Bonheur Healthcare | [SPD Tech I PRN I Days I North](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/spd-tech-i-prn-i-days-i-north?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Memphis, TN |  | Dec 30 |
 | ARMStaffing | [Travel Sterile Processing Tech Sterile Processing Tech - Knoxville, TN - $943 Est. Wkly - Knoxville, TN](https://carejobs.now/jobs/armstaffing/travel-sterile-processing-tech-sterile-processing-tech-knoxville-tn-943-est-wkly?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knoxville, TN | $943.3/wk | Dec 29 |

@@ -1,15 +1,15 @@
 ---
 title: "Sterile Processing Technician Jobs by State (2027)"
-description: "1,334 open jobs for sterile processing technicians, by state, with the pay each posting states. Updated every day."
+description: "1,341 open jobs for sterile processing technicians, by state, with the pay each posting states. Updated every day."
 ---
 
 # Sterile Processing Technician Jobs by State (2027)
 
-**1,334 open in 45 states. Updated Dec 31, 2026.** Half of the hourly pay in the postings is between $23.79 and $30.52, with $26.97 in the middle. [All of them, with filters](https://carejobs.now/occupations/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**1,341 open in 45 states and Washington, DC. Updated Jan 1, 2027.** Half of the hourly pay in the postings is between $23.87 and $30.52, with $26.97 in the middle. [All of them, with filters](https://carejobs.now/occupations/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Pay, state by state](https://carejobs.now/salaries/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) · [All respiratory therapist and surgical tech jobs](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
@@ -20,50 +20,51 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | State | Open jobs | Pay in the postings, an hour |
 |---|---|---|
 | [Alabama](../states/alabama.md) | 18 |  |
-| [Alaska](../states/alaska.md) | 6 |  |
+| [Alaska](../states/alaska.md) | 5 |  |
 | [Arizona](../states/arizona.md) | 27 | $22.50 to $30.17 |
-| [Arkansas](../states/arkansas.md) | 12 |  |
-| [California](../states/california.md) | 124 | $29.83 to $35.02 |
-| [Colorado](../states/colorado.md) | 18 | $22.03 to $27.52 |
-| [Connecticut](../states/connecticut.md) | 16 | $25.25 to $31.80 |
-| [Florida](../states/florida.md) | 59 | $22.51 to $25.19 |
-| [Georgia](../states/georgia.md) | 46 | $21.77 to $27.10 |
+| [Arkansas](../states/arkansas.md) | 11 |  |
+| [California](../states/california.md) | 129 | $29.82 to $35.05 |
+| [Colorado](../states/colorado.md) | 19 | $22.03 to $29.41 |
+| [Connecticut](../states/connecticut.md) | 15 | $25.33 to $31.91 |
+| [District of Columbia](../states/district-of-columbia.md) | 5 | $25.50 to $30.14 |
+| [Florida](../states/florida.md) | 59 | $22.77 to $25.70 |
+| [Georgia](../states/georgia.md) | 46 | $21.62 to $27.98 |
 | [Hawaii](../states/hawaii.md) | 9 | $26.06 to $28.62 |
-| [Idaho](../states/idaho.md) | 13 |  |
-| [Illinois](../states/illinois.md) | 54 | $21.47 to $26.00 |
-| [Indiana](../states/indiana.md) | 34 | $23.70 to $25.41 |
-| [Iowa](../states/iowa.md) | 30 | $16.88 to $20.38 |
-| [Kansas](../states/kansas.md) | 13 |  |
+| [Idaho](../states/idaho.md) | 11 |  |
+| [Illinois](../states/illinois.md) | 58 | $21.47 to $26.00 |
+| [Indiana](../states/indiana.md) | 32 | $24.07 to $25.50 |
+| [Iowa](../states/iowa.md) | 27 | $16.88 to $20.38 |
+| [Kansas](../states/kansas.md) | 12 |  |
 | [Kentucky](../states/kentucky.md) | 27 | $20.26 to $29.04 |
 | [Louisiana](../states/louisiana.md) | 28 |  |
-| [Maryland](../states/maryland.md) | 35 | $22.83 to $25.85 |
-| [Massachusetts](../states/massachusetts.md) | 79 | $26.28 to $30.80 |
+| [Maryland](../states/maryland.md) | 36 | $22.83 to $25.85 |
+| [Massachusetts](../states/massachusetts.md) | 79 | $25.09 to $30.74 |
 | [Michigan](../states/michigan.md) | 36 |  |
 | [Minnesota](../states/minnesota.md) | 33 | $22.90 to $27.17 |
 | [Mississippi](../states/mississippi.md) | 12 |  |
-| [Missouri](../states/missouri.md) | 33 | $22.77 to $26.51 |
-| [Montana](../states/montana.md) | 7 |  |
+| [Missouri](../states/missouri.md) | 33 | $23.62 to $26.54 |
+| [Montana](../states/montana.md) | 8 |  |
 | [Nevada](../states/nevada.md) | 11 | $23.86 to $26.72 |
-| [New Hampshire](../states/new-hampshire.md) | 17 | $25.96 to $29.06 |
-| [New Jersey](../states/new-jersey.md) | 56 | $25.39 to $27.20 |
-| [New Mexico](../states/new-mexico.md) | 6 |  |
-| [New York](../states/new-york.md) | 69 | $25.68 to $39.00 |
-| [North Carolina](../states/north-carolina.md) | 32 |  |
-| [North Dakota](../states/north-dakota.md) | 5 | $18.29 to $20.50 |
-| [Ohio](../states/ohio.md) | 75 | $20.89 to $32.44 |
+| [New Hampshire](../states/new-hampshire.md) | 15 |  |
+| [New Jersey](../states/new-jersey.md) | 57 | $25.39 to $27.21 |
+| [New Mexico](../states/new-mexico.md) | 5 |  |
+| [New York](../states/new-york.md) | 67 | $28.21 to $39.25 |
+| [North Carolina](../states/north-carolina.md) | 33 |  |
+| [North Dakota](../states/north-dakota.md) | 8 | $19.43 to $33.90 |
+| [Ohio](../states/ohio.md) | 77 | $20.89 to $32.44 |
 | [Oklahoma](../states/oklahoma.md) | 16 |  |
-| [Oregon](../states/oregon.md) | 40 | $22.72 to $29.87 |
-| [Pennsylvania](../states/pennsylvania.md) | 57 |  |
+| [Oregon](../states/oregon.md) | 43 | $22.72 to $29.87 |
+| [Pennsylvania](../states/pennsylvania.md) | 58 |  |
 | [Rhode Island](../states/rhode-island.md) | 6 |  |
 | [South Carolina](../states/south-carolina.md) | 26 |  |
-| [South Dakota](../states/south-dakota.md) | 5 | $20.83 to $26.83 |
+| [South Dakota](../states/south-dakota.md) | 7 | $20.83 to $26.83 |
 | [Tennessee](../states/tennessee.md) | 34 |  |
-| [Texas](../states/texas.md) | 100 | $21.28 to $25.27 |
+| [Texas](../states/texas.md) | 96 | $21.28 to $25.27 |
 | [Utah](../states/utah.md) | 8 |  |
 | [Virginia](../states/virginia.md) | 30 | $21.72 to $25.10 |
-| [Washington](../states/washington.md) | 46 | $29.96 to $37.03 |
-| [West Virginia](../states/west-virginia.md) | 11 |  |
-| [Wisconsin](../states/wisconsin.md) | 28 | $22.23 to $27.46 |
+| [Washington](../states/washington.md) | 55 | $29.84 to $36.25 |
+| [West Virginia](../states/west-virginia.md) | 12 |  |
+| [Wisconsin](../states/wisconsin.md) | 29 | $21.75 to $27.70 |
 
 ## Jobs
 
@@ -71,23 +72,71 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Universal Health Services | [Sterile Processing Technician (Certified)](https://carejobs.now/jobs/universal-health-services/sterile-processing-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Washington, DC | $19-$31.31/hr | Dec 15 |
+| Mayo Clinic | [Sterile Processing Technician - Nights - SPD](https://carejobs.now/jobs/mayo-clinic/sterile-processing-technician-nights-spd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jacksonville, FL |  | Oct 14 |
+| University of Maryland Medical System | [Lead Sterile Processing Technician](https://carejobs.now/jobs/university-of-maryland-medical-system/lead-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Easton, MD | $20.47 - $28.64/hour | Jul 27 |
+| AHS Staffing | [Sterile Processing Tech](https://carejobs.now/jobs/ahs-staffing/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lakewood, CO |  | Jan 1 |
+| AHS Staffing | [Sterile Processing Technician CWR](https://carejobs.now/jobs/ahs-staffing/sterile-processing-technician-cwr?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Neptune City and Holmdel Township, NJ | $15.92/hr | Jan 1 |
+| Catawba Valley Health System | [Sterile Processing Tech / Sterile Processing / M-F 2pm-10:30pm](https://carejobs.now/jobs/catawba-valley-health-system/sterile-processing-tech-sterile-processing-m-f-2pm-10-30pm?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hickory, NC |  | Jan 1 |
+| Converdia Health Staffing | [Travel Sterile Processing Tech](https://carejobs.now/jobs/converdia-health-staffing/travel-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum, ID | $906-$1,402/wk | Jan 1 |
+| Gifted Healthcare | [Travel Sterile Processing Tech - Decorah, IA](https://carejobs.now/jobs/gifted-healthcare/travel-sterile-processing-tech-decorah-ia?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Decorah, IA |  | Jan 1 |
+| Gifted Healthcare | [Travel Sterile Processing Tech - Harrison Township, NJ](https://carejobs.now/jobs/gifted-healthcare/travel-sterile-processing-tech-harrison-township-nj?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Harrison Township, NJ |  | Jan 1 |
+| Health Advocates Network | [Sterile Processing Tech](https://carejobs.now/jobs/health-advocates-network/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rogers, AR |  | Jan 1 |
+| Malone Healthcare | [Sterile Processing Tech - Boston, MA](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-boston-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston, MA | $1,238.34/week | Jan 1 |
+| Providence | [Sterile Processing Technician FT Night](https://carejobs.now/jobs/providence/sterile-processing-technician-ft-night?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Orange, CA | $25-$35.06/hr | Jan 1 |
+| Pulse Healthcare Services | [Allied Technician - Sterile Processing Tech (SPT)](https://carejobs.now/jobs/pulse-healthcare-services/allied-technician-sterile-processing-tech-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bismarck, ND | $41.50/hr | Jan 1 |
+| Pulse Healthcare Services | [Travel Allied Technician - Sterile Processing Tech (SPT)](https://carejobs.now/jobs/pulse-healthcare-services/travel-allied-technician-sterile-processing-tech-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Durango and Frisco, CO | $32.86-$46.42/hr | Jan 1 |
+| TGL MedStaff | [Travel Sterile Processing Tech (SPT)](https://carejobs.now/jobs/tgl-medstaff/travel-sterile-processing-tech-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mattoon, IL | $528-$1,312/wk | Jan 1 |
+| THP Healthcare Staffing | [Travel Surgical Services - Sterile Processing Tech (SPT)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-surgical-services-sterile-processing-tech-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum, ID | $1,042-$1,420/wk | Jan 1 |
+| Talent4Health | [Travel Sterile Processing Technician](https://carejobs.now/jobs/talent4health/travel-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum, ID | $1,156-$1,622/wk | Jan 1 |
+| Tucson Medical Center | [Sterile Processing Technician I - Rotating - Tucson, AZ](https://carejobs.now/jobs/tucson-medical-center/sterile-processing-technician-i-rotating-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ |  | Jan 1 |
+| Voca Healthcare | [Travel Sterile Processing Technician](https://carejobs.now/jobs/voca-healthcare/travel-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Durango, CO | $17.06-$46.92/hr | Jan 1 |
 | ARMStaffing | [Travel Sterile Processing Tech Sterile Processing Tech - Mullica Hill, NJ - $1352 Est. Wkly - Mullica Hill, NJ](https://carejobs.now/jobs/armstaffing/travel-sterile-processing-tech-sterile-processing-tech-mullica-hill-nj-1352-est-wkly?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mullica Hill, NJ | $1352.5/wk | Dec 31 |
-| ARMStaffing | [Travel Sterile Processing Tech Sterile Processing Tech - Paris, TX - $1672 Est. Wkly - Paris, TX](https://carejobs.now/jobs/armstaffing/travel-sterile-processing-tech-sterile-processing-tech-paris-tx-1672-est-wkly-paris-tx?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Paris, TX | $1672.8/wk | Dec 31 |
 | ARMStaffing | [Travel Sterile Processing Tech Sterile Processing Tech - Pasco, WA - $1149 Est. Wkly - Pasco, WA](https://carejobs.now/jobs/armstaffing/travel-sterile-processing-tech-sterile-processing-tech-pasco-wa-1149-est-wkly-pasco-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pasco, WA | $1149.3/wk | Dec 31 |
 | ARMStaffing | [Travel Sterile Processing Tech Sterile Processing Tech - Philadelphia, PA - $1186 Est. Wkly - Philadelphia, PA](https://carejobs.now/jobs/armstaffing/travel-sterile-processing-tech-sterile-processing-tech-philadelphia-pa-1186-est-wkly?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Philadelphia, PA | $1186.3/wk | Dec 31 |
 | ARMStaffing | [Travel Sterile Processing Tech Sterile Processing Tech - Towson, MD - $1105 Est. Wkly - Towson, MD](https://carejobs.now/jobs/armstaffing/travel-sterile-processing-tech-sterile-processing-tech-towson-md-1105-est-wkly-towson-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Towson, MD | $1105.5/wk | Dec 31 |
+| AdventHealth | [Non-Cert Sterile Processing Tech](https://carejobs.now/jobs/adventhealth/non-cert-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tampa, FL | $16.30 - $26.08/hour | Dec 31 |
+| Allegheny Health Network | [Sterile Processing Technician Associate - Teamsters JH - Jefferson Hills, PA](https://carejobs.now/jobs/allegheny-health-network/sterile-processing-technician-associate-teamsters-jh-jefferson-hills-pa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jefferson Hills, PA |  | Dec 31 |
+| Avera Health | [Sterile Processing Technician](https://carejobs.now/jobs/avera-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sioux Falls, SD |  | Dec 31 |
+| Baptist Health (Jacksonville) | [Sterile Processing Technician, Central Sterile, Evenings, Baptist South](https://carejobs.now/jobs/baptist-health-jacksonville/sterile-processing-technician-central-sterile-evenings-baptist-south?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jacksonville, FL |  | Dec 31 |
+| Baylor Scott & White Health | [Sterile Processing Tech II](https://carejobs.now/jobs/baylor-scott-and-white-health/sterile-processing-tech-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pflugerville, Round Rock and 1 more, TX |  | Dec 31 |
+| Bitterroot Health | [Sterile Processing Technician (122926.2) FULL TIME](https://carejobs.now/jobs/bitterroot-health/sterile-processing-technician-122926-2-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hamilton, MT |  | Dec 31 |
+| CHS (Community Health Systems) | [Sterile Process Technician - Tucson Ambulatory Surgery Center - PRN](https://carejobs.now/jobs/chs-community-health-systems/sterile-process-technician-tucson-ambulatory-surgery-center-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ |  | Dec 31 |
+| Cincinnati Children's Hospital Medical Center | [Sterile Processing Tech \~ Evening](https://carejobs.now/jobs/cincinnati-childrens/sterile-processing-tech-evening?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cincinnati, OH |  | Dec 31 |
+| Favorite Staffing | [Sterile Processing Technician - Pasco, WA](https://carejobs.now/jobs/favorite-staffing/sterile-processing-technician-pasco-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pasco, WA | $1168-$1418/wk | Dec 31 |
+| Kaiser Permanente | [Sterile Processing Technician I](https://carejobs.now/jobs/kaiser-permanente/sterile-processing-technician-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Los Angeles, CA | $26.74-$32.86/hr | Dec 31 |
+| Lucid Staffing Solutions | [Travel Sterile Processing Tech (SPT): General - Pasco, WA](https://carejobs.now/jobs/lucid-staffing-solutions/travel-sterile-processing-tech-spt-general-pasco-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pasco, WA | $1,168-$1,296/wk | Dec 31 |
+| Malone Healthcare | [Sterile Processing Tech - Florence, SC](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-florence-sc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Florence, SC | $1,299.51/week | Dec 31 |
+| Malone Healthcare | [Sterile Processing Tech - Pasco, WA](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-pasco-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pasco, WA | $1,230.14/week | Dec 31 |
+| MarinHealth | [Sterile Processing Tech II, Sterile Processing, Full-Time, Evenings](https://carejobs.now/jobs/marinhealth/sterile-processing-tech-ii-sterile-processing-full-time-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Greenbrae, CA | $39.07 - $45.80/hour | Dec 31 |
+| Memorial Healthcare System (South Florida) | [Sterile Processing Technician - Surgical Services - FT - Evenings - MHW](https://carejobs.now/jobs/memorial-healthcare-system/sterile-processing-technician-surgical-services-ft-evenings-mhw?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pembroke Pines, FL |  | Dec 31 |
 | Mosaic Life Care | [Certified Sterile Processing Technician (Weekend)](https://carejobs.now/jobs/mosaic-life-care/certified-sterile-processing-technician-weekend?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Joseph, MO |  | Dec 31 |
+| Northeast Georgia Health System | [Certified Sterile Processing Tech - Full Time - 3:00 pm - 11:30 pm](https://carejobs.now/jobs/northeast-georgia-health-system/certified-sterile-processing-tech-full-time-3-00-pm-11-30-pm?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gainesville, GA |  | Dec 31 |
+| Parkview Health | [Sterile Processing Technician](https://carejobs.now/jobs/parkview-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, IN |  | Dec 31 |
+| ProCare USA | [Travel Sterile Processing Tech - West Hollywood, CA](https://carejobs.now/jobs/procare-usa/travel-sterile-processing-tech-west-hollywood-ca?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | West Hollywood, CA | $1342.8/wk | Dec 31 |
+| Providence | [Sterile Processing Technician](https://carejobs.now/jobs/providence/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Richland, Olympia and 1 more, WA | $22.42-$37.10/hr | Dec 31 |
+| Revolution Healthcare Services | [Sterile Processing Tech: Sterile Processing Tech - Moses Lake, WA](https://carejobs.now/jobs/revolution-healthcare-services/sterile-processing-tech-sterile-processing-tech-moses-lake-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Moses Lake, WA | $16/hr | Dec 31 |
+| Revolution Healthcare Services | [Sterile Processing Tech: Sterile Processing Tech - West Hollywood, CA](https://carejobs.now/jobs/revolution-healthcare-services/sterile-processing-tech-sterile-processing-tech-west-hollywood-ca?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | West Hollywood, CA | $25/hr | Dec 31 |
+| SSM Health | [Sterile Processing Technician](https://carejobs.now/jobs/ssm-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mount Vernon, IL |  | Dec 31 |
+| Sanford Health | [Associate Sterile Processing Technician - Evenings](https://carejobs.now/jobs/sanford-health/associate-sterile-processing-technician-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bismarck, ND | $16.50 - $23.50/hour | Dec 31 |
+| Sutter Health | [Sterile Processing Technician II](https://carejobs.now/jobs/sutter-health/sterile-processing-technician-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Modesto, Sacramento and 4 more, CA | $30.77-$54.27/hr | Dec 31 |
+| TLC Nursing Associates | [Travel Certified Sterile Processing Tech Sterile Processing Tech - West Hollywood, CA](https://carejobs.now/jobs/tlc-nursing-associates/travel-certified-sterile-processing-tech-sterile-processing-tech-west-hollywood-ca?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | West Hollywood, CA | $1,201-$1,375/wk | Dec 31 |
+| Trustaff | [Sterile Processing Tech](https://carejobs.now/jobs/trustaff/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ | $1,068-$1,830/wk | Dec 31 |
+| UMass Memorial Health | [Sterile Processing Tech - Milford Regional 40 hours, Evenings](https://carejobs.now/jobs/umass-memorial-health/sterile-processing-tech-milford-regional-40-hours-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Milford, MA | $16.99 - $32.12/hour | Dec 31 |
+| University Health System - San Antonio | [Instrument Technician](https://carejobs.now/jobs/university-health-system-san-antonio/instrument-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | San Antonio, TX | $18.30-$24.25/hr | Dec 31 |
+| UofL Health | [Sterile Process Tech I, Jewish Hospital, 10:30p-7a - Louisville, KY](https://carejobs.now/jobs/uofl-health/sterile-process-tech-i-jewish-hospital-10-30p-7a-louisville-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Dec 31 |
+| WVU Medicine | [PRN Sterile Processing Instrument Technician](https://carejobs.now/jobs/wvu-medicine/prn-sterile-processing-instrument-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | South Charleston, WV |  | Dec 31 |
+| Wellspring One | [Travel Allied: Sterile Processing Tech - Madison, WI](https://carejobs.now/jobs/wellspring-one/travel-allied-sterile-processing-tech-madison-wi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Madison, WI | $1403/wk | Dec 31 |
+| Wellspring One | [Travel Allied: Sterile Processing Tech - Washington, DC](https://carejobs.now/jobs/wellspring-one/travel-allied-sterile-processing-tech-washington-dc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Washington, DC | $1281/wk | Dec 31 |
+| iDEAL Hire | [Sterile Processing Tech - West Hollywood, CA](https://carejobs.now/jobs/ideal-hire/sterile-processing-tech-west-hollywood-ca?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | West Hollywood, CA | $1456/wk | Dec 31 |
 | AHS Staffing | [Central Sterile Technician Certified](https://carejobs.now/jobs/ahs-staffing/central-sterile-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK | $1004.64/week | Dec 30 |
 | AHS Staffing | [SPD Tech 1 - Evening](https://carejobs.now/jobs/ahs-staffing/spd-tech-1-evening?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Urbana, IL | $15/hr | Dec 30 |
 | AHS Staffing | [SPD Tech 2 - Night](https://carejobs.now/jobs/ahs-staffing/spd-tech-2-night?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Urbana, IL | $15/hr | Dec 30 |
 | AHS Staffing | [SPD Tech 3 - Day CATF](https://carejobs.now/jobs/ahs-staffing/spd-tech-3-day-catf?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Urbana, IL | $15/hr | Dec 30 |
-| AHS Staffing | [Sterile Processing Tech](https://carejobs.now/jobs/ahs-staffing/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Billings, MT | $1270.80/week | Dec 30 |
 | AHS Staffing | [Sterile Processing Tech - Rotating (40)](https://carejobs.now/jobs/ahs-staffing/sterile-processing-tech-rotating-40?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ewa Beach, HI | $16/hr | Dec 30 |
 | AHS Staffing | [Sterile Processing Technician](https://carejobs.now/jobs/ahs-staffing/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Morristown, NJ | $12.77-$15.92/hr | Dec 30 |
-| AHS Staffing | [Sterile Processing Technician CWR](https://carejobs.now/jobs/ahs-staffing/sterile-processing-technician-cwr?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Holmdel Township, NJ | $15.92/hr | Dec 30 |
 | AHS Staffing | [Travel Certified Sterile Processing Technician - Certified Sterile Processing Technician](https://carejobs.now/jobs/ahs-staffing/travel-certified-sterile-processing-technician-certified-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mount Clemens, MI | $781.45/week | Dec 30 |
 | ARMStaffing | [Travel Sterile Processing Tech Sterile Processing Tech - Syracuse, NY - $1075 Est. Wkly - Syracuse, NY](https://carejobs.now/jobs/armstaffing/travel-sterile-processing-tech-sterile-processing-tech-syracuse-ny-1075-est-wkly-syracuse?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Syracuse, NY | $1075.5/wk | Dec 30 |
-| Allegheny Health Network | [Central Processing Technician - SEIU - D - Pittsburgh, PA](https://carejobs.now/jobs/allegheny-health-network/central-processing-technician-seiu-d-pittsburgh-pa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pittsburgh, PA |  | Dec 30 |
 | Allegheny Health Network | [Sterile Processing Technician - SEIU - P - Canonsburg, PA](https://carejobs.now/jobs/allegheny-health-network/sterile-processing-technician-seiu-p-canonsburg-pa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Canonsburg, PA |  | Dec 30 |
 | Allegheny Health Network | [Sterile Processing Technician Senior - Erie, PA](https://carejobs.now/jobs/allegheny-health-network/sterile-processing-technician-senior-erie-pa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Erie, PA |  | Dec 30 |
 | Amare Medical Network | [Sterile Processing Technician (SPD)](https://carejobs.now/jobs/amare-medical-network/sterile-processing-technician-spd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chesterfield, MO |  | Dec 30 |
@@ -96,7 +145,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Boulder Community Hospital | [Sterile Processing Tech](https://carejobs.now/jobs/boulder-community-hospital/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boulder, CO | $12.87-$19.31/hr | Dec 30 |
 | CentraCare | [Sterile Processing Tech I / Hospital Evenings](https://carejobs.now/jobs/centracare/sterile-processing-tech-i-hospital-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Cloud, MN | $21.12-$31.68/hr | Dec 30 |
 | CentraCare | [Sterile Processing Tech II / Hospital Evenings](https://carejobs.now/jobs/centracare/sterile-processing-tech-ii-hospital-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Cloud, MN | $23.76-$35.64/hr | Dec 30 |
-| Coast Medical Service | [Allied: Sterile Processing Tech](https://carejobs.now/jobs/coast-medical-service/allied-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum, ID |  | Dec 30 |
+| Coast Medical Service | [Allied: Sterile Processing Tech](https://carejobs.now/jobs/coast-medical-service/allied-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Washington, DC |  | Dec 30 |
 | Concentric Healthcare Solutions | [40hr Evenings- Sterile Processing Technician- SPD](https://carejobs.now/jobs/concentric-healthcare-solutions/40hr-evenings-sterile-processing-technician-spd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newton, MA |  | Dec 30 |
 | Concentric Healthcare Solutions | [40hr Nights- Sterile Processing Technician](https://carejobs.now/jobs/concentric-healthcare-solutions/40hr-nights-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newton, MA |  | Dec 30 |
 | Concentric Healthcare Solutions | [Central Sterile Processor/ Technician](https://carejobs.now/jobs/concentric-healthcare-solutions/central-sterile-processor-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Prestonsburg, KY |  | Dec 30 |
@@ -106,7 +155,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Concentric Healthcare Solutions | [LPNT East Travel - Tech: Central Sterile Processor (7A - 3P) Haywood Reg MC, Clyde NC](https://carejobs.now/jobs/concentric-healthcare-solutions/lpnt-east-travel-tech-central-sterile-processor-7a-3p-haywood-reg-mc-clyde-nc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Clyde, NC |  | Dec 30 |
 | Concentric Healthcare Solutions | [SPD Tech](https://carejobs.now/jobs/concentric-healthcare-solutions/spd-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Buffalo, NY |  | Dec 30 |
 | Concentric Healthcare Solutions | [Sterile Processing](https://carejobs.now/jobs/concentric-healthcare-solutions/sterile-processing?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lodi, CA |  | Dec 30 |
-| Concentric Healthcare Solutions | [Sterile Processing Tech](https://carejobs.now/jobs/concentric-healthcare-solutions/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pontiac and Muskegon, MI |  | Dec 30 |
+| Concentric Healthcare Solutions | [Sterile Processing Tech](https://carejobs.now/jobs/concentric-healthcare-solutions/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Muskegon, MI |  | Dec 30 |
 | Concentric Healthcare Solutions | [Sterile Processing Tech - Evenings](https://carejobs.now/jobs/concentric-healthcare-solutions/sterile-processing-tech-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Dover, NH |  | Dec 30 |
 | Concentric Healthcare Solutions | [Sterile Processing Tech Sterile Processing Technician Mids - ThedaCare - Neenah, Neenah, WI](https://carejobs.now/jobs/concentric-healthcare-solutions/sterile-processing-tech-sterile-processing-technician-mids-thedacare-neenah-neenah-wi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Neenah, WI |  | Dec 30 |
 | Concentric Healthcare Solutions | [Sterile Processing Tech Variable](https://carejobs.now/jobs/concentric-healthcare-solutions/sterile-processing-tech-variable?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ravenna, OH |  | Dec 30 |
@@ -115,12 +164,9 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Concentric Healthcare Solutions | [Temp - Technician - Sterile Processing (SPT) (Days) Effingham, IL](https://carejobs.now/jobs/concentric-healthcare-solutions/temp-technician-sterile-processing-spt-days-effingham-il?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Effingham, IL |  | Dec 30 |
 | Concentric Healthcare Solutions | [Temp - Technician - Sterile Processing (SPT) (Evenings) Exeter, NH](https://carejobs.now/jobs/concentric-healthcare-solutions/temp-technician-sterile-processing-spt-evenings-exeter-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Exeter, NH |  | Dec 30 |
 | Concentric Healthcare Solutions | [Travel - Lead - Sterile Processing Tech (757) 7:00pm-7:30am Fri-Sun](https://carejobs.now/jobs/concentric-healthcare-solutions/travel-lead-sterile-processing-tech-757-7-00pm-7-30am-fri-sun?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Asheville, NC |  | Dec 30 |
-| Converdia Health Staffing | [Travel Sterile Processing Tech](https://carejobs.now/jobs/converdia-health-staffing/travel-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum, ID | $906-$1,402/wk | Dec 30 |
 | Convergence Medical Staffing | [Travel Sterile Processing Tech - Sterile Processing](https://carejobs.now/jobs/convergence-medical-staffing/travel-sterile-processing-tech-sterile-processing?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Decorah, Davenport and 1 more, IA | $1,154-$1,667/wk | Dec 30 |
 | Corewell Health | [Central Processing Tech I North Tower](https://carejobs.now/jobs/corewell-health/central-processing-tech-i-north-tower?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Royal Oak, MI |  | Dec 30 |
-| Corewell Health | [Sterile Processing Tech](https://carejobs.now/jobs/corewell-health/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grand Rapids, MI |  | Dec 30 |
 | Favorite Staffing | [Sterile Processing Technician - Mishawaka, IN](https://carejobs.now/jobs/favorite-staffing/sterile-processing-technician-mishawaka-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mishawaka, IN | $1176-$1428/wk | Dec 30 |
-| Favorite Staffing | [Sterile Processing Technician - Topeka, KS](https://carejobs.now/jobs/favorite-staffing/sterile-processing-technician-topeka-ks?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Topeka, KS | $1294-$1571/wk | Dec 30 |
 | Favorite Staffing | [Sterile Processing Technician - Waterbury, CT](https://carejobs.now/jobs/favorite-staffing/sterile-processing-technician-waterbury-ct?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Waterbury, CT | $1176-$1428/wk | Dec 30 |
 | Gifted Healthcare | [Permanent Sterile Processing Tech - White Plains, NY](https://carejobs.now/jobs/gifted-healthcare/permanent-sterile-processing-tech-white-plains-ny?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | White Plains, NY |  | Dec 30 |
 | Gifted Healthcare | [Travel CVOR Sterile Processing Tech - Grand Rapids, MI](https://carejobs.now/jobs/gifted-healthcare/travel-cvor-sterile-processing-tech-grand-rapids-mi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grand Rapids, MI |  | Dec 30 |
@@ -128,13 +174,11 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Gifted Healthcare | [Travel Sterile Processing Tech - Knoxville, TN](https://carejobs.now/jobs/gifted-healthcare/travel-sterile-processing-tech-knoxville-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knoxville, TN |  | Dec 30 |
 | Gifted Healthcare | [Travel Sterile Processing Tech - Mason City, IA](https://carejobs.now/jobs/gifted-healthcare/travel-sterile-processing-tech-mason-city-ia?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mason City, IA |  | Dec 30 |
 | Gifted Healthcare | [Travel Sterile Processing Tech - Moses Lake, WA](https://carejobs.now/jobs/gifted-healthcare/travel-sterile-processing-tech-moses-lake-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Moses Lake, WA |  | Dec 30 |
-| Health Advocates Network | [Sterile Processing Tech](https://carejobs.now/jobs/health-advocates-network/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rogers, AR |  | Dec 30 |
 | Houston Methodist | [Sr Sterile Processing Tech - Sugar Land, TX](https://carejobs.now/jobs/houston-methodist/sr-sterile-processing-tech-sugar-land-tx?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sugar Land, TX |  | Dec 30 |
 | Kaiser Permanente | [Sterile Processing Technician II Certified](https://carejobs.now/jobs/kaiser-permanente/sterile-processing-technician-ii-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Richmond, San Francisco and 1 more, CA | $42.51-$44.73/hr | Dec 30 |
 | LifePoint Health | [Central Sterile Technician](https://carejobs.now/jobs/lifepoint-health/central-sterile-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Benton, AR |  | Dec 30 |
-| Lucid Staffing Solutions | [Travel Sterile Processing Tech (SPT): General - Pasco, WA](https://carejobs.now/jobs/lucid-staffing-solutions/travel-sterile-processing-tech-spt-general-pasco-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pasco, WA | $1296.09/week | Dec 30 |
+| MU Health Care | [Sterile Processing Technician](https://carejobs.now/jobs/mu-health-care/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbia, MO | $20.58 to $32.49 per hour | Dec 30 |
 | MUSC Health | [Sterile Processing Technician I- Full-Time- Northeast](https://carejobs.now/jobs/musc-health/sterile-processing-technician-i-full-time-northeast?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbia, SC |  | Dec 30 |
-| Malone Healthcare | [Sterile Processing Tech - Boston, MA](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-boston-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston, MA | $1,238.34/week | Dec 30 |
 | Malone Healthcare | [Sterile Processing Tech - Cleveland, OH](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-cleveland-oh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cleveland, OH | $1,271.7/week | Dec 30 |
 | Malone Healthcare | [Sterile Processing Tech - Decorah, IA](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-decorah-ia?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Decorah, IA | $1,507.36/week | Dec 30 |
 | Malone Healthcare | [Sterile Processing Tech - Newton, MA](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-newton-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newton, MA | $1,238.34/week | Dec 30 |
@@ -143,40 +187,32 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Malone Healthcare | [Sterile Processing Tech - Towson, MD](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-towson-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Towson, MD | $1,130.93/week | Dec 30 |
 | Marshall Health Network | [Sterile Processing Tech II (Full Time) - 6252](https://carejobs.now/jobs/marshall-health-network/sterile-processing-tech-ii-full-time-6252?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Huntington, WV |  | Dec 30 |
 | Mary Washington Healthcare | [Sterile Processing Technician-Full Time Days](https://carejobs.now/jobs/mary-washington-healthcare/sterile-processing-technician-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fredericksburg, VA | $20.91 - $29.28/hour | Dec 30 |
-| Mayo Clinic | [Central Services Tech](https://carejobs.now/jobs/mayo-clinic/central-services-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jacksonville, FL | $20-$21.63/hr | Dec 30 |
 | Mayo Clinic | [Sterile Processing Technician - SPT](https://carejobs.now/jobs/mayo-clinic/sterile-processing-technician-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cannon Falls, MN | $23.29-$33.36/hr | Dec 30 |
 | Med Center Health | [Central Sterile Supply Technician](https://carejobs.now/jobs/med-center-health/central-sterile-supply-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bowling Green, KY | $11.55-$17.32/hr | Dec 30 |
 | Memorial Healthcare | [Sterile Processing Technician](https://carejobs.now/jobs/memorial-healthcare/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Owosso, MI |  | Dec 30 |
 | Methodist Le Bonheur Healthcare | [SPD Tech I PRN I Days I North](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/spd-tech-i-prn-i-days-i-north?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Memphis, TN |  | Dec 30 |
-| Modern Healthcare Solutions | [Travel Sterile Processing Tech](https://carejobs.now/jobs/modern-healthcare-solutions/travel-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Marietta, GA | $1,136-$1,632/wk | Dec 30 |
+| Modern Healthcare Solutions | [Travel Sterile Processing Tech](https://carejobs.now/jobs/modern-healthcare-solutions/travel-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Marietta, GA | $1,136-$1,396/wk | Dec 30 |
 | Montefiore Einstein | [Central Services Technician](https://carejobs.now/jobs/montefiore-einstein/central-services-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New York |  | Dec 30 |
 | Northwell Health | [Sterile Processing Technician](https://carejobs.now/jobs/northwell-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Port Jefferson, Huntington and 1 more, NY | $29.08-$41.41/hr | Dec 30 |
 | PIH Health | [Instrument Room Technician, Sterile Processing, Surgery, Full time, 10am-6:30pm](https://carejobs.now/jobs/pih-health/instrument-room-technician-sterile-processing-surgery-full-time-10am-6-30pm?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Whittier, CA |  | Dec 30 |
 | Platinum Healthcare Staffing | [Surgical Services - Sterile Processing Tech (SPT)](https://carejobs.now/jobs/platinum-healthcare-staffing/surgical-services-sterile-processing-tech-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Los Angeles and San Diego, CA | $36.65-$47.77/hr | Dec 30 |
 | Platinum Healthcare Staffing | [Travel Surgical Services - Sterile Processing Tech (SPT)](https://carejobs.now/jobs/platinum-healthcare-staffing/travel-surgical-services-sterile-processing-tech-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Los Angeles, CA | $28.85-$32.65/hr | Dec 30 |
-| Prolink Staffing | [Allied Health - Sterile Processing Tech - Coeur d'Alene, ID](https://carejobs.now/jobs/prolink-staffing/allied-health-sterile-processing-tech-coeur-d-alene-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Coeur d'Alene, ID | $2000/wk | Dec 30 |
+| ProCare USA | [Travel Sterile Processing Tech - Pasco, WA](https://carejobs.now/jobs/procare-usa/travel-sterile-processing-tech-pasco-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pasco, WA | $1,148-$1,248/wk | Dec 30 |
 | Prolink Staffing | [Allied Health - Sterile Processing Tech - Mason City, IA](https://carejobs.now/jobs/prolink-staffing/allied-health-sterile-processing-tech-mason-city-ia?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mason City, IA | $1324.22/wk | Dec 30 |
-| Pulse Healthcare Services | [Travel Allied Technician - Sterile Processing Tech (SPT)](https://carejobs.now/jobs/pulse-healthcare-services/travel-allied-technician-sterile-processing-tech-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbus, OH | $33.39-$33.80/hr | Dec 30 |
 | Renown Health | [Sterile Instrument Technician](https://carejobs.now/jobs/renown-health/sterile-instrument-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV | $19.7-$26.04/hr | Dec 30 |
-| Revolution Healthcare Services | [Sterile Processing Tech: Sterile Processing Tech - Philadelphia, PA](https://carejobs.now/jobs/revolution-healthcare-services/sterile-processing-tech-sterile-processing-tech-philadelphia-pa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Philadelphia, PA | $16/hr | Dec 30 |
+| Revolution Healthcare Services | [Sterile Processing Tech: Sterile Processing Tech - Towson, MD](https://carejobs.now/jobs/revolution-healthcare-services/sterile-processing-tech-sterile-processing-tech-towson-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Towson, MD | $16/hr | Dec 30 |
 | St. Luke's University Health Network | [Sterile Processing Technician, Sterile Processing (Full Time, Days)](https://carejobs.now/jobs/st-lukes-university-health-network/sterile-processing-technician-sterile-processing-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Easton, PA |  | Dec 30 |
 | St. Luke's University Health Network | [Sterile Processing Technician, Sterile Processing (Full Time, Evenings)](https://carejobs.now/jobs/st-lukes-university-health-network/sterile-processing-technician-sterile-processing-full-time-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Easton, PA |  | Dec 30 |
 | Sutter Health | [Sterile Processing Technican II](https://carejobs.now/jobs/sutter-health/sterile-processing-technican-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Palo Alto, CA | $36.66 to $51.32 / hour | Dec 30 |
-| TGL MedStaff | [Travel Sterile Processing Tech (SPT)](https://carejobs.now/jobs/tgl-medstaff/travel-sterile-processing-tech-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA | $529-$1,149/wk | Dec 30 |
-| THP Healthcare Staffing | [Travel Surgical Services - Sterile Processing Tech (SPT)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-surgical-services-sterile-processing-tech-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum, ID | $1,042-$1,420/wk | Dec 30 |
-| Talent4Health | [Travel Sterile Processing Technician](https://carejobs.now/jobs/talent4health/travel-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ketchum, ID | $1,156-$1,622/wk | Dec 30 |
 | Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - Certified Sterile Processing Tech - Syracuse, NY](https://carejobs.now/jobs/epic-travel-staffing/travel-certified-sterile-processing-tech-syracuse-ny?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Syracuse, NY | $958-$1208/wk | Dec 30 |
 | Trinity Health | [Central Processing Technician](https://carejobs.now/jobs/trinity-health/central-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pontiac, MI |  | Dec 30 |
 | Trinity Health | [Central Sterile Processing Technician](https://carejobs.now/jobs/trinity-health/central-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pontiac, MI |  | Dec 30 |
-| Trustaff | [Sterile Processing Tech](https://carejobs.now/jobs/trustaff/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ | $1,068-$1,830/wk | Dec 30 |
 | University of Maryland Medical System | [Certified Sterile Processing Tech II, Evening](https://carejobs.now/jobs/university-of-maryland-medical-system/certified-sterile-processing-tech-ii-evening?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Towson, MD |  | Dec 30 |
 | VCU Health | [Sterile Processing Tech -Stony Point](https://carejobs.now/jobs/vcu-health/sterile-processing-tech-stony-point?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Richmond, VA | $20.00 - $26.39/hour | Dec 30 |
-| Voca Healthcare | [Travel Sterile Processing Technician](https://carejobs.now/jobs/voca-healthcare/travel-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lexington, KY | $17.06-$46.92/hr | Dec 30 |
 | WellSpan Health | [Sterile Processing Technician](https://carejobs.now/jobs/wellspan-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gettysburg, Lebanon and 1 more, PA |  | Dec 30 |
 | Wellspring One | [Travel Allied: Sterile Processing Tech - Montrose, CO](https://carejobs.now/jobs/wellspring-one/travel-allied-sterile-processing-tech-montrose-co?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Montrose, CO | $1449/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Sterile Processing Tech - Towson, MD](https://carejobs.now/jobs/wellspring-one/travel-allied-sterile-processing-tech-towson-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Towson, MD | $1,047-$1,177/wk | Dec 30 |
 | Wellstar Health System | [PT Night Certified Sterile Processing Tech](https://carejobs.now/jobs/wellstar-health-system/pt-night-certified-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Augusta, GA |  | Dec 30 |
-| iDEAL Hire | [Sterile Processing Tech - Decorah, IA](https://carejobs.now/jobs/ideal-hire/sterile-processing-tech-decorah-ia?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Decorah, IA | $1624/wk | Dec 30 |
 | iDEAL Hire | [Sterile Processing Tech - Lexington, KY](https://carejobs.now/jobs/ideal-hire/sterile-processing-tech-lexington-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lexington, KY | $1232/wk | Dec 30 |
 | iDEAL Hire | [Sterile Processing Tech - Louisville, KY](https://carejobs.now/jobs/ideal-hire/sterile-processing-tech-louisville-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY | $1109/wk | Dec 30 |
 | iDEAL Hire | [Sterile Processing Tech - Topeka, KS](https://carejobs.now/jobs/ideal-hire/sterile-processing-tech-topeka-ks?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Topeka, KS |  | Dec 30 |
@@ -184,7 +220,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | AdventHealth | [Certified Sterile Processing Technician](https://carejobs.now/jobs/adventhealth/certified-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Riverview and Orange City, FL | $16.51-$27.65/hr | Dec 29 |
 | Ascension | [Sterile Processing Coordinator](https://carejobs.now/jobs/ascension/sterile-processing-coordinator?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jenks, OK | $21.98-$30.65/hr | Dec 29 |
 | Brown University Health | [Central Sterile Technician - Providence, RI](https://carejobs.now/jobs/brown-university-health/central-sterile-technician-providence-ri?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Providence, RI |  | Dec 29 |
-| CHS (Community Health Systems) | [Sterile Process Tech II PRN](https://carejobs.now/jobs/chs-community-health-systems/sterile-process-tech-ii-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, IN |  | Dec 29 |
 | El Camino Health | [Sterile Processing Tech II - FT - Eves - Sterile Processing @ MV](https://carejobs.now/jobs/el-camino-health/sterile-processing-tech-ii-ft-eves-sterile-processing-mv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mountain View, CA | $40.42 - $51.10 Hour | Dec 29 |
 | Endeavor Health | [Certified Sterile Processing Tech - Evenings](https://carejobs.now/jobs/endeavor-health/certified-sterile-processing-tech-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Skokie, IL | $21.10 - $30.60/hour | Dec 29 |
 | Endeavor Health | [Instrument Coordinator - Sterile Processing - Days](https://carejobs.now/jobs/endeavor-health/instrument-coordinator-sterile-processing-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Elmhurst, IL | $27.14 - $40.71/hour | Dec 29 |
@@ -195,7 +230,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | LifePoint Health | [Central Sterile Technician, Noncertified](https://carejobs.now/jobs/lifepoint-health/central-sterile-technician-noncertified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hickory and Clyde, NC |  | Dec 29 |
 | Malone Healthcare | [Sterile Processing Tech - Hermiston, OR](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-hermiston-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hermiston, OR | $1,552.12/week | Dec 29 |
 | Malone Healthcare | [Sterile Processing Tech - Lafayette, IN](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-lafayette-in?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, IN | $1,264.24/week | Dec 29 |
-| Malone Healthcare | [Sterile Processing Tech - Lexington, KY](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-lexington-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lexington, KY | $1,118.35/week | Dec 29 |
 | Malone Healthcare | [Sterile Processing Tech - Louisville, KY](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-louisville-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY | $1,139.88/week | Dec 29 |
 | Malone Healthcare | [Sterile Processing Tech - Madison, WI](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-madison-wi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Madison, WI | $1,224.71/week | Dec 29 |
 | Malone Healthcare | [Sterile Processing Tech - Ottumwa, IA](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-ottumwa-ia?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ottumwa, IA | $1,294.24/week | Dec 29 |
@@ -206,21 +240,17 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Moffitt Cancer Center | [Sterile Processing Tech - Full Time Days](https://carejobs.now/jobs/moffitt-cancer-center/sterile-processing-tech-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tampa, FL | $22.74 - $34.68/hour | Dec 29 |
 | Moffitt Cancer Center | [Sterile Processing Technician - Full Time Evenings](https://carejobs.now/jobs/moffitt-cancer-center/sterile-processing-technician-full-time-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tampa, FL | $22.74 - $34.68/hour | Dec 29 |
 | MultiCare Health System | [Sterile Processing Technician](https://carejobs.now/jobs/multicare-health-system/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tacoma, WA | $26.67 - $44.05/hour | Dec 29 |
-| O.R. Staffing Solutions | [Sterile Processing Tech (SPT)-SPD - Decorah, IA](https://carejobs.now/jobs/or-staffing-solutions/sterile-processing-tech-spt-spd-decorah-ia?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Decorah, IA |  | Dec 29 |
 | Ochsner Health | [Sterile Processing Decontamination Tech - OLG Orthopedic Hospital - PRN](https://carejobs.now/jobs/ochsner-health/sterile-processing-decontamination-tech-olg-orthopedic-hospital-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, LA |  | Dec 29 |
 | ProCare USA | [Travel Sterile Processing Tech - Syracuse, NY](https://carejobs.now/jobs/procare-usa/travel-sterile-processing-tech-syracuse-ny?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Syracuse, NY | $1033.2/wk | Dec 29 |
 | Revolution Healthcare Services | [Sterile Processing Tech: Sterile Processing Tech - Syracuse, NY](https://carejobs.now/jobs/revolution-healthcare-services/sterile-processing-tech-sterile-processing-tech-syracuse-ny?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Syracuse, NY | $16/hr | Dec 29 |
 | SSM Health | [Sterile Processing Technician Certified](https://carejobs.now/jobs/ssm-health/sterile-processing-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Richmond Heights and St. Louis, MO |  | Dec 29 |
 | Scripps Health | [Sterile Processing Tech (SPD) - Evenings - La Jolla](https://carejobs.now/jobs/scripps-health/sterile-processing-tech-spd-evenings-la-jolla?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | San Diego, CA | $29.46-$40.51/hr | Dec 29 |
 | Surgery Partners | [Sterile Processing Tech - PRN](https://carejobs.now/jobs/surgery-partners/sterile-processing-tech-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Durham, NC |  | Dec 29 |
-| TLC Nursing Associates | [Travel Certified Sterile Processing Tech Sterile Processing Tech - West Hollywood, CA](https://carejobs.now/jobs/tlc-nursing-associates/travel-certified-sterile-processing-tech-sterile-processing-tech-west-hollywood-ca?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | West Hollywood, CA | $1201/wk | Dec 29 |
-| Texas Health Resources | [Certified Sterile Processing Technician - Full Time, Evening Shift](https://carejobs.now/jobs/texas-health-resources/certified-sterile-processing-technician-full-time-evening-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Denton, TX |  | Dec 29 |
 | Trinity Health | [Sterile Processing Tech](https://carejobs.now/jobs/trinity-health/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Davenport, IA |  | Dec 29 |
 | UVA Health | [Sterile Processing Tech Cert](https://carejobs.now/jobs/uva-health/sterile-processing-tech-cert?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Manassas and Culpeper, VA | $20.25-$33.91/hr | Dec 29 |
 | Valley Health System (New Jersey) | [Certified Central Processing Tech, Sterile Processing Department, Per Diem, Day](https://carejobs.now/jobs/valley-health-system-nj/certified-central-processing-tech-sterile-processing-department-per-diem-day?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Paramus, NJ | $22.99 - $28.74/hour | Dec 29 |
 | Vanderbilt University Medical Center | [Sterile Processing Tech 2-Weekend-3rd Shift-VUH-$5000 Sign on Bonus](https://carejobs.now/jobs/vanderbilt-university-medical-center/sterile-processing-tech-2-weekend-3rd-shift-vuh-5000-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashville, TN |  | Dec 29 |
 | WVU Medicine | [CNT Sterile Instrument Tech](https://carejobs.now/jobs/wvu-medicine/cnt-sterile-instrument-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Martinsburg, WV |  | Dec 29 |
-| Wellspring One | [Travel Allied: Sterile Processing Tech - Decorah, IA](https://carejobs.now/jobs/wellspring-one/travel-allied-sterile-processing-tech-decorah-ia?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Decorah, IA | $1707/wk | Dec 29 |
 | Wellspring One | [Travel Allied: Sterile Processing Tech - Newton Lower Falls, MA](https://carejobs.now/jobs/wellspring-one/travel-allied-sterile-processing-tech-newton-lower-falls-ma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newton Lower Falls, MA | $1,195-$1,398/wk | Dec 29 |
 | iDEAL Hire | [Sterile Processing Tech - Spokane, WA](https://carejobs.now/jobs/ideal-hire/sterile-processing-tech-spokane-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spokane, WA | $1344/wk | Dec 29 |
 | Akron Children's | [Sterile Processing Specialist](https://carejobs.now/jobs/akron-childrens/sterile-processing-specialist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Akron, OH |  | Dec 28 |
@@ -229,8 +259,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Alliance Services Inc (ASI) | [Sterile Processing Tech Sterile Processing](https://carejobs.now/jobs/alliance-services-inc/sterile-processing-tech-sterile-processing?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Madison, WI | $1120/week | Dec 28 |
 | Archbold Medical Center | [Sterile Processing Tech I](https://carejobs.now/jobs/archbold-medical-center/sterile-processing-tech-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Thomasville, GA |  | Dec 28 |
 | Ascension | [Sterile Processing Technician](https://carejobs.now/jobs/ascension/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Manhattan, KS | $17.71-$24.85/hr | Dec 28 |
-| Ascension | [Technician Sterile Processing](https://carejobs.now/jobs/ascension/technician-sterile-processing?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Indianapolis, IN | $17.71-$24.85/hr | Dec 28 |
-| Banner Health | [Sterile Processing Technician III PHX Trauma](https://carejobs.now/jobs/banner-health/sterile-processing-technician-iii-phx-trauma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ |  | Dec 28 |
 | Bon Secours | [Certified Sterile Processing Technician (CSPT) - Harbour View Medical Center](https://carejobs.now/jobs/bon-secours/certified-sterile-processing-technician-cspt-harbour-view-medical-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Suffolk, VA | $19.03 - $28.54/hour | Dec 28 |
 | Carilion Clinic | [Giles Sterile Processing Technician](https://carejobs.now/jobs/carilion-clinic/giles-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pearisburg, VA | $17.39 - $24.35/hour | Dec 28 |
 | Carilion Clinic | [Sterile Processing Technician](https://carejobs.now/jobs/carilion-clinic/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Roanoke, VA | $17.39 - $24.35/hour | Dec 28 |
@@ -244,30 +272,3 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | NYU Langone Health | [Central Sterile Technician](https://carejobs.now/jobs/nyu-langone-health/central-sterile-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Brooklyn, NY | $65193.29/yr | Dec 28 |
 | OCLI Vision | [Sterile Processing Technician](https://carejobs.now/jobs/ocli-vision/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Norwalk, CT | $23-$26/hr | Dec 28 |
 | Ochsner Health | [Sterile Processing Tech - In House Agency - Days](https://carejobs.now/jobs/ochsner-health/sterile-processing-tech-in-house-agency-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Dec 28 |
-| Ochsner Health | [Sterile Processing Technician - Full-time - weekends 6am-630 pm - Jeff. Hwy. - New Orleans](https://carejobs.now/jobs/ochsner-health/sterile-processing-technician-full-time-weekends-6am-630-pm-jeff-hwy-new-orleans?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Dec 28 |
-| Penn State Health | [Sterile Processing Tech III - Surgical Services Sterile Proc](https://carejobs.now/jobs/penn-state-health/sterile-processing-tech-iii-surgical-services-sterile-proc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Enola, PA |  | Dec 28 |
-| Providence | [Sterile Processing Technician](https://carejobs.now/jobs/providence/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Olympia and Centralia, WA | $24.30-$37.10/hr | Dec 28 |
-| Revolution Healthcare Services | [Sterile Processing Tech: Sterile Processing Tech - Madison, WI](https://carejobs.now/jobs/revolution-healthcare-services/sterile-processing-tech-sterile-processing-tech-madison-wi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Madison, WI | $16/hr | Dec 28 |
-| Revolution Healthcare Services | [Sterile Processing Tech: Sterile Processing Tech - Mason City, IA](https://carejobs.now/jobs/revolution-healthcare-services/sterile-processing-tech-sterile-processing-tech-mason-city-ia?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mason City, IA | $16/hr | Dec 28 |
-| TRS Healthcare | [Travel Sterile Processing Tech - Emergency Room - Rapid City, SD](https://carejobs.now/jobs/trs-healthcare/travel-sterile-processing-tech-emergency-room-rapid-city-sd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rapid City, SD | $1495.74/wk | Dec 28 |
-| Texas Health Resources | [Certified Sterile Processing Technician - Full-Time, Evenings](https://carejobs.now/jobs/texas-health-resources/certified-sterile-processing-technician-full-time-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Worth, TX |  | Dec 28 |
-| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - Certified Sterile Processing Tech - Mason City, IA](https://carejobs.now/jobs/epic-travel-staffing/travel-certified-sterile-processing-tech-mason-city-ia?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mason City, IA | $1213-$1463/wk | Dec 28 |
-| University Health System - San Antonio | [Instrument Technician PRN](https://carejobs.now/jobs/university-health-system-san-antonio/instrument-technician-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Selma and San Antonio, TX | $18.6-$25/hr | Dec 28 |
-| ARMStaffing | [Travel Sterile Processing Tech Sterile Processing Tech - Baltimore, MD - $1313 Est. Wkly - Baltimore, MD](https://carejobs.now/jobs/armstaffing/travel-sterile-processing-tech-sterile-processing-tech-baltimore-md-1313-est-wkly?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD | $1313.5/wk | Dec 27 |
-| Cleveland Clinic | [Certified CS/SPD Technician](https://carejobs.now/jobs/cleveland-clinic/certified-cs-spd-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Twinsburg, OH |  | Dec 27 |
-| Richmond University Medical Center | [Central Sterile Tec](https://carejobs.now/jobs/richmond-university-medical-center/central-sterile-tec?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Staten Island, NY | $27.37-$35.75/hr | Dec 25 |
-| ARMStaffing | [Travel Sterile Processing Tech Sterile Processing Tech - Columbus, OH - $1223 Est. Wkly - Columbus, OH](https://carejobs.now/jobs/armstaffing/travel-sterile-processing-tech-sterile-processing-tech-columbus-oh-1223-est-wkly-columbus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbus, OH | $1223.8/wk | Dec 24 |
-| Bon Secours | [Certified Sterile Processing Technician - Maryview Medical Center - PRN](https://carejobs.now/jobs/bon-secours/certified-sterile-processing-technician-maryview-medical-center-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portsmouth, VA | $19.03 - $28.54/hour | Dec 24 |
-| Hartford HealthCare | [Sterile Processing Technician II](https://carejobs.now/jobs/hartford-healthcare/sterile-processing-technician-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Manchester, CT |  | Dec 24 |
-| Houston Methodist | [Sterile Processing Coordinator - Sugar Land, TX](https://carejobs.now/jobs/houston-methodist/sterile-processing-coordinator-sugar-land-tx?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Sugar Land, TX |  | Dec 24 |
-| Kaiser Permanente | [Sterile Processing Tech I (Temporary)](https://carejobs.now/jobs/kaiser-permanente/sterile-processing-tech-i-temporary?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Irwindale, CA | $29.67-$32.86/hr | Dec 24 |
-| Providence | [Sterile Processing Technician - Sterile Processing](https://carejobs.now/jobs/providence/sterile-processing-technician-sterile-processing?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hood River, OR | $20-$30.17/hr | Dec 24 |
-| Pullman Regional Hospital | [Central Sterile Technician 1](https://carejobs.now/jobs/pullman-regional-hospital/central-sterile-technician-1?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pullman, WA | $21.00-$31.50 Hourly | Dec 24 |
-| Scripps Health | [Lead Sterile Processing Tech (SPD) - Jefferson](https://carejobs.now/jobs/scripps-health/lead-sterile-processing-tech-spd-jefferson?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oceanside, CA | $30.32-$42.54/hr | Dec 24 |
-| Scripps Health | [Sterile Processing Tech (SPD) - Jefferson](https://carejobs.now/jobs/scripps-health/sterile-processing-tech-spd-jefferson?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oceanside, CA | $29.46-$40.51/hr | Dec 24 |
-| St. Luke's University Health Network | [Sterile Processing Technician (Per-Diem)](https://carejobs.now/jobs/st-lukes-university-health-network/sterile-processing-technician-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Orwigsburg, PA |  | Dec 24 |
-| Surgery Partners | [Sterile Processing Lead](https://carejobs.now/jobs/surgery-partners/sterile-processing-lead?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Durham, NC |  | Dec 24 |
-| UMass Memorial Health | [SPD Technician I or II, 40 Hours, Evenings](https://carejobs.now/jobs/umass-memorial-health/spd-technician-i-or-ii-40-hours-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Worcester, MA | $22.25-$37.27/hr | Dec 24 |
-| AdventHealth | [Certified Sterile Processing Tech](https://carejobs.now/jobs/adventhealth/certified-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Castle Rock, CO | $19.57 - $31.63/hour | Dec 23 |
-| Baptist Health (Kentucky) | [Sterile Processing Tech Dayshift](https://carejobs.now/jobs/baptist-health-kentucky/sterile-processing-tech-dayshift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Dec 23 |
-| Casa Colina Hospital and Centers for Healthcare | [Sterile Processing Technician](https://carejobs.now/jobs/casa-colina-hospital-and-centers-for-healthcare/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pomona, CA | $24-$28/hr | Dec 23 |

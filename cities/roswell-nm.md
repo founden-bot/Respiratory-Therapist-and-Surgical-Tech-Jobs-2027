@@ -5,9 +5,9 @@ description: "6 open respiratory therapist and surgical tech jobs in Roswell, Ne
 
 # Respiratory Therapist and Surgical Tech Jobs in Roswell, NM (2027)
 
-**6 open respiratory therapist and surgical tech jobs in Roswell, NM, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in New Mexico: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/new-mexico?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/new-mexico?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/new-mexico?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**6 open respiratory therapist and surgical tech jobs in Roswell, NM, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in New Mexico: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/new-mexico?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/new-mexico?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/new-mexico?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in New Mexico](../states/new-mexico.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 

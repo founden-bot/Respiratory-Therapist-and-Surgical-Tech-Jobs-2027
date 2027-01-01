@@ -5,15 +5,15 @@ description: "Open respiratory therapist and surgical tech jobs at Prime Healthc
 
 # Prime Healthcare: respiratory therapist and surgical tech jobs (2027)
 
-**16 open respiratory therapist and surgical tech jobs at Prime Healthcare on this list. Updated Dec 31, 2026.** [Prime Healthcare on CareJobs.Now](https://carejobs.now/employers/prime-healthcare?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**16 open respiratory therapist and surgical tech jobs at Prime Healthcare on this list. Updated Jan 1, 2027.** [Prime Healthcare on CareJobs.Now](https://carejobs.now/employers/prime-healthcare?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Registered Respiratory Therapist](https://carejobs.now/jobs/prime-healthcare/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, KS |  | Dec 17 |
+| [Registered Respiratory Therapist](https://carejobs.now/jobs/prime-healthcare/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lewiston and Rumford, ME |  | Dec 17 |
 | [Certified Respiratory Therapist](https://carejobs.now/jobs/prime-healthcare/certified-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bridgton, ME |  | Dec 16 |
 | [Lead Central Sterile Tech - Medical Supplies](https://carejobs.now/jobs/prime-healthcare/lead-central-sterile-tech-medical-supplies?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Passaic, NJ |  | Dec 16 |
 | [Certified Surgical Technologist](https://carejobs.now/jobs/prime-healthcare/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, KS |  | Dec 15 |

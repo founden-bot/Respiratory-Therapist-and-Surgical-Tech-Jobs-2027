@@ -5,20 +5,21 @@ description: "Open respiratory therapist and surgical tech jobs at Trinity Healt
 
 # Trinity Health: respiratory therapist and surgical tech jobs (2027)
 
-**37 open respiratory therapist and surgical tech jobs at Trinity Health on this list. Updated Dec 31, 2026.** [Trinity Health on CareJobs.Now](https://carejobs.now/employers/trinity-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**36 open respiratory therapist and surgical tech jobs at Trinity Health on this list. Updated Jan 1, 2027.** [Trinity Health on CareJobs.Now](https://carejobs.now/employers/trinity-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Surgical Tech-Sign on Bonus $7,500](https://carejobs.now/jobs/trinity-health/surgical-tech-sign-on-bonus-7-500?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Westerville and New Albany, OH | $24.51 - $40.44 per hour | Dec 31 |
+| [Surgical Technologist-Inpatient Surgery-Sign on Bonus $7,500](https://carejobs.now/jobs/trinity-health/surgical-technologist-inpatient-surgery-sign-on-bonus-7-500?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbus, OH |  | Dec 31 |
 | [Central Processing Technician](https://carejobs.now/jobs/trinity-health/central-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pontiac, MI |  | Dec 30 |
 | [Central Sterile Processing Technician](https://carejobs.now/jobs/trinity-health/central-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pontiac, MI |  | Dec 30 |
 | [Registered Respiratory Therapist Endoscopy](https://carejobs.now/jobs/trinity-health/registered-respiratory-therapist-endoscopy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Dec 30 |
-| [SO\_FirstChoice Surgical Technologist\_T2517-3](https://carejobs.now/jobs/trinity-health/so-firstchoice-surgical-technologist-t2517-3?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grand Rapids, MI |  | Dec 30 |
 | [Travel Respiratory Therapist, RT](https://carejobs.now/jobs/trinity-health/travel-respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Waterbury, Hartford and 1 more, CT |  | Dec 30 |
-| [Respiratory Therapist](https://carejobs.now/jobs/trinity-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Maywood, Melrose Park and 1 more, IL |  | Dec 29 |
+| [Respiratory Therapist](https://carejobs.now/jobs/trinity-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mishawaka and Plymouth, IN |  | Dec 29 |
 | [Sterile Processing Tech](https://carejobs.now/jobs/trinity-health/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Davenport, IA |  | Dec 29 |
 | [Surgical Technologist Weekends](https://carejobs.now/jobs/trinity-health/surgical-technologist-weekends?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grand Rapids, MI |  | Dec 29 |
 | [Travel Surgical Technologist, CST](https://carejobs.now/jobs/trinity-health/travel-surgical-technologist-cst?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilmington, DE | $50-$55/hr | Dec 29 |
@@ -31,10 +32,8 @@ description: "Open respiratory therapist and surgical tech jobs at Trinity Healt
 | [Travel Respiratory Therapist, RRT](https://carejobs.now/jobs/trinity-health/travel-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Dec 23 |
 | [Central Services Technician](https://carejobs.now/jobs/trinity-health/central-services-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Syracuse, NY | $22.25 - $36.90/hour | Dec 21 |
 | [Central Sterile & Reprocessing Tech](https://carejobs.now/jobs/trinity-health/central-sterile-reprocessing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chelsea, MI |  | Dec 18 |
-| [Operating Room Tech - St. Peter's Hospital](https://carejobs.now/jobs/trinity-health/operating-room-tech-st-peter-s-hospital?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Albany, NY | $27.15 - $35.75/hour | Dec 18 |
 | [OR Scrub Tech](https://carejobs.now/jobs/trinity-health/or-scrub-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Davenport and West Des Moines, IA |  | Dec 16 |
 | [Certified Surgical Technician](https://carejobs.now/jobs/trinity-health/certified-surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Germantown, MD | $26.62 - $41.31/hour | Dec 15 |
-| [Central Sterile Supply Tech](https://carejobs.now/jobs/trinity-health/central-sterile-supply-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Waterbury, CT | $18.05-$25.60 per hour | Dec 13 |
 | [Certified Surgical Technologist](https://carejobs.now/jobs/trinity-health/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hartford, CT |  | Dec 13 |
 | [Surgical Technologist](https://carejobs.now/jobs/trinity-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Waterbury, CT |  | Dec 11 |
 | [Travel Surgical Technologist, ST, CST](https://carejobs.now/jobs/trinity-health/travel-surgical-technologist-st-cst?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boise, ID |  | Dec 11 |

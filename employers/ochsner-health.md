@@ -5,17 +5,14 @@ description: "Open respiratory therapist and surgical tech jobs at Ochsner Healt
 
 # Ochsner Health: respiratory therapist and surgical tech jobs (2027)
 
-**15 open respiratory therapist and surgical tech jobs at Ochsner Health on this list. Updated Dec 31, 2026.** [Ochsner Health on CareJobs.Now](https://carejobs.now/employers/ochsner-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**11 open respiratory therapist and surgical tech jobs at Ochsner Health on this list. Updated Jan 1, 2027.** [Ochsner Health on CareJobs.Now](https://carejobs.now/employers/ochsner-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Registered Respiratory Therapist (RRT/CRT)-NICU-PRN](https://carejobs.now/jobs/ochsner-health/registered-respiratory-therapist-rrt-crt-nicu-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Nov 10 |
-| [Respiratory Therapist (NICU Baptist) - NIGHTS](https://carejobs.now/jobs/ochsner-health/respiratory-therapist-nicu-baptist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Jan 23, 2026 |
-| [Respiratory Therapist - Baptist - NICU - Night Shift](https://carejobs.now/jobs/ochsner-health/respiratory-therapist-baptist-nicu-night-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Jan 23, 2026 |
 | [Sterile Processing Decontamination Tech - OLG Orthopedic Hospital - PRN](https://carejobs.now/jobs/ochsner-health/sterile-processing-decontamination-tech-olg-orthopedic-hospital-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, LA |  | Dec 29 |
 | [Adult Respiratory Therapist (CRT/RRT)-Days](https://carejobs.now/jobs/ochsner-health/adult-respiratory-therapist-crt-rrt-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Dec 28 |
 | [Adult Respiratory Therapist (CRT/RRT)-Nights](https://carejobs.now/jobs/ochsner-health/adult-respiratory-therapist-crt-rrt-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Dec 28 |
@@ -26,5 +23,4 @@ description: "Open respiratory therapist and surgical tech jobs at Ochsner Healt
 | [Surgical Technician - Elmwood Orthopedic Hospital - F/T, NO Call, NO Weekends, NO Holidays](https://carejobs.now/jobs/ochsner-health/surgical-technician-elmwood-orthopedic-hospital-f-t-no-call-no-weekends-no-holidays?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Dec 22 |
 | [Surgical Tech - OLGMC Labor and Delivery - Full Time Nights](https://carejobs.now/jobs/ochsner-health/surgical-tech-olgmc-labor-and-delivery-full-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, LA |  | Dec 21 |
 | [Respiratory Therapist (CRT/RRT)](https://carejobs.now/jobs/ochsner-health/respiratory-therapist-crt-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Butler, AL |  | Dec 17 |
-| [DME- Respiratory Therapist -(CRT/RRT)](https://carejobs.now/jobs/ochsner-health/dme-respiratory-therapist-crt-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Meridian, MS |  | Dec 14 |
 | [Respiratory Therapist (CRT/RRT)- PRN](https://carejobs.now/jobs/ochsner-health/respiratory-therapist-crt-rrt-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Butler, AL |  | Dec 7 |

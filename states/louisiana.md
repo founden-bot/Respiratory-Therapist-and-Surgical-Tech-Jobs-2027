@@ -1,55 +1,55 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Louisiana (2027)"
-description: "266 open respiratory therapist and surgical tech jobs in Louisiana, at Ochsner Health, FMOL Health, LCMC Health and others, with the pay each posting states. Updated every day."
+description: "268 open respiratory therapist and surgical tech jobs in Louisiana, at Ochsner Health, LCMC Health, Ochsner LSU Health System of North Louisiana and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Louisiana (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [New Orleans](../cities/new-orleans-la.md) (18), [Shreveport](../cities/shreveport-la.md) (14), [Alexandria](../cities/alexandria-la.md) (11), [Covington](../cities/covington-la.md) (9), [Lafayette](../cities/lafayette-la.md) (9), [Marrero](../cities/marrero-la.md) (8), [Metairie](../cities/metairie-la.md) (7), [Lake Charles](../cities/lake-charles-la.md) (6)
+By city: [New Orleans](../cities/new-orleans-la.md) (17), [Shreveport](../cities/shreveport-la.md) (14), [Alexandria](../cities/alexandria-la.md) (12), [Covington](../cities/covington-la.md) (12), [Lafayette](../cities/lafayette-la.md) (8), [Marrero](../cities/marrero-la.md) (8), [Lake Charles](../cities/lake-charles-la.md) (6), [Metairie](../cities/metairie-la.md) (5)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (175), [Surgical technologists](#surgical-technologists) (63), [Sterile processing technicians](#sterile-processing-technicians) (28)
+Jump to: [Respiratory therapists](#respiratory-therapists) (178), [Surgical technologists](#surgical-technologists) (62), [Sterile processing technicians](#sterile-processing-technicians) (28)
 
 ## Respiratory therapists
 
-**175 open in Louisiana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $50.00 and $65.00, with $63.01 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**178 open in Louisiana. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $50.00 and $65.00, with $63.01 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Ochsner Health | [Registered Respiratory Therapist (RRT/CRT)-NICU-PRN](https://carejobs.now/jobs/ochsner-health/registered-respiratory-therapist-rrt-crt-nicu-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Nov 10 |
-| Ochsner Health | [Respiratory Therapist - Baptist - NICU - Night Shift](https://carejobs.now/jobs/ochsner-health/respiratory-therapist-baptist-nicu-night-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Jan 23, 2026 |
-| Ochsner Health | [Respiratory Therapist (NICU Baptist) - NIGHTS](https://carejobs.now/jobs/ochsner-health/respiratory-therapist-nicu-baptist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Jan 23, 2026 |
+| Gifted Healthcare | [Local Respiratory Registered Respiratory Therapist - Alexandria, LA](https://carejobs.now/jobs/gifted-healthcare/local-respiratory-registered-respiratory-therapist-alexandria-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA |  | Jan 1 |
+| Gifted Healthcare | [Local Respiratory Registered Respiratory Therapist - Covington, LA](https://carejobs.now/jobs/gifted-healthcare/local-respiratory-registered-respiratory-therapist-covington-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Covington, LA |  | Jan 1 |
+| Gifted Healthcare | [Local Respiratory Registered Respiratory Therapist - New Orleans, LA](https://carejobs.now/jobs/gifted-healthcare/local-respiratory-registered-respiratory-therapist-new-orleans-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Jan 1 |
+| AHS Staffing | [TRAVEL - RRT Respiratory (754) / Rapides / 6A-6P Apvl. to offer 48hrs](https://carejobs.now/jobs/ahs-staffing/travel-rrt-respiratory-754-rapides-6a-6p-apvl-to-offer-48hrs?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA |  | Jan 1 |
+| Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA |  | Jan 1 |
+| ADN Healthcare | [Travel Respiratory Therapist - Neonatal ICU Respiratory Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-respiratory-therapist-neonatal-icu-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA | $1,361-$3,307/wk | Jan 1 |
+| Convergence Medical Staffing | [Travel Registered Respiratory Therapist - Respiratory Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-registered-respiratory-therapist-respiratory-therapy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA | $1,410-$3,090/wk | Jan 1 |
+| Trustaff | [Respiratory Therapist (CRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans and Baton Rouge, LA | $1,470-$2,930/wk | Jan 1 |
+| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Covington and Alexandria, LA | $1,470-$3,617/wk | Jan 1 |
+| Anders Group | [Travel Respiratory Therapist](https://carejobs.now/jobs/anders-group/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans and Alexandria, LA |  | Jan 1 |
+| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA |  | Dec 31 |
 | Lake Charles Memorial Health System | [Respiratory Therapist / Days](https://carejobs.now/jobs/lake-charles-memorial-health-system/respiratory-therapist-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lake Charles, LA |  | Dec 31 |
-| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Covington and Alexandria, LA | $1,470-$3,357/wk | Dec 31 |
-| Trustaff | [Respiratory Therapist (CRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans and Baton Rouge, LA | $1,523-$2,930/wk | Dec 30 |
+| Atlas MedStaff | [Respiratory Therapist: NICU](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-nicu?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria and Marrero, LA |  | Dec 31 |
 | AHS Staffing | [Respiratory / Neuro Diagnostics - RRT @ Ochsner American Legion Hospital](https://carejobs.now/jobs/ahs-staffing/respiratory-neuro-diagnostics-rrt-ochsner-american-legion-hospital?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jennings, LA |  | Dec 30 |
 | AHS Staffing | [Respiratory Therapist-dAYS](https://carejobs.now/jobs/ahs-staffing/respiratory-therapist-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baton Rouge, LA |  | Dec 30 |
-| ADN Healthcare | [Travel Respiratory Therapist - Neonatal ICU Respiratory Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-respiratory-therapist-neonatal-icu-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA | $1,361-$3,307/wk | Dec 30 |
-| Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA |  | Dec 30 |
-| Gifted Healthcare | [Local Respiratory Certified Respiratory Therapist - Metairie, LA](https://carejobs.now/jobs/gifted-healthcare/local-respiratory-certified-respiratory-therapist-metairie-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Metairie, LA |  | Dec 30 |
-| Gifted Healthcare | [PRN Respiratory Registered Respiratory Therapist - Hammond, LA](https://carejobs.now/jobs/gifted-healthcare/prn-respiratory-registered-respiratory-therapist-hammond-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hammond, LA |  | Dec 30 |
-| Gifted Healthcare | [Travel Respiratory Registered Respiratory Therapist - Alexandria, LA](https://carejobs.now/jobs/gifted-healthcare/travel-respiratory-registered-respiratory-therapist-alexandria-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA |  | Dec 30 |
-| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA |  | Dec 30 |
+| Anders Group | [Travel Certified Respiratory Therapist](https://carejobs.now/jobs/anders-group/travel-certified-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Metairie, LA |  | Dec 30 |
 | Malone Healthcare | [Respiratory Therapist - Shreveport, LA](https://carejobs.now/jobs/malone-healthcare/respiratory-therapist-shreveport-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA | $2,448.01/week | Dec 30 |
-| Convergence Medical Staffing | [Travel Registered Respiratory Therapist - Respiratory Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-registered-respiratory-therapist-respiratory-therapy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA | $1,410-$3,090/wk | Dec 30 |
 | Amare Medical Network | [Travel Respiratory Therapist - Registered Respiratory Therapist (RRT)](https://carejobs.now/jobs/amare-medical-network/travel-respiratory-therapist-registered-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Metairie, LA | $46.58-$79.44/hr | Dec 30 |
-| Anders Group | [Travel Respiratory Therapist](https://carejobs.now/jobs/anders-group/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans and Alexandria, LA |  | Dec 30 |
+| Atlas MedStaff | [Respiratory Therapist: Respiratory Therapist](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Covington and New Orleans, LA |  | Dec 30 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - New Orleans, LA](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-new-orleans-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA | $2086/wk | Dec 30 |
 | Lake Charles Memorial Health System | [Respiratory Therapist / PRN](https://carejobs.now/jobs/lake-charles-memorial-health-system/respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lake Charles, LA |  | Dec 30 |
 | iDEAL Hire | [Respiratory Therapist - Alexandria, LA](https://carejobs.now/jobs/ideal-hire/respiratory-therapist-alexandria-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA | $2016/wk | Dec 30 |
 | LCMC Health | [Respiratory Therapist (RRT/CRT) PRN Days](https://carejobs.now/jobs/lcmc-health/respiratory-therapist-rrt-crt-prn-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Marrero, LA |  | Dec 30 |
 | LCMC Health | [Respiratory Therapist (RRT/CRT) – PRN Variable Schedule](https://carejobs.now/jobs/lcmc-health/respiratory-therapist-rrt-crt-prn-variable-schedule?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Marrero, LA |  | Dec 30 |
 | Wellspring One | [Travel Allied: Respiratory Therapist - Alexandria, LA](https://carejobs.now/jobs/wellspring-one/travel-allied-respiratory-therapist-alexandria-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA | $2040/wk | Dec 30 |
-| Anders Group | [Travel Certified Respiratory Therapist](https://carejobs.now/jobs/anders-group/travel-certified-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Metairie, LA |  | Dec 29 |
+| TRS Healthcare | [Travel Registered Respiratory Therapist - General - Covington, LA](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-covington-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Covington, LA | $2293.92/wk | Dec 29 |
+| TRS Healthcare | [Travel Certified Respiratory Therapist - General - New Orleans, LA](https://carejobs.now/jobs/trs-healthcare/travel-certified-respiratory-therapist-general-new-orleans-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA | $2116.44/wk | Dec 29 |
 | Malone Healthcare | [Respiratory Therapist - Alexandria, LA](https://carejobs.now/jobs/malone-healthcare/respiratory-therapist-alexandria-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA | $1,626-$1,966/wk | Dec 29 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - NICU - Shreveport, LA](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-nicu-shreveport-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA |  | Dec 29 |
-| Atlas MedStaff | [Respiratory Therapist: NICU](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-nicu?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria and Marrero, LA |  | Dec 29 |
-| Atlas MedStaff | [Respiratory Therapist: Respiratory Therapist](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Dec 29 |
 | Ochsner LSU Health System of North Louisiana | [Respiratory Therapist - Respiratory](https://carejobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/respiratory-therapist-respiratory?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Monroe, LA |  | Dec 29 |
 | St. Tammany Health System | [Respiratory Therapist CRT/RRT - Full Time (Day Shift)](https://carejobs.now/jobs/st-tammany-health-system/respiratory-therapist-crt-rrt-full-time-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Covington, LA |  | Dec 29 |
 | St. Tammany Health System | [Respiratory Therapist - Full Time (RRT/CRT) (Day Shift)](https://carejobs.now/jobs/st-tammany-health-system/respiratory-therapist-full-time-rrt-crt-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Covington, LA |  | Dec 29 |
@@ -58,16 +58,13 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (175), [Surgical tech
 | Ochsner Health | [Adult Respiratory Therapist (CRT/RRT)-Nights](https://carejobs.now/jobs/ochsner-health/adult-respiratory-therapist-crt-rrt-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Dec 28 |
 | Ochsner Health | [Pediatric Respiratory Therapist (CRT/RRT)-Days](https://carejobs.now/jobs/ochsner-health/pediatric-respiratory-therapist-crt-rrt-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Dec 28 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Alexandria, LA](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-alexandria-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alexandria, LA | $1,485-$1,878/wk | Dec 24 |
-| TRS Healthcare | [Travel Certified Respiratory Therapist - General - Metairie, LA](https://carejobs.now/jobs/trs-healthcare/travel-certified-respiratory-therapist-general-metairie-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Metairie, LA | $2116.44/wk | Dec 23 |
 | BridgePoint Continuing Care Hospital - WJMC Campus | [6 Month Respiratory Therapist RT Contract](https://carejobs.now/jobs/bridgepoint-continuing-care-hospital-wjmc-campus/6-month-respiratory-therapist-rt-contract?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Marrero, LA | $50/hr | Dec 23 |
 | LCMC Health | [Respiratory Therapist Assistant PRN](https://carejobs.now/jobs/lcmc-health/respiratory-therapist-assistant-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Metairie, LA |  | Dec 23 |
 | Quipt Home Medical | [Respiratory Therapist](https://carejobs.now/jobs/quipt-home-medical/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baton Rouge, LA |  | Dec 22 |
-| FMOL Health | [Registered Respiratory Therapist 1 Gonzales](https://carejobs.now/jobs/fmol-health/registered-respiratory-therapist-1-gonzales?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gonzales, LA |  | Dec 21 |
-| Advantis Medical | [Travel Registered Respiratory Therapist - Lafayette, LA](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-lafayette-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, LA | $1802/wk | Dec 21 |
 
 ## Surgical technologists
 
-**63 open in Louisiana. Updated Dec 31, 2026.** The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**62 open in Louisiana. Updated Jan 1, 2027.** The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -103,12 +100,12 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (175), [Surgical tech
 
 ## Sterile processing technicians
 
-**28 open in Louisiana. Updated Dec 31, 2026.** The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**28 open in Louisiana. Updated Jan 1, 2027.** The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/louisiana?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Trustaff | [Sterile Processing Tech](https://carejobs.now/jobs/trustaff/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA | $1,068-$1,830/wk | Dec 30 |
-| TGL MedStaff | [Travel Sterile Processing Tech (SPT)](https://carejobs.now/jobs/tgl-medstaff/travel-sterile-processing-tech-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA | $529-$1,149/wk | Dec 30 |
+| TGL MedStaff | [Travel Sterile Processing Tech (SPT)](https://carejobs.now/jobs/tgl-medstaff/travel-sterile-processing-tech-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA | $528-$1,312/wk | Jan 1 |
+| Trustaff | [Sterile Processing Tech](https://carejobs.now/jobs/trustaff/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA | $1,068-$1,830/wk | Dec 31 |
 | Ochsner Health | [Sterile Processing Decontamination Tech - OLG Orthopedic Hospital - PRN](https://carejobs.now/jobs/ochsner-health/sterile-processing-decontamination-tech-olg-orthopedic-hospital-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, LA |  | Dec 29 |
 | FMOL Health | [Sterile Processing Technician 2](https://carejobs.now/jobs/fmol-health/sterile-processing-technician-2?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, LA |  | Dec 28 |
 | Ochsner Health | [Sterile Processing Tech - In House Agency - Days](https://carejobs.now/jobs/ochsner-health/sterile-processing-tech-in-house-agency-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, LA |  | Dec 28 |

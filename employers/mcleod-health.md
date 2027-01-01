@@ -5,17 +5,17 @@ description: "Open respiratory therapist and surgical tech jobs at McLeod Health
 
 # McLeod Health: respiratory therapist and surgical tech jobs (2027)
 
-**8 open respiratory therapist and surgical tech jobs at McLeod Health on this list. Updated Dec 31, 2026.** [McLeod Health on CareJobs.Now](https://carejobs.now/employers/mcleod-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**8 open respiratory therapist and surgical tech jobs at McLeod Health on this list. Updated Jan 1, 2027.** [McLeod Health on CareJobs.Now](https://carejobs.now/employers/mcleod-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Medical Surgical Technician - Coast - Medical Surgical](https://carejobs.now/jobs/mcleod-health/medical-surgical-technician-coast-medical-surgical?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Little River and Myrtle Beach, SC |  | Dec 31 |
+| [Medical Surgical Technician -(PRN)- Observation](https://carejobs.now/jobs/mcleod-health/medical-surgical-technician-prn-observation?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Little River, SC |  | Dec 31 |
 | [Medical Surgical Technician (FT) Emergency Services](https://carejobs.now/jobs/mcleod-health/medical-surgical-technician-ft-emergency-services?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Loris, SC |  | Dec 30 |
-| [Medical Surgical Technician PRN 3rd Medical Surgical Unit](https://carejobs.now/jobs/mcleod-health/medical-surgical-technician-prn-3rd-medical-surgical-unit?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Loris, SC |  | Dec 29 |
-| [Medical Surgical Technician, PRN, Medical, Seacoast](https://carejobs.now/jobs/mcleod-health/medical-surgical-technician-prn-medical-seacoast?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Little River, SC |  | Dec 29 |
 | [Respiratory Therapist (FT Nights) - Cheraw](https://carejobs.now/jobs/mcleod-health/respiratory-therapist-ft-nights-cheraw?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cheraw, SC |  | Dec 29 |
 | [Respiratory Therapist (PRN) - Cheraw](https://carejobs.now/jobs/mcleod-health/respiratory-therapist-prn-cheraw?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cheraw, SC |  | Dec 29 |
 | [Respiratory Therapist - Registered - Nights](https://carejobs.now/jobs/mcleod-health/respiratory-therapist-registered-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Florence, SC |  | Dec 22 |

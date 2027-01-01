@@ -7,23 +7,23 @@ description: "68 open respiratory therapist and surgical tech jobs in Nevada, at
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Reno](../cities/reno-nv.md) (24), [Las Vegas](../cities/las-vegas-nv.md) (14)
+By city: [Reno](../cities/reno-nv.md) (25), [Las Vegas](../cities/las-vegas-nv.md) (14)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (32), [Surgical technologists](#surgical-technologists) (25), [Sterile processing technicians](#sterile-processing-technicians) (11)
+Jump to: [Respiratory therapists](#respiratory-therapists) (33), [Surgical technologists](#surgical-technologists) (24), [Sterile processing technicians](#sterile-processing-technicians) (11)
 
 ## Respiratory therapists
 
-**32 open in Nevada. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $38.06 and $42.61, with $40.88 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**33 open in Nevada. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.06 and $42.61, with $40.88 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Las Vegas and Reno, NV | $1,470-$3,357/wk | Dec 31 |
-| Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV |  | Dec 30 |
-| Amergis Healthcare Staffing | [Respiratory Therapist (RT)](https://carejobs.now/jobs/amergis/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV |  | Dec 30 |
+| Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV |  | Jan 1 |
+| Amergis Healthcare Staffing | [Respiratory Therapist (RT)](https://carejobs.now/jobs/amergis/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV |  | Jan 1 |
+| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Las Vegas and Reno, NV | $1,470-$3,617/wk | Jan 1 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Reno, NV - $2418 Est. Wkly - Reno, NV](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-reno-nv-2418-est-wkly-reno-nv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV | $2418.8/wk | Dec 24 |
 | Renown Health | [Clinical Respiratory Therapist - Peds Specialty](https://carejobs.now/jobs/renown-health/clinical-respiratory-therapist-peds-specialty?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV | $36.12-$49.09/hr | Dec 24 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Reno, NV](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-reno-nv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV | $2719.68/wk | Dec 23 |
@@ -46,16 +46,17 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (32), [Surgical techn
 | Banner Health | [Registered Respiratory Therapist Part-Time](https://carejobs.now/jobs/banner-health/registered-respiratory-therapist-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fallon, NV |  | Oct 26 |
 | Kalesta Healthcare Group | [Respiratory Therapist (Relocation to Seattle)](https://carejobs.now/jobs/kalesta-healthcare-group/respiratory-therapist-relocation-to-seattle?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Las Vegas, NV | $60/hr | Oct 18 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Reno, NV](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-reno-nv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV | $2197/wk | Sep 25 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Registered Respiratory Therapist - Reno, NV](https://carejobs.now/jobs/epic-travel-staffing/travel-registered-respiratory-therapist-reno-nv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV | $2307-$2557/wk | Sep 25 |
 | LifePoint Health | [Respiratory Therapist (RRT or CRT)](https://carejobs.now/jobs/lifepoint-health/respiratory-therapist-rrt-or-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Elko, NV |  | Jan 12, 2026 |
 
 ## Surgical technologists
 
-**25 open in Nevada. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $35.75 and $40.70, with $37.69 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**24 open in Nevada. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $35.75 and $40.70, with $37.69 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Health Advocates Network | [Surgical Tech](https://carejobs.now/jobs/health-advocates-network/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV |  | Jan 1 |
 | ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Las Vegas, NV - $3027 Est. Wkly - Las Vegas, NV](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-las-vegas-nv-3027-est-wkly-las-vegas-nv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Las Vegas, NV | $3027.85/wk | Dec 31 |
-| Health Advocates Network | [Surgical Tech](https://carejobs.now/jobs/health-advocates-network/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV |  | Dec 30 |
 | UnitedHealth Group | [Surgical Technologist](https://carejobs.now/jobs/unitedhealth-group/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Las Vegas, NV | $20-$37/hr | Dec 29 |
 | Renown Health | [Surgical Technician](https://carejobs.now/jobs/renown-health/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV | $29.71-$40.39/hr | Dec 28 |
 | Renown Health | [Surgical Technologist-OR-Trauma](https://carejobs.now/jobs/renown-health/surgical-technologist-or-trauma?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV | $31.19-$42.41/hr | Dec 28 |
@@ -65,7 +66,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (32), [Surgical techn
 | Universal Health Services | [OR/Surgical Tech (Certified)](https://carejobs.now/jobs/universal-health-services/or-surgical-tech-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Las Vegas, NV | $30.75-$40.75/hr | Dec 11 |
 | Universal Health Services | [SCRUB TECH, CVOR, Full Time $5,000 SIGN ON BONUS](https://carejobs.now/jobs/universal-health-services/scrub-tech-cvor-full-time-5-000-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV | $54/hr | Dec 11 |
 | NURSES Etc Staffing | [Surgical Technologist - NV](https://carejobs.now/jobs/nurses-etc-staffing/surgical-technologist-nv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nevada |  | Nov 23 |
-| Cross Country Healthcare | [Travel Certified Operating Room Tech - Elko, NV](https://carejobs.now/jobs/cross-country-healthcare/travel-certified-operating-room-tech-elko-nv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Elko, NV | $1979/wk | Nov 18 |
 | Carson Tahoe Health | [Surgical Technologist per Diem](https://carejobs.now/jobs/carson-tahoe-health/surgical-technologist-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Carson City, NV |  | Nov 12 |
 | Renown Health | [Surgical Technologist-Specialty Rep](https://carejobs.now/jobs/renown-health/surgical-technologist-specialty-rep?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Reno, NV | $33.73-$44.53/hr | Oct 8 |
 | CommonSpirit Health | [Certified Surgical Technologist Cardiovascular](https://carejobs.now/jobs/commonspirit-health/certified-surgical-technologist-cardiovascular?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Henderson, NV | $38.44-$53.28/hr | Sep 8 |
@@ -77,7 +77,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (32), [Surgical techn
 
 ## Sterile processing technicians
 
-**11 open in Nevada. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $23.86 and $26.72, with $25.00 in the middle. The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**11 open in Nevada. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $23.86 and $26.72, with $25.00 in the middle. The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

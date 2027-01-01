@@ -5,16 +5,16 @@ description: "14 open respiratory therapist and surgical tech jobs in Las Vegas,
 
 # Respiratory Therapist and Surgical Tech Jobs in Las Vegas, NV (2027)
 
-**14 open respiratory therapist and surgical tech jobs in Las Vegas, NV, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Nevada: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**14 open respiratory therapist and surgical tech jobs in Las Vegas, NV, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Nevada: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Nevada](../states/nevada.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,470-$3,617/wk | Jan 1 |
 | ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Las Vegas, NV - $3027 Est. Wkly - Las Vegas, NV](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-las-vegas-nv-3027-est-wkly-las-vegas-nv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $3027.85/wk | Dec 31 |
-| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,470-$3,357/wk | Dec 31 |
 | UnitedHealth Group | [Surgical Technologist](https://carejobs.now/jobs/unitedhealth-group/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $20-$37/hr | Dec 29 |
 | UnitedHealth Group | [Sterile Processing Tech](https://carejobs.now/jobs/unitedhealth-group/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $18 - $32 per hour | Dec 23 |
 | Lincare | [Respiratory Therapist](https://carejobs.now/jobs/lincare/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 22 |

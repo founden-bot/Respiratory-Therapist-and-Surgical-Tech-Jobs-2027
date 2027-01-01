@@ -5,15 +5,15 @@ description: "12 open respiratory therapist and surgical tech jobs in Little Roc
 
 # Respiratory Therapist and Surgical Tech Jobs in Little Rock, AR (2027)
 
-**12 open respiratory therapist and surgical tech jobs in Little Rock, AR, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Arkansas: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/arkansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/arkansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/arkansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**12 open respiratory therapist and surgical tech jobs in Little Rock, AR, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arkansas: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/arkansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/arkansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/arkansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Arkansas](../states/arkansas.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Trustaff | [Sterile Processing Tech](https://carejobs.now/jobs/trustaff/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,068-$1,830/wk | Dec 30 |
+| Trustaff | [Sterile Processing Tech](https://carejobs.now/jobs/trustaff/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,068-$1,830/wk | Dec 31 |
 | Baptist Health (Arkansas) | [CRT or RRT Respiratory Care Practitioner I-Respiratory Care](https://carejobs.now/jobs/baptist-health-arkansas/crt-or-rrt-respiratory-care-practitioner-i-respiratory-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 23 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Tech - Little Rock, AR](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-tech-little-rock-ar?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1407/wk | Dec 22 |
 | Baptist Health (Arkansas) | [RRT Respiratory Care Practitioner I-Respiratory Care](https://carejobs.now/jobs/baptist-health-arkansas/rrt-respiratory-care-practitioner-i-respiratory-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 21 |

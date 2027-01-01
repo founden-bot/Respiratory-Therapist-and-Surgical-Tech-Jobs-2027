@@ -5,24 +5,24 @@ description: "24 open respiratory therapist and surgical tech jobs in Boise, Ida
 
 # Respiratory Therapist and Surgical Tech Jobs in Boise, ID (2027)
 
-**24 open respiratory therapist and surgical tech jobs in Boise, ID, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Idaho: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/idaho?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/idaho?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/idaho?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**24 open respiratory therapist and surgical tech jobs in Boise, ID, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Idaho: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/idaho?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/idaho?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/idaho?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Idaho](../states/idaho.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| ADN Healthcare | [Travel Respiratory Therapist - Neonatal ICU Respiratory Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-respiratory-therapist-neonatal-icu-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,361-$3,307/wk | Dec 30 |
-| AHS Staffing | [Respiratory Therapist](https://carejobs.now/jobs/ahs-staffing/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
-| Converdia Health Staffing | [Travel Respiratory Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,298-$3,732/wk | Dec 30 |
-| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
-| Health Advocates Network | [Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
-| Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
-| THP Healthcare Staffing | [Travel Respiratory Therapy - Registered Respiratory Therapist](https://carejobs.now/jobs/thp-healthcare-staffing/travel-respiratory-therapy-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,443-$3,651/wk | Dec 30 |
+| ADN Healthcare | [Travel Respiratory Therapist - Neonatal ICU Respiratory Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-respiratory-therapist-neonatal-icu-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,361-$3,307/wk | Jan 1 |
+| AHS Staffing | [Respiratory Therapist](https://carejobs.now/jobs/ahs-staffing/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
+| Converdia Health Staffing | [Travel Respiratory Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,298-$3,732/wk | Jan 1 |
+| Health Advocates Network | [Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
+| Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
+| THP Healthcare Staffing | [Travel Respiratory Therapy - Registered Respiratory Therapist](https://carejobs.now/jobs/thp-healthcare-staffing/travel-respiratory-therapy-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,443-$3,651/wk | Jan 1 |
+| Trustaff | [Respiratory Therapist (CRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,470-$2,930/wk | Jan 1 |
+| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 31 |
 | Trinity Health | [Registered Respiratory Therapist Endoscopy](https://carejobs.now/jobs/trinity-health/registered-respiratory-therapist-endoscopy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
 | Trinity Health | [Travel Respiratory Therapist, RT](https://carejobs.now/jobs/trinity-health/travel-respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
-| Trustaff | [Respiratory Therapist (CRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,523-$2,930/wk | Dec 30 |
 | Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Registered Respiratory Therapist - Boise, ID](https://carejobs.now/jobs/epic-travel-staffing/travel-registered-respiratory-therapist-boise-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2030-$2280/wk | Dec 24 |
 | Trinity Health | [Travel Respiratory Therapist, RRT](https://carejobs.now/jobs/trinity-health/travel-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 23 |
 | TRS Healthcare | [Travel Certified Respiratory Therapist - Pediatric Intensive Care Unit - Boise, ID](https://carejobs.now/jobs/trs-healthcare/travel-certified-respiratory-therapist-pediatric-intensive-care-unit-boise-id?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2122.56/wk | Dec 17 |

@@ -5,9 +5,9 @@ description: "Open respiratory therapist and surgical tech jobs at University of
 
 # University of Iowa Health Care: respiratory therapist and surgical tech jobs (2027)
 
-**5 open respiratory therapist and surgical tech jobs at University of Iowa Health Care on this list. Updated Dec 31, 2026.** [University of Iowa Health Care on CareJobs.Now](https://carejobs.now/employers/university-of-iowa-health-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**5 open respiratory therapist and surgical tech jobs at University of Iowa Health Care on this list. Updated Jan 1, 2027.** [University of Iowa Health Care on CareJobs.Now](https://carejobs.now/employers/university-of-iowa-health-care?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 

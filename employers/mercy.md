@@ -5,9 +5,9 @@ description: "Open respiratory therapist and surgical tech jobs at Mercy, with t
 
 # Mercy: respiratory therapist and surgical tech jobs (2027)
 
-**42 open respiratory therapist and surgical tech jobs at Mercy on this list. Updated Dec 31, 2026.** [Mercy on CareJobs.Now](https://carejobs.now/employers/mercy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**43 open respiratory therapist and surgical tech jobs at Mercy on this list. Updated Jan 1, 2027.** [Mercy on CareJobs.Now](https://carejobs.now/employers/mercy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -27,6 +27,7 @@ description: "Open respiratory therapist and surgical tech jobs at Mercy, with t
 | [Registered Respiratory Therapist-Weekend (Non-Exempt)](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-weekend-non-exempt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ardmore, OK |  | Nov 5 |
 | [Registered Respiratory Therapist (RRT)](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Joplin, MO |  | Nov 2 |
 | [Reg Respiratory Therapist - Full Time Nights Sign On](https://carejobs.now/jobs/mercy/reg-respiratory-therapist-full-time-nights-sign-on?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK |  | Oct 31 |
+| [Registered Respiratory Therapist - Full Time Sign On](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-full-time-sign-on?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK |  | Oct 31 |
 | [RRT/CRT - Respiratory Therapist - PRN - Days](https://carejobs.now/jobs/mercy/rrt-crt-respiratory-therapist-prn-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Washington, MO |  | Oct 27 |
 | [Registered Respiratory Therapist - Full Time - Nights & Evenings](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-full-time-nights-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, MO |  | Oct 26 |
 | [Reg Respiratory Therapist - Nights](https://carejobs.now/jobs/mercy/reg-respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Berryville, AR |  | Oct 7 |
@@ -38,13 +39,13 @@ description: "Open respiratory therapist and surgical tech jobs at Mercy, with t
 | [Respiratory Therapist- GIG/Flex/Per Diem/PRN - Mercy Washington and Surrounding Communities](https://carejobs.now/jobs/mercy/respiratory-therapist-gig-flex-per-diem-prn-mercy-washington-and-surrounding-communities?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Washington, MO | $35/hr | Jul 31 |
 | [Respiratory Therapist- GIG/Flex/Per Diem/PRN - Springfield](https://carejobs.now/jobs/mercy/respiratory-therapist-gig-flex-per-diem-prn-springfield?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, MO | $35/hr | Jul 27 |
 | [Respiratory Therapist - GIG/Flex/Per Diem/PRN - Ada, OK and Surrounding Communities](https://carejobs.now/jobs/mercy/respiratory-therapist-gig-flex-per-diem-prn-ada-ok-and-surrounding-communities?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ada, OK | $35/hr | Jul 14 |
+| [Respiratory Therapist- GIG/Flex/Per Diem/PRN - Mercy St Louis and Surrounding Communities](https://carejobs.now/jobs/mercy/respiratory-therapist-gig-flex-per-diem-prn-mercy-st-louis-and-surrounding-communities?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO | $35/hr | Jul 14 |
 | [Respiratory Therapist - GIG/Flex/Per Diem/PRN - Ardmore, OK and Surrounding Communities](https://carejobs.now/jobs/mercy/respiratory-therapist-gig-flex-per-diem-prn-ardmore-ok-and-surrounding-communities?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ardmore, OK | $35/hr | Jul 8 |
 | [Sterile Processing Instrument Lead](https://carejobs.now/jobs/mercy/sterile-processing-instrument-lead?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rogers, AR |  | Dec 29 |
 | [Registered Respiratory Therapist - Cardiopulmonary Rehab (Part-Time)](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-cardiopulmonary-rehab-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO |  | Dec 28 |
 | [Sterile Processing Instrument Technician](https://carejobs.now/jobs/mercy/sterile-processing-instrument-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO |  | Dec 28 |
 | [Surgical Technologist (Full-Time SPRINGFIELD, MISSOURI)](https://carejobs.now/jobs/mercy/surgical-technologist-full-time-springfield-missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, MO |  | Dec 28 |
 | [Surgical Technologist - General Surgery](https://carejobs.now/jobs/mercy/surgical-technologist-general-surgery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Smith, AR |  | Dec 28 |
-| [OB Surgical Technologist - PRN / Days](https://carejobs.now/jobs/mercy/ob-surgical-technologist-prn-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oklahoma City, OK |  | Dec 23 |
 | [Surgical Technologist - Main OR](https://carejobs.now/jobs/mercy/surgical-technologist-main-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rogers, AR |  | Dec 18 |
 | [Instrument Tech I - Full time](https://carejobs.now/jobs/mercy/instrument-tech-i-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ada, OK |  | Dec 17 |
 | [Sterile Processing Instrument Technician, Full-Time/Nights](https://carejobs.now/jobs/mercy/sterile-processing-instrument-technician-full-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO |  | Dec 17 |

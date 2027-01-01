@@ -5,14 +5,15 @@ description: "Open respiratory therapist and surgical tech jobs at CHRISTUS Heal
 
 # CHRISTUS Health: respiratory therapist and surgical tech jobs (2027)
 
-**11 open respiratory therapist and surgical tech jobs at CHRISTUS Health on this list. Updated Dec 31, 2026.** [CHRISTUS Health on CareJobs.Now](https://carejobs.now/employers/christus-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**12 open respiratory therapist and surgical tech jobs at CHRISTUS Health on this list. Updated Jan 1, 2027.** [CHRISTUS Health on CareJobs.Now](https://carejobs.now/employers/christus-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Surgical Technologist Certified - Surgery General - Beaumont, TX](https://carejobs.now/jobs/christus-health/surgical-technologist-certified-surgery-general-beaumont-tx?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Beaumont, TX |  | Dec 31 |
 | [Certified Surgical Technologist - Ambulatory Surgery Center - San Antonio, TX](https://carejobs.now/jobs/christus-health/certified-surgical-technologist-ambulatory-surgery-center-san-antonio-tx?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | San Antonio, TX |  | Dec 30 |
 | [Surgical Technologist Certified - LDRPN - Shreveport, LA](https://carejobs.now/jobs/christus-health/surgical-technologist-certified-ldrpn-shreveport-la?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shreveport, LA |  | Dec 14 |
 | [Sterile Processing Technician - Ambulatory Surgery Center - San Antonio, TX](https://carejobs.now/jobs/christus-health/sterile-processing-technician-ambulatory-surgery-center-san-antonio-tx?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | San Antonio, TX |  | Dec 11 |

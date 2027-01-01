@@ -1,28 +1,27 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in New York, NY (2027)"
-description: "15 open respiratory therapist and surgical tech jobs in New York, New York, with the pay each posting states. Updated every day."
+description: "14 open respiratory therapist and surgical tech jobs in New York, New York, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in New York, NY (2027)
 
-**15 open respiratory therapist and surgical tech jobs in New York, NY, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in New York: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/new-york?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/new-york?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/new-york?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**14 open respiratory therapist and surgical tech jobs in New York, NY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in New York: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/new-york?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/new-york?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/new-york?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in New York](../states/new-york.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| The Riverside Premier Rehabilitation and Healing Center | [Licensed Respiratory Therapist](https://carejobs.now/jobs/the-riverside-premier-rehabilitation-and-healing-center/licensed-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $45 - $50 hourly | Oct 29 |
+| Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
+| Voca Healthcare | [Travel Surgical Technologist](https://carejobs.now/jobs/voca-healthcare/travel-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $39.79-$68.05/hr | Jan 1 |
 | Amare Medical Network | [Sterile Processing Technician (SPD)](https://carejobs.now/jobs/amare-medical-network/sterile-processing-technician-spd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
-| Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
-| Talent4Health | [Travel Certified Surgical Technologist](https://carejobs.now/jobs/talent4health/travel-certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,460-$2,637/wk | Dec 30 |
 | Talent4Health | [Travel OR Technician](https://carejobs.now/jobs/talent4health/travel-or-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,376 - $2,501/week | Dec 30 |
-| Voca Healthcare | [Travel Surgical Technologist](https://carejobs.now/jobs/voca-healthcare/travel-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $39.79-$68.05/hr | Dec 30 |
 | Northwell Health | [Surgical Technologist - Cert](https://carejobs.now/jobs/northwell-health/surgical-technologist-cert?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $39.51-$59.92/hr | Dec 29 |
 | NYU Langone Health | [Surgical Technologist-Essex Crossing-Day Shift (37.5 Hours)](https://carejobs.now/jobs/nyu-langone-health/surgical-technologist-essex-crossing-day-shift-37-5-hours?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $92907.67-$121399.36/yr | Dec 23 |
 | NYU Langone Health | [Surgical Technologist-KP 4 Pediatric OR-Evening Shift (37.5 Hours)](https://carejobs.now/jobs/nyu-langone-health/surgical-technologist-kp-4-pediatric-or-evening-shift-37-5-hours?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $90413.89-$118900.45/yr | Dec 23 |
 | NewYork-Presbyterian | [Certified Surgical Technologist - Labor and Delivery- Full Time- Evening](https://carejobs.now/jobs/newyork-presbyterian/certified-surgical-technologist-labor-and-delivery-full-time-evening?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $41.72-$51.55/Hourly | Dec 22 |
-| Memorial Sloan Kettering Cancer Center | [Certified Surgical Technologist - Haupt 4 OR](https://carejobs.now/jobs/memorial-sloan-kettering/certified-surgical-technologist-haupt-4-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $39.13 - $60.67/hour | Dec 18 |
 | NewYork-Presbyterian | [Central Sterile Technician - Central Sterile Processing Department - CSPD - Evenings](https://carejobs.now/jobs/newyork-presbyterian/central-sterile-technician-central-sterile-processing-department-cspd-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $29.60-$31.39/Hourly | Dec 17 |
 | NewYork-Presbyterian | [Certified Central Sterile Technician- Central Sterile Processing Department -CSPD- Nights](https://carejobs.now/jobs/newyork-presbyterian/certified-central-sterile-technician-central-sterile-processing-department-cspd-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $29.60-$31.39/Hourly | Dec 17 |
 | NewYork-Presbyterian | [Certified Central Processing Technician - Central Sterile Supply - Full-time - Nights](https://carejobs.now/jobs/newyork-presbyterian/certified-central-processing-technician-central-sterile-supply-full-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $29.60-$31.39/Hourly | Dec 15 |

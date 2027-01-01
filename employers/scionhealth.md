@@ -5,9 +5,9 @@ description: "Open respiratory therapist and surgical tech jobs at ScionHealth, 
 
 # ScionHealth: respiratory therapist and surgical tech jobs (2027)
 
-**25 open respiratory therapist and surgical tech jobs at ScionHealth on this list. Updated Dec 31, 2026.** [ScionHealth on CareJobs.Now](https://carejobs.now/employers/scionhealth?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**25 open respiratory therapist and surgical tech jobs at ScionHealth on this list. Updated Jan 1, 2027.** [ScionHealth on CareJobs.Now](https://carejobs.now/employers/scionhealth?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -16,7 +16,7 @@ description: "Open respiratory therapist and surgical tech jobs at ScionHealth, 
 | [Respiratory Therapist SAU, FT Days](https://carejobs.now/jobs/scionhealth/respiratory-therapist-sau-ft-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Dec 30 |
 | [Respiratory Therapist - Full Time Days](https://carejobs.now/jobs/scionhealth/respiratory-therapist-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | West Covina, CA |  | Dec 29 |
 | [Respiratory Therapist Full Time/Night](https://carejobs.now/jobs/scionhealth/respiratory-therapist-full-time-night?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Selma, AL |  | Dec 29 |
-| [Respiratory Therapist FT Days](https://carejobs.now/jobs/scionhealth/respiratory-therapist-ft-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | San Leandro, CA |  | Dec 28 |
+| [Respiratory Therapist FT Days](https://carejobs.now/jobs/scionhealth/respiratory-therapist-ft-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Dec 28 |
 | [Respiratory Therapist PRN Days](https://carejobs.now/jobs/scionhealth/respiratory-therapist-prn-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Dover, NJ |  | Dec 28 |
 | [Respiratory Therapist PRN Nights](https://carejobs.now/jobs/scionhealth/respiratory-therapist-prn-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City and St. Louis, MO |  | Dec 28 |
 | [Respiratory Therapist Per Diem Days](https://carejobs.now/jobs/scionhealth/respiratory-therapist-per-diem-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Aurora, CO | $28.41-$41.73/hr | Dec 27 |

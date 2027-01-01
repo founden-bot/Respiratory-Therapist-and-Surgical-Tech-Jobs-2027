@@ -5,9 +5,9 @@ description: "Open respiratory therapist and surgical tech jobs at FMOL Health, 
 
 # FMOL Health: respiratory therapist and surgical tech jobs (2027)
 
-**10 open respiratory therapist and surgical tech jobs at FMOL Health on this list. Updated Dec 31, 2026.** [FMOL Health on CareJobs.Now](https://carejobs.now/employers/fmol-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**9 open respiratory therapist and surgical tech jobs at FMOL Health on this list. Updated Jan 1, 2027.** [FMOL Health on CareJobs.Now](https://carejobs.now/employers/fmol-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -16,7 +16,6 @@ description: "Open respiratory therapist and surgical tech jobs at FMOL Health, 
 | [Surgical Technologist - Labor and Delivery (Part-Time, Nights)](https://carejobs.now/jobs/fmol-health/surgical-technologist-labor-and-delivery-part-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, LA |  | Dec 30 |
 | [Surgical Technologist - Labor and Delivery (Part-Time, Days)](https://carejobs.now/jobs/fmol-health/surgical-technologist-labor-and-delivery-part-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, LA |  | Dec 29 |
 | [Sterile Processing Technician 2](https://carejobs.now/jobs/fmol-health/sterile-processing-technician-2?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, LA |  | Dec 28 |
-| [Registered Respiratory Therapist 1 Gonzales](https://carejobs.now/jobs/fmol-health/registered-respiratory-therapist-1-gonzales?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gonzales, LA |  | Dec 21 |
 | [Surgical Technologist (Full-Time, Days with call)](https://carejobs.now/jobs/fmol-health/surgical-technologist-full-time-days-with-call?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, LA |  | Dec 21 |
 | [Sterile Processing Coordinator](https://carejobs.now/jobs/fmol-health/sterile-processing-coordinator?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baton Rouge, LA |  | Dec 14 |
 | [Sterile Processing Technician (Full-Time, Days)](https://carejobs.now/jobs/fmol-health/sterile-processing-technician-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lafayette, LA |  | Nov 9 |

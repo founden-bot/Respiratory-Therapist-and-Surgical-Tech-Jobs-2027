@@ -1,23 +1,23 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Delaware (2027)"
-description: "23 open respiratory therapist and surgical tech jobs in Delaware, at ChristianaCare, Nemours Children's Health, Bayhealth and others, with the pay each posting states. Updated every day."
+description: "22 open respiratory therapist and surgical tech jobs in Delaware, at ChristianaCare, Nemours Children's Health, Bayhealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Delaware (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Newark](../cities/newark-de.md) (9), [Wilmington](../cities/wilmington-de.md) (9)
+By city: [Wilmington](../cities/wilmington-de.md) (10), [Newark](../cities/newark-de.md) (9)
 
-Jump to: [Respiratory therapists](#respiratory-therapists) (12), [Surgical technologists](#surgical-technologists) (11)
+Jump to: [Respiratory therapists](#respiratory-therapists) (11), [Surgical technologists](#surgical-technologists) (11)
 
 ## Respiratory therapists
 
-**12 open in Delaware. Updated Dec 31, 2026.** The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/delaware?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**11 open in Delaware. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/respiratory-therapist/delaware?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -29,13 +29,13 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (12), [Surgical techn
 | Trinity Health | [Respiratory Therapist - Per Diem Rotating](https://carejobs.now/jobs/trinity-health/respiratory-therapist-per-diem-rotating?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilmington, DE |  | Nov 23 |
 | Exceptional Care for Children | [Respiratory Therapist - PRN EVENINGS 6PM - 6AM - Newark, DE](https://carejobs.now/jobs/exceptional-care-for-children/respiratory-therapist-prn-evenings-6pm-6am-newark-de?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newark, DE |  | Nov 16 |
 | Exceptional Care for Children | [Respiratory Therapist - Full Time - Brand New Unit - Sign On Bonus - Newark, DE](https://carejobs.now/jobs/exceptional-care-for-children/respiratory-therapist-full-time-brand-new-unit-sign-on-bonus-newark-de?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newark, DE |  | Nov 15 |
-| ChristianaCare | [Respiratory Therapist - (6:30p - 7a)- Full Time Flex (36 hours a week) - Newark](https://carejobs.now/jobs/christianacare/respiratory-therapist-6-30p-7a-full-time-flex-36-hours-a-week-newark?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newark, New Castle and 2 more, DE |  | Oct 23 |
 | Bayhealth | [Registered Respiratory Therapist](https://carejobs.now/jobs/bayhealth/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Dover and Milford, DE |  | Oct 21 |
+| ChristianaCare | [Respiratory Therapist - Full Time Flex (36 hrs per week) - (6:30a - 7p) Day - Newark - $10K Sign On Bonus](https://carejobs.now/jobs/christianacare/respiratory-therapist-full-time-flex-36-hrs-per-week-6-30a-7p-day-newark-10k-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newark, Wilmington and 3 more, DE |  | Oct 7 |
 | Nemours Children's Health | [Respiratory Therapist (7P-7A) New Grads Only](https://carejobs.now/jobs/nemours/respiratory-therapist-7p-7a-new-grads-only?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wilmington, DE |  | Jun 2 |
 
 ## Surgical technologists
 
-**11 open in Delaware. Updated Dec 31, 2026.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/delaware?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**11 open in Delaware. Updated Jan 1, 2027.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/delaware?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

@@ -7,7 +7,7 @@ description: "43 open respiratory therapist and surgical tech jobs in Rhode Isla
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,12 +17,12 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (21), [Surgical techn
 
 ## Respiratory therapists
 
-**21 open in Rhode Island. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $38.99 and $46.53, with $45.00 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/rhode-island?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**21 open in Rhode Island. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.99 and $46.53, with $45.00 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/rhode-island?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newport, RI | $1,470-$3,357/wk | Dec 31 |
-| Trustaff | [Respiratory Therapist (CRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Westerly, RI | $1,523-$2,930/wk | Dec 30 |
+| Trustaff | [Respiratory Therapist (CRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Westerly, RI | $1,470-$2,930/wk | Jan 1 |
+| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newport, RI | $1,470-$3,617/wk | Jan 1 |
 | Astrya Global | [Travel Allied - RRT](https://carejobs.now/jobs/astrya-global/travel-allied-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Warwick, RI | $51.50-$65/hr | Dec 30 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Providence, RI](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-providence-ri?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Providence, RI | $2724/wk | Dec 17 |
 | Prime Healthcare | [Respiratory Therapist](https://carejobs.now/jobs/prime-healthcare/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Woonsocket, RI |  | Dec 15 |
@@ -44,11 +44,11 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (21), [Surgical techn
 
 ## Surgical technologists
 
-**16 open in Rhode Island. Updated Dec 31, 2026.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/rhode-island?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**16 open in Rhode Island. Updated Jan 1, 2027.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/rhode-island?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Trustaff | [OR Tech - CVOR](https://carejobs.now/jobs/trustaff/or-tech-cvor?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Providence, RI | $1,736-$2,760/wk | Dec 30 |
+| Trustaff | [OR Tech - CVOR](https://carejobs.now/jobs/trustaff/or-tech-cvor?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Providence, RI | $1,573-$2,764/wk | Dec 31 |
 | Amergis Healthcare Staffing | [Surgical Technician](https://carejobs.now/jobs/amergis/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Providence, RI |  | Dec 30 |
 | Concentric Healthcare Solutions | [LMC - Surgical Tech - Days - Traveler](https://carejobs.now/jobs/concentric-healthcare-solutions/lmc-surgical-tech-days-traveler?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Woonsocket, RI |  | Dec 30 |
 | Brown University Health | [OR Tech - Providence, RI](https://carejobs.now/jobs/brown-university-health/or-tech-providence-ri?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Providence, RI |  | Dec 16 |
@@ -65,7 +65,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (21), [Surgical techn
 
 ## Sterile processing technicians
 
-**6 open in Rhode Island. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/rhode-island?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**6 open in Rhode Island. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/sterile-processing-technician/rhode-island?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

@@ -5,9 +5,9 @@ description: "Open respiratory therapist and surgical tech jobs at University of
 
 # University of Mississippi Medical Center: respiratory therapist and surgical tech jobs (2027)
 
-**6 open respiratory therapist and surgical tech jobs at University of Mississippi Medical Center on this list. Updated Dec 31, 2026.** [University of Mississippi Medical Center on CareJobs.Now](https://carejobs.now/employers/university-of-mississippi-medical-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**6 open respiratory therapist and surgical tech jobs at University of Mississippi Medical Center on this list. Updated Jan 1, 2027.** [University of Mississippi Medical Center on CareJobs.Now](https://carejobs.now/employers/university-of-mississippi-medical-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All respiratory therapist and surgical tech jobs](../README.md)
 
@@ -17,5 +17,5 @@ description: "Open respiratory therapist and surgical tech jobs at University of
 | [Wiser Operating Room - Surgical Tech I - Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/wiser-operating-room-surgical-tech-i-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Dec 27 |
 | [Registered Respiratory Therapist - Vent Specialist - Pediatrics - Main Campus - Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/registered-respiratory-therapist-vent-specialist-pediatrics-main-campus-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Dec 15 |
 | [Surgical Tech I - Day Surgery Center Operating Room - Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/surgical-tech-i-day-surgery-center-operating-room-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Dec 15 |
+| [Sterile Processing Specialist - Children's Sterile Processing - Main Campus - Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/sterile-processing-specialist-children-s-sterile-processing-main-campus-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Oct 7 |
 | [Sterile Processing Tech II - Sterile Processing Staff](https://carejobs.now/jobs/university-of-mississippi-medical-center/sterile-processing-tech-ii-sterile-processing-staff?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Sep 25 |
-| [Sterile Processing Specialist - Children's Sterile Processing - Main Campus - Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/sterile-processing-specialist-children-s-sterile-processing-main-campus-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jackson, MS |  | Aug 27 |

@@ -1,22 +1,22 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Reno, NV (2027)"
-description: "24 open respiratory therapist and surgical tech jobs in Reno, Nevada, with the pay each posting states. Updated every day."
+description: "25 open respiratory therapist and surgical tech jobs in Reno, Nevada, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Reno, NV (2027)
 
-**24 open respiratory therapist and surgical tech jobs in Reno, NV, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Nevada: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**25 open respiratory therapist and surgical tech jobs in Reno, NV, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Nevada: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/nevada?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Nevada](../states/nevada.md) · [All respiratory therapist and surgical tech jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,470-$3,357/wk | Dec 31 |
-| Amergis Healthcare Staffing | [Respiratory Therapist (RT)](https://carejobs.now/jobs/amergis/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
-| Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
-| Health Advocates Network | [Surgical Tech](https://carejobs.now/jobs/health-advocates-network/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
+| Amergis Healthcare Staffing | [Respiratory Therapist (RT)](https://carejobs.now/jobs/amergis/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
+| Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
+| Health Advocates Network | [Surgical Tech](https://carejobs.now/jobs/health-advocates-network/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
+| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,470-$3,617/wk | Jan 1 |
 | Renown Health | [Sterile Instrument Technician](https://carejobs.now/jobs/renown-health/sterile-instrument-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $19.7-$26.04/hr | Dec 30 |
 | Malone Healthcare | [Sterile Processing Tech - Reno, NV](https://carejobs.now/jobs/malone-healthcare/sterile-processing-tech-reno-nv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,625.32/week | Dec 29 |
 | Renown Health | [Surgical Technician](https://carejobs.now/jobs/renown-health/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $29.71-$40.39/hr | Dec 28 |
@@ -36,4 +36,5 @@ description: "24 open respiratory therapist and surgical tech jobs in Reno, Neva
 | Renown Health | [Experiened Respiratory Therapist](https://carejobs.now/jobs/renown-health/experiened-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $36.12-$49.09/hr | Oct 30 |
 | Renown Health | [Surgical Technologist-Specialty Rep](https://carejobs.now/jobs/renown-health/surgical-technologist-specialty-rep?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $33.73-$44.53/hr | Oct 8 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Reno, NV](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-reno-nv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2197/wk | Sep 25 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Registered Respiratory Therapist - Reno, NV](https://carejobs.now/jobs/epic-travel-staffing/travel-registered-respiratory-therapist-reno-nv?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2307-$2557/wk | Sep 25 |
 | Renown Health | [Sterile Instrument Technician Lead](https://carejobs.now/jobs/renown-health/sterile-instrument-technician-lead?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $23.3-$30.13/hr | Jul 27 |
