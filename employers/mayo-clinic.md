@@ -5,7 +5,7 @@ description: "Open respiratory therapist and surgical tech jobs at Mayo Clinic, 
 
 # Mayo Clinic: respiratory therapist and surgical tech jobs (2027)
 
-**15 open respiratory therapist and surgical tech jobs at Mayo Clinic on this list. Updated Dec 31, 2026.** [Mayo Clinic on CareJobs.Now](https://carejobs.now/employers/mayo-clinic?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**14 open respiratory therapist and surgical tech jobs at Mayo Clinic on this list. Updated Dec 31, 2026.** [Mayo Clinic on CareJobs.Now](https://carejobs.now/employers/mayo-clinic?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -13,7 +13,6 @@ description: "Open respiratory therapist and surgical tech jobs at Mayo Clinic, 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Surgical Technologist - Various Operating Room Specialties- ST](https://carejobs.now/jobs/mayo-clinic/surgical-technologist-various-operating-room-specialties-st?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jacksonville, FL |  | Nov 2 |
 | [Central Services Tech](https://carejobs.now/jobs/mayo-clinic/central-services-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jacksonville, FL | $20-$21.63/hr | Dec 30 |
 | [Sterile Processing Technician - SPT](https://carejobs.now/jobs/mayo-clinic/sterile-processing-technician-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cannon Falls, MN | $23.29-$33.36/hr | Dec 30 |
 | [Surgical Technologist](https://carejobs.now/jobs/mayo-clinic/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rochester, MN | $32.53-$46.78/hr | Dec 30 |

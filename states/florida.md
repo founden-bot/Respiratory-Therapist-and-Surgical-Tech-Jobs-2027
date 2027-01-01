@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Fort Myers](../cities/fort-myers-fl.md) (15), [Weston](../cities/weston-fl.md) (9), [Pensacola](../cities/pensacola-fl.md) (8), [Fort Walton Beach](../cities/fort-walton-beach-fl.md) (6), [Miami](../cities/miami-fl.md) (6), [Tampa](../cities/tampa-fl.md) (6), [Jacksonville](../cities/jacksonville-fl.md) (5), [Panama City](../cities/panama-city-fl.md) (5)
+By city: [Fort Myers](../cities/fort-myers-fl.md) (15), [Weston](../cities/weston-fl.md) (9), [Pensacola](../cities/pensacola-fl.md) (8), [Fort Walton Beach](../cities/fort-walton-beach-fl.md) (6), [Miami](../cities/miami-fl.md) (6), [Tampa](../cities/tampa-fl.md) (6), [Panama City](../cities/panama-city-fl.md) (5)
 
 Jump to: [Respiratory therapists](#respiratory-therapists) (583), [Surgical technologists](#surgical-technologists) (290), [Sterile processing technicians](#sterile-processing-technicians) (59)
 
@@ -65,11 +65,10 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (583), [Surgical tech
 
 ## Surgical technologists
 
-**290 open in Florida. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $28.78 and $34.38, with $31.13 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/florida?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**290 open in Florida. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $28.78 and $34.38, with $31.13 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/florida?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Mayo Clinic | [Surgical Technologist - Various Operating Room Specialties- ST](https://carejobs.now/jobs/mayo-clinic/surgical-technologist-various-operating-room-specialties-st?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jacksonville, FL |  | Nov 2 |
 | White Glove Placement | [OR Tech - Weston, FL](https://carejobs.now/jobs/white-glove-placement/or-tech-weston-fl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Weston, FL | $1658-$1712/wk | Dec 31 |
 | Trustaff | [Surgical Tech](https://carejobs.now/jobs/trustaff/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Weston and Wellington, FL | $1,164-$2,516/wk | Dec 31 |
 | AHS Staffing | [OR Tech / Surgical Tech Surgical Services](https://carejobs.now/jobs/ahs-staffing/or-tech-surgical-tech-surgical-services?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Weston, FL | $15/hr | Dec 30 |
