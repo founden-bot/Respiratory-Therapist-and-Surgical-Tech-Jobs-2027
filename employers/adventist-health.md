@@ -5,7 +5,7 @@ description: "Open respiratory therapist and surgical tech jobs at Adventist Hea
 
 # Adventist Health: respiratory therapist and surgical tech jobs (2027)
 
-**7 open respiratory therapist and surgical tech jobs at Adventist Health on this list. Updated Jan 1, 2027.** [Adventist Health on CareJobs.Now](https://carejobs.now/employers/adventist-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**9 open respiratory therapist and surgical tech jobs at Adventist Health on this list. Updated Jan 1, 2027.** [Adventist Health on CareJobs.Now](https://carejobs.now/employers/adventist-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,8 @@ description: "Open respiratory therapist and surgical tech jobs at Adventist Hea
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Surgical Technologist (Full-Time, Day Shift)](https://carejobs.now/jobs/adventist-health/surgical-technologist-full-time-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hanford and St. Helena, CA | $32.50-$58.69/hr | Nov 17 |
+| [Surgical Technologist - CVOR, Full Time, Variable Shift](https://carejobs.now/jobs/adventist-health/surgical-technologist-cvor-full-time-variable-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Marysville, CA | $36.91-$50.62/hr | Feb 27, 2026 |
 | [Surgical Technician (Outpatient), Per Diem, Day Shift](https://carejobs.now/jobs/adventist-health/surgical-technician-outpatient-per-diem-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Glendale, CA | $31.84-$40.92/hr | Dec 31 |
 | [Surgical Technologist (Full-Time, Evening Shift)](https://carejobs.now/jobs/adventist-health/surgical-technologist-full-time-evening-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hanford, CA | $32.79-$44.98/hr | Dec 30 |
 | [Surgical Technologist (Surgery) Ful-time, Day shift](https://carejobs.now/jobs/adventist-health/surgical-technologist-surgery-ful-time-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tillamook, OR | $32.5-$44.57/hr | Dec 28 |

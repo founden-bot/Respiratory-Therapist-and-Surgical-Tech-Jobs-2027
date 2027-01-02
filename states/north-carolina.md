@@ -11,13 +11,13 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Charlotte](../cities/charlotte-nc.md) (44), [Asheville](../cities/asheville-nc.md) (18), [Durham](../cities/durham-nc.md) (11), [Winston-Salem](../cities/winston-salem-nc.md) (11), [Concord](../cities/concord-nc.md) (9), [Dunn](../cities/dunn-nc.md) (7), [Fayetteville](../cities/fayetteville-nc.md) (7), [Lumberton](../cities/lumberton-nc.md) (5)
+By city: [Charlotte](../cities/charlotte-nc.md) (45), [Asheville](../cities/asheville-nc.md) (18), [Durham](../cities/durham-nc.md) (11), [Winston-Salem](../cities/winston-salem-nc.md) (11), [Concord](../cities/concord-nc.md) (9), [Dunn](../cities/dunn-nc.md) (7), [Fayetteville](../cities/fayetteville-nc.md) (7), [Lumberton](../cities/lumberton-nc.md) (5)
 
 Jump to: [Respiratory therapists](#respiratory-therapists) (277), [Surgical technologists](#surgical-technologists) (155), [Sterile processing technicians](#sterile-processing-technicians) (33)
 
 ## Respiratory therapists
 
-**277 open in North Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $37.40 and $41.33, with $38.38 in the middle. The 71 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/north-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**277 open in North Carolina. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $37.40 and $41.33, with $38.38 in the middle. The 72 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/north-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -52,6 +52,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (277), [Surgical tech
 | Advocate Health | [Respiratory Therapist - FLOAT - Nights](https://carejobs.now/jobs/advocate-health/respiratory-therapist-float-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Charlotte, NC | $30.7-$46.05/hr | Apr 6 |
 | Advocate Health | [Pediatric Respiratory Therapist, Cabarrus](https://carejobs.now/jobs/advocate-health/pediatric-respiratory-therapist-cabarrus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Concord, NC | $28.55-$46.05/hr | Apr 3 |
 | YAD Management | [Travel Respiratory Therapist](https://carejobs.now/jobs/yad-management/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wallace and Castle Hayne, NC |  | Nov 11 |
+| Supplemental Health Care | [Registered Respiratory Therapist](https://carejobs.now/jobs/supplemental-health-care/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bryson City and Charlotte, NC | $1,188-$2,557/wk | Jan 1 |
 | AHS Staffing | [Registered Respiratory Therapist - General](https://carejobs.now/jobs/ahs-staffing/registered-respiratory-therapist-general?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Taylorsville, NC |  | Jan 1 |
 | AHS Staffing | [Respiratory / Neuro Diagnostics - CRT @ Cape Fear Valley Medical Center](https://carejobs.now/jobs/ahs-staffing/respiratory-neuro-diagnostics-crt-cape-fear-valley-medical-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fayetteville, NC | $17.68-$19.06/hr | Jan 1 |
 | AHS Staffing | [Respiratory Therapist Respiratory Therapist Reg](https://carejobs.now/jobs/ahs-staffing/respiratory-therapist-respiratory-therapist-reg?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fayetteville, NC | $18.02-$20.80/hr | Jan 1 |

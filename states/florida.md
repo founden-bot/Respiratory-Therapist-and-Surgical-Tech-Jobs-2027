@@ -17,10 +17,12 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (609), [Surgical tech
 
 ## Respiratory therapists
 
-**609 open in Florida. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $37.66 and $41.43, with $38.91 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/florida?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**609 open in Florida. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $37.66 and $41.43, with $38.91 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/florida?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - Registered Respiratory Therapist - Adult - Ocala, FL](https://carejobs.now/jobs/epic-travel-staffing/travel-registered-respiratory-therapist-adult-ocala-fl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ocala, FL | $1488-$1738/wk | Dec 30 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - Respiratory Therapist Registered - Adult - Palm Coast, FL](https://carejobs.now/jobs/epic-travel-staffing/travel-respiratory-therapist-registered-adult-palm-coast-fl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Palm Coast, FL | $1488-$1738/wk | Dec 15 |
 | Quick Care Med | [Medical Assistant /CRT- R Sign on Bonus $2,000 FL STATE Certified Only](https://carejobs.now/jobs/quick-care-med/medical-assistant-crt-r-sign-on-bonus-2-000-fl-state-certified-only?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chiefland and Inverness, FL |  | Oct 20 |
 | Gifted Healthcare | [Travel Respiratory Registered Respiratory Therapist - Largo, FL](https://carejobs.now/jobs/gifted-healthcare/travel-respiratory-registered-respiratory-therapist-largo-fl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Largo, FL |  | Jan 1 |
 | Gifted Healthcare | [Travel Respiratory Registered Respiratory Therapist - Panama City, FL](https://carejobs.now/jobs/gifted-healthcare/travel-respiratory-registered-respiratory-therapist-panama-city-fl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Panama City, FL |  | Jan 1 |
@@ -60,7 +62,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (609), [Surgical tech
 | iDEAL Hire | [Respiratory Therapist - Largo, FL](https://carejobs.now/jobs/ideal-hire/respiratory-therapist-largo-fl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Largo, FL | $1512/wk | Dec 31 |
 | iDEAL Hire | [Respiratory Therapist - Port Charlotte, FL](https://carejobs.now/jobs/ideal-hire/respiratory-therapist-port-charlotte-fl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Port Charlotte, FL | $1512/wk | Dec 31 |
 | Mosaic Health | [Respiratory Therapist](https://carejobs.now/jobs/mosaic-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Valrico, FL | $30.60 - $45.90/hour | Dec 31 |
-| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - Registered Respiratory Therapist - Adult - Ocala, FL](https://carejobs.now/jobs/epic-travel-staffing/travel-registered-respiratory-therapist-adult-ocala-fl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ocala, FL | $1488-$1738/wk | Dec 30 |
 | Lucid Staffing Solutions | [Travel Respiratory Therapist (RT): General - Largo, FL](https://carejobs.now/jobs/lucid-staffing-solutions/travel-respiratory-therapist-rt-general-largo-fl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Largo, FL | $1622.16/week | Dec 30 |
 
 ## Surgical technologists

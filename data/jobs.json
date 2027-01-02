@@ -257,6 +257,47 @@
  },
  "jobs": [
   {
+   "title": "Respiratory Therapist",
+   "employer": "Encompass Health",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Gadsden, Huntsville and 1 more, AL",
+   "states": [
+    "AL",
+    "AR",
+    "AZ",
+    "CA",
+    "CO",
+    "FL",
+    "GA",
+    "ID",
+    "IL",
+    "IN",
+    "KS",
+    "KY",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MO",
+    "MS",
+    "NC",
+    "NJ",
+    "OH",
+    "OK",
+    "PA",
+    "SC",
+    "TN",
+    "TX",
+    "VA",
+    "WI",
+    "WV"
+   ],
+   "posted_on": "2026-12-31",
+   "url": "https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Respiratory Therapist (RRT)",
    "employer": "Trustaff",
    "kinds": [
@@ -311,47 +352,6 @@
    "pay": "$1,470–$3,617/wk",
    "posted_on": "2027-01-01",
    "url": "https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Respiratory Therapist",
-   "employer": "Encompass Health",
-   "kinds": [
-    "respiratory-therapist"
-   ],
-   "where": "Gadsden, Huntsville and 1 more, AL",
-   "states": [
-    "AL",
-    "AR",
-    "AZ",
-    "CA",
-    "CO",
-    "FL",
-    "GA",
-    "ID",
-    "IL",
-    "IN",
-    "KS",
-    "KY",
-    "LA",
-    "MA",
-    "MD",
-    "ME",
-    "MO",
-    "MS",
-    "NC",
-    "NJ",
-    "OH",
-    "OK",
-    "PA",
-    "SC",
-    "TN",
-    "TX",
-    "VA",
-    "WI",
-    "WV"
-   ],
-   "posted_on": "2026-12-31",
-   "url": "https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Registered Respiratory Therapist",
@@ -2271,6 +2271,19 @@
    "url": "https://carejobs.now/jobs/lincare/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Reg Respiratory Therapist - NICU",
+   "employer": "Mercy",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Rogers and Fort Smith, AR",
+   "states": [
+    "AR"
+   ],
+   "posted_on": "2026-12-03",
+   "url": "https://carejobs.now/jobs/mercy/reg-respiratory-therapist-nicu?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Certified Respiratory Therapist - Nights",
    "employer": "Mercy",
    "kinds": [
@@ -2735,18 +2748,18 @@
    "url": "https://carejobs.now/jobs/crossmed/allied-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
-   "title": "Respiratory Therapist",
-   "employer": "Amergis Healthcare Staffing",
+   "title": "Travel - Respiratory Therapist - ICU - Loma Linda, CA",
+   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
    "kinds": [
     "respiratory-therapist"
    ],
-   "where": "Torrance, CA",
+   "where": "Loma Linda, CA",
    "states": [
     "CA"
    ],
-   "pay": "$2802/week",
-   "posted_on": "2026-12-30",
-   "url": "https://carejobs.now/jobs/amergis/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+   "pay": "$1932-$2182/wk",
+   "posted_on": "2026-12-15",
+   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-respiratory-therapist-icu-loma-linda-ca?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "RRT 121-77200 GH 12D",
@@ -2986,6 +2999,20 @@
    "pay": "$43.36-$62.85/hr",
    "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/scripps-health/respiratory-therapist-rcp-part-time-encinitas?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Respiratory Therapist",
+   "employer": "Amergis Healthcare Staffing",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Torrance, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$2802/week",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/amergis/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Respiratory Care Practitioner - Respiratory Therapy",
@@ -4501,6 +4528,34 @@
    "url": "https://carejobs.now/jobs/ansible-government-solutions/registered-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Travel - Registered Respiratory Therapist - Adult - Ocala, FL",
+   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Ocala, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$1488-$1738/wk",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-registered-respiratory-therapist-adult-ocala-fl?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Travel - Respiratory Therapist Registered - Adult - Palm Coast, FL",
+   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Palm Coast, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$1488-$1738/wk",
+   "posted_on": "2026-12-15",
+   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-respiratory-therapist-registered-adult-palm-coast-fl?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Medical Assistant /CRT- R Sign on Bonus $2,000 FL STATE Certified Only",
    "employer": "Quick Care Med",
    "kinds": [
@@ -4857,20 +4912,6 @@
    "url": "https://carejobs.now/jobs/mosaic-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
-   "title": "Travel - Registered Respiratory Therapist - Adult - Ocala, FL",
-   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
-   "kinds": [
-    "respiratory-therapist"
-   ],
-   "where": "Ocala, FL",
-   "states": [
-    "FL"
-   ],
-   "pay": "$1488-$1738/wk",
-   "posted_on": "2026-12-30",
-   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-registered-respiratory-therapist-adult-ocala-fl?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
    "title": "Travel Respiratory Therapist (RT): General - Largo, FL",
    "employer": "Lucid Staffing Solutions",
    "kinds": [
@@ -4951,6 +4992,33 @@
    "pay": "$30.7-$46.05/hr",
    "posted_on": "2026-01-11",
    "url": "https://carejobs.now/jobs/advocate-health/registered-respiratory-therapist-cardiology-department?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Travel - RRT - NICU - Lawrenceville, GA",
+   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Lawrenceville, GA",
+   "states": [
+    "GA"
+   ],
+   "pay": "$1677-$1927/wk",
+   "posted_on": "2026-12-10",
+   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-rrt-nicu-lawrenceville-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Registered Respiratory Therapist",
+   "employer": "Upson Regional Medical Center",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Thomaston, GA",
+   "states": [
+    "GA"
+   ],
+   "posted_on": "2025-09-26",
+   "url": "https://carejobs.now/jobs/upson-regional-medical-center/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Travel Respiratory Registered Respiratory Therapist - Augusta, GA",
@@ -5984,6 +6052,34 @@
    "url": "https://carejobs.now/jobs/endeavor-health/respiratory-therapist-rrt-weekender-shift-varies?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Respiratory Therapist RRT - Part Time - Evenings/Nights",
+   "employer": "Endeavor Health",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Evanston, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$33.16 - $51.40/hour",
+   "posted_on": "2026-12-01",
+   "url": "https://carejobs.now/jobs/endeavor-health/respiratory-therapist-rrt-part-time-evenings-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Respiratory Therapist CRTT/RRT - Full Time - Evenings/Nights",
+   "employer": "Endeavor Health",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Evanston, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$31.75 - $49.21/hour",
+   "posted_on": "2026-11-25",
+   "url": "https://carejobs.now/jobs/endeavor-health/respiratory-therapist-crtt-rrt-full-time-evenings-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Respiratory Therapist CRTT/RRT - Full Time - Nights",
    "employer": "Endeavor Health",
    "kinds": [
@@ -6026,6 +6122,48 @@
    "url": "https://carejobs.now/jobs/endeavor-health/respiratory-therapist-rrt-full-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Respiratory Therapist RRT - Part Time - Evenings",
+   "employer": "Endeavor Health",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Naperville, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$33.16 - $51.40/hour",
+   "posted_on": "2026-10-30",
+   "url": "https://carejobs.now/jobs/endeavor-health/respiratory-therapist-rrt-part-time-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Respiratory Therapist RRT - EDH - Full Time - Nights",
+   "employer": "Endeavor Health",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Naperville, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$35.00 - $54.25/hour",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/endeavor-health/respiratory-therapist-rrt-edh-full-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Respiratory Therapist RRT - Per Diem 2 - Nights",
+   "employer": "Endeavor Health",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Arlington Heights, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$35.00 - $54.25/hour",
+   "posted_on": "2026-10-07",
+   "url": "https://carejobs.now/jobs/endeavor-health/respiratory-therapist-rrt-per-diem-2-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Lead Respiratory Therapist - Full Time - Nights",
    "employer": "Endeavor Health",
    "kinds": [
@@ -6038,6 +6176,20 @@
    "pay": "$36.09 - $55.94/hour",
    "posted_on": "2026-09-29",
    "url": "https://carejobs.now/jobs/endeavor-health/lead-respiratory-therapist-full-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Respiratory Therapist RRT - Per Diem 1 - Nights",
+   "employer": "Endeavor Health",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Evanston, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$33.16 - $51.40/hour",
+   "posted_on": "2026-09-29",
+   "url": "https://carejobs.now/jobs/endeavor-health/respiratory-therapist-rrt-per-diem-1-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Respiratory Therapist - Evenings/NOC",
@@ -6068,6 +6220,20 @@
    "url": "https://carejobs.now/jobs/endeavor-health/respiratory-therapist-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Respiratory Therapist RRT - Part Time - Nights",
+   "employer": "Endeavor Health",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Highland Park, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$33.16 - $51.40/hour",
+   "posted_on": "2026-09-29",
+   "url": "https://carejobs.now/jobs/endeavor-health/respiratory-therapist-rrt-part-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Respiratory Therapist - Nights",
    "employer": "Endeavor Health",
    "kinds": [
@@ -6082,89 +6248,18 @@
    "url": "https://carejobs.now/jobs/endeavor-health/respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
-   "title": "Respiratory Therapist (RT)",
-   "employer": "Advocate Health",
+   "title": "Travel - Respiratory Care - Urbana, IL",
+   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
    "kinds": [
     "respiratory-therapist"
    ],
-   "where": "Downers Grove, Barrington and 2 more, IL",
-   "states": [
-    "IL",
-    "WI"
-   ],
-   "pay": "$33.05–$53.25/hr",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/advocate-health/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Lead Respiratory Therapist",
-   "employer": "Advocate Health",
-   "kinds": [
-    "respiratory-therapist"
-   ],
-   "where": "Elgin, IL",
+   "where": "Urbana, IL",
    "states": [
     "IL"
    ],
-   "pay": "$38.2-$57.3/hr",
-   "posted_on": "2026-11-20",
-   "url": "https://carejobs.now/jobs/advocate-health/lead-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Resource Respiratory Therapist Float",
-   "employer": "Advocate Health",
-   "kinds": [
-    "respiratory-therapist"
-   ],
-   "where": "Elgin, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$30.70–$53.25/hr",
-   "posted_on": "2026-09-17",
-   "url": "https://carejobs.now/jobs/advocate-health/resource-respiratory-therapist-float?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Respiratory therapist",
-   "employer": "Advocate Health",
-   "kinds": [
-    "respiratory-therapist"
-   ],
-   "where": "Libertyville, Elgin and 1 more, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$33.05–$57.30/hr",
-   "posted_on": "2026-12-14",
-   "url": "https://carejobs.now/jobs/advocate-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Respiratory Therapist- Pediatric Transport Team .9 7p",
-   "employer": "Advocate Health",
-   "kinds": [
-    "respiratory-therapist"
-   ],
-   "where": "Elmhurst, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$38.2-$57.3/hr",
-   "posted_on": "2026-12-09",
-   "url": "https://carejobs.now/jobs/advocate-health/respiratory-therapist-pediatric-transport-team-9-7p?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "PRN Registered Respiratory Therapist 1 OP - Pulm - CPG",
-   "employer": "Carle Health",
-   "kinds": [
-    "respiratory-therapist"
-   ],
-   "where": "Champaign, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$30.34per hour - $52.18per hour",
-   "posted_on": "2026-11-05",
-   "url": "https://carejobs.now/jobs/carle-health/prn-registered-respiratory-therapist-1-op-pulm-cpg?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+   "pay": "$2098-$2348/wk",
+   "posted_on": "2026-09-28",
+   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-respiratory-care-urbana-il?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Respiratory Therapist (CRT), Pediatrics, FT 36 hours - Nights",
@@ -6179,6 +6274,20 @@
    "pay": "$38.32-$44.66/hr",
    "posted_on": "2026-12-28",
    "url": "https://carejobs.now/jobs/uchicago-medicine/respiratory-therapist-crt-pediatrics-ft-36-hours-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "PRN Registered Respiratory Therapist 1 OP - Pulm - CPG",
+   "employer": "Carle Health",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Champaign, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$30.34per hour - $52.18per hour",
+   "posted_on": "2026-11-05",
+   "url": "https://carejobs.now/jobs/carle-health/prn-registered-respiratory-therapist-1-op-pulm-cpg?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Registered Respiratory Therapist - General",
@@ -10342,6 +10451,19 @@
    "url": "https://carejobs.now/jobs/university-of-mississippi-medical-center/registered-respiratory-therapist-vent-specialist-pediatrics-main-campus-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Registered Respiratory Therapist - Cardiopulmonary Rehab (Part-Time)",
+   "employer": "Mercy",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "St. Louis, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-12-28",
+   "url": "https://carejobs.now/jobs/mercy/registered-respiratory-therapist-cardiopulmonary-rehab-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Registered Respiratory Therapist-Child/Nights/FT",
    "employer": "Mercy",
    "kinds": [
@@ -10355,6 +10477,19 @@
    "url": "https://carejobs.now/jobs/mercy/registered-respiratory-therapist-child-nights-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Registered Respiratory Therapist/FT",
+   "employer": "Mercy",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "St. Louis, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-12-17",
+   "url": "https://carejobs.now/jobs/mercy/registered-respiratory-therapist-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Registered Respiratory Therapist/FT Nights - Mercy STL",
    "employer": "Mercy",
    "kinds": [
@@ -10366,6 +10501,19 @@
    ],
    "posted_on": "2026-12-17",
    "url": "https://carejobs.now/jobs/mercy/registered-respiratory-therapist-ft-nights-mercy-stl?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Registered Respiratory Therapist-Child - Mercy Hospital STL",
+   "employer": "Mercy",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "St. Louis, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-12-03",
+   "url": "https://carejobs.now/jobs/mercy/registered-respiratory-therapist-child-mercy-hospital-stl?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Registered Respiratory Therapist/FT Nights Mercy Hospital STL",
@@ -10483,6 +10631,19 @@
    ],
    "posted_on": "2026-10-26",
    "url": "https://carejobs.now/jobs/mercy/registered-respiratory-therapist-full-time-nights-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Registered Respiratory Therapist - Nights and Evenings",
+   "employer": "Mercy",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Springfield, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-10-16",
+   "url": "https://carejobs.now/jobs/mercy/registered-respiratory-therapist-nights-and-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Registered Respiratory Therapist/Days/Mercy Hospital STL",
@@ -10742,19 +10903,6 @@
    "pay": "$2078/wk",
    "posted_on": "2026-12-28",
    "url": "https://carejobs.now/jobs/ideal-hire/respiratory-therapist-saint-louis-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Registered Respiratory Therapist - Cardiopulmonary Rehab (Part-Time)",
-   "employer": "Mercy",
-   "kinds": [
-    "respiratory-therapist"
-   ],
-   "where": "St. Louis, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-12-28",
-   "url": "https://carejobs.now/jobs/mercy/registered-respiratory-therapist-cardiopulmonary-rehab-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Respiratory Therapist (Reg) - Nights",
@@ -12847,20 +12995,6 @@
    "url": "https://carejobs.now/jobs/alegiant-healthcare-staffing/travel-respiratory-therapy-registered-respiratory-therapist-19-00-00-07-00-00-silver-city?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
-   "title": "Licensed Respiratory Therapist",
-   "employer": "The Riverside Premier Rehabilitation and Healing Center",
-   "kinds": [
-    "respiratory-therapist"
-   ],
-   "where": "New York, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$45 - $50 hourly",
-   "posted_on": "2026-10-29",
-   "url": "https://carejobs.now/jobs/the-riverside-premier-rehabilitation-and-healing-center/licensed-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
    "title": "Registered Respiratory Therapist (Sign-On Bonus Eligible)",
    "employer": "Northwell Health",
    "kinds": [
@@ -13621,6 +13755,20 @@
    ],
    "posted_on": "2026-11-11",
    "url": "https://carejobs.now/jobs/yad-management/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Registered Respiratory Therapist",
+   "employer": "Supplemental Health Care",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Bryson City and Charlotte, NC",
+   "states": [
+    "NC"
+   ],
+   "pay": "$1,188–$2,557/wk",
+   "posted_on": "2027-01-01",
+   "url": "https://carejobs.now/jobs/supplemental-health-care/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Respiratory / Neuro Diagnostics - CRT @ Cape Fear Valley Medical Center",
@@ -17483,6 +17631,33 @@
    "url": "https://carejobs.now/jobs/north-country-hospital/respiratory-care-practitioner?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Travel - Respiratory Therapy - PICU and NICU - Falls Church, VA",
+   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Falls Church, VA",
+   "states": [
+    "VA"
+   ],
+   "pay": "$2158-$2408/wk",
+   "posted_on": "2026-11-18",
+   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-respiratory-therapy-picu-and-nicu-falls-church-va?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Respiratory Therapist",
+   "employer": "Ballad Health",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Abingdon and Marion, VA",
+   "states": [
+    "VA"
+   ],
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/ballad-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Respiratory Therapist - Charlottesville, VA",
    "employer": "White Glove Placement",
    "kinds": [
@@ -17676,6 +17851,20 @@
    "url": "https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-winchester-va?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Travel - RRT - NICU - Tacoma, WA",
+   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Tacoma, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$2559-$2809/wk",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-rrt-nicu-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Travel Respiratory Registered Respiratory Therapist - Aberdeen, WA",
    "employer": "Gifted Healthcare",
    "kinds": [
@@ -17758,20 +17947,6 @@
    "pay": "$2799/wk",
    "posted_on": "2026-12-31",
    "url": "https://carejobs.now/jobs/wellspring-one/travel-allied-respiratory-therapist-peds-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Travel - RRT - NICU - Tacoma, WA",
-   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
-   "kinds": [
-    "respiratory-therapist"
-   ],
-   "where": "Tacoma, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$2559-$2809/wk",
-   "posted_on": "2026-12-30",
-   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-rrt-nicu-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Travel - RRT - Peds - Tacoma, WA",
@@ -18166,6 +18341,20 @@
    "url": "https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-beckley-wv?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Respiratory Therapist (RT)",
+   "employer": "Advocate Health",
+   "kinds": [
+    "respiratory-therapist"
+   ],
+   "where": "Kenosha, Oshkosh and 4 more, WI",
+   "states": [
+    "WI"
+   ],
+   "pay": "$33.05–$53.25/hr",
+   "posted_on": "2026-12-23",
+   "url": "https://carejobs.now/jobs/advocate-health/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Respiratory Therapist (RT) Pulmonary Clinic",
    "employer": "Advocate Health",
    "kinds": [
@@ -18248,58 +18437,6 @@
    "pay": "$33.05-$49.6/hr",
    "posted_on": "2026-10-14",
    "url": "https://carejobs.now/jobs/advocate-health/charge-respiratory-therapist-rt-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Respiratory Therapist - Day Shift",
-   "employer": "ThedaCare",
-   "kinds": [
-    "respiratory-therapist"
-   ],
-   "where": "Shawano, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-11-20",
-   "url": "https://carejobs.now/jobs/thedacare/respiratory-therapist-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Respiratory Therapist - Nights",
-   "employer": "ThedaCare",
-   "kinds": [
-    "respiratory-therapist"
-   ],
-   "where": "Neenah, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-10-07",
-   "url": "https://carejobs.now/jobs/thedacare/respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Respiratory Therapist - Nights Sign On Bonus Eligible!",
-   "employer": "ThedaCare",
-   "kinds": [
-    "respiratory-therapist"
-   ],
-   "where": "Berlin and Shawano, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-09-29",
-   "url": "https://carejobs.now/jobs/thedacare/respiratory-therapist-nights-sign-on-bonus-eligible?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Respiratory Therapist - No weekends Sign On Bonus Eligible!",
-   "employer": "ThedaCare",
-   "kinds": [
-    "respiratory-therapist"
-   ],
-   "where": "Waupaca, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-09-07",
-   "url": "https://carejobs.now/jobs/thedacare/respiratory-therapist-no-weekends-sign-on-bonus-eligible?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Travel Pediatric Registered Respiratory Therapist - Madison, WI",
@@ -21001,6 +21138,34 @@
    ],
    "posted_on": "2026-08-25",
    "url": "https://carejobs.now/jobs/johnson-regional-medical-center/surgery-technologist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Surgical Technologist (Full-Time, Day Shift)",
+   "employer": "Adventist Health",
+   "kinds": [
+    "surgical-technologist"
+   ],
+   "where": "Hanford and St. Helena, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$32.50–$58.69/hr",
+   "posted_on": "2026-11-17",
+   "url": "https://carejobs.now/jobs/adventist-health/surgical-technologist-full-time-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Surgical Technologist - CVOR, Full Time, Variable Shift",
+   "employer": "Adventist Health",
+   "kinds": [
+    "surgical-technologist"
+   ],
+   "where": "Marysville, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$36.91-$50.62/hr",
+   "posted_on": "2026-02-27",
+   "url": "https://carejobs.now/jobs/adventist-health/surgical-technologist-cvor-full-time-variable-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Travel Certified Surgical Tech - CVOR",
@@ -23738,6 +23903,34 @@
    "url": "https://carejobs.now/jobs/ardent-health/surgical-technologist-cvor?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Certified Surgical Technologist - Midshift",
+   "employer": "Endeavor Health",
+   "kinds": [
+    "surgical-technologist"
+   ],
+   "where": "Elmhurst, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$27.14 - $40.71/hour",
+   "posted_on": "2026-11-02",
+   "url": "https://carejobs.now/jobs/endeavor-health/certified-surgical-technologist-midshift?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Certified Surgical Technologist Cardiovascular Institute - Days",
+   "employer": "Endeavor Health",
+   "kinds": [
+    "surgical-technologist"
+   ],
+   "where": "Glenview, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$27.14 - $40.71/hour",
+   "posted_on": "2026-12-29",
+   "url": "https://carejobs.now/jobs/endeavor-health/certified-surgical-technologist-cardiovascular-institute-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Certified Surgical Technologist",
    "employer": "Endeavor Health",
    "kinds": [
@@ -23750,6 +23943,34 @@
    "pay": "$27.14 - $40.71/hour",
    "posted_on": "2026-11-30",
    "url": "https://carejobs.now/jobs/endeavor-health/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Surgical Technologist - Days",
+   "employer": "Endeavor Health",
+   "kinds": [
+    "surgical-technologist"
+   ],
+   "where": "Skokie, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$25.36 - $38.04/hour",
+   "posted_on": "2026-10-12",
+   "url": "https://carejobs.now/jobs/endeavor-health/surgical-technologist-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Certified Surgical Technologist -Main Operating Room - Days",
+   "employer": "Endeavor Health",
+   "kinds": [
+    "surgical-technologist"
+   ],
+   "where": "Glenview, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$25.36 - $38.04/hour",
+   "posted_on": "2026-10-08",
+   "url": "https://carejobs.now/jobs/endeavor-health/certified-surgical-technologist-main-operating-room-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Certified Surgical Technologist - Labor & Delivery - Days",
@@ -24068,20 +24289,6 @@
    "pay": "$2,008.45/week",
    "posted_on": "2026-12-29",
    "url": "https://carejobs.now/jobs/malone-healthcare/surgical-tech-herrin-il?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Certified Surgical Technologist Cardiovascular Institute - Days",
-   "employer": "Endeavor Health",
-   "kinds": [
-    "surgical-technologist"
-   ],
-   "where": "Glenview, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$27.14 - $40.71/hour",
-   "posted_on": "2026-12-29",
-   "url": "https://carejobs.now/jobs/endeavor-health/certified-surgical-technologist-cardiovascular-institute-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Travel Operating Room Tech - Operating Room Open Heart - Bloomington, IL",
@@ -29926,18 +30133,18 @@
    "url": "https://carejobs.now/jobs/all-med-search/certified-surgical-technologist-cvor-las-vegas-nv?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
-   "title": "Surgical Technologist",
-   "employer": "Amergis Healthcare Staffing",
+   "title": "Travel - Certified Surgical Tech (CST) - Littleton, NH",
+   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
    "kinds": [
     "surgical-technologist"
    ],
-   "where": "Lebanon, NH",
+   "where": "Littleton, NH",
    "states": [
     "NH"
    ],
-   "pay": "$2963/week",
-   "posted_on": "2026-12-30",
-   "url": "https://carejobs.now/jobs/amergis/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+   "pay": "$2105-$2355/wk",
+   "posted_on": "2026-12-22",
+   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-certified-surgical-tech-cst-littleton-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Travel Certified Surgical Tech - Peterborough, NH",
@@ -29995,6 +30202,20 @@
    ],
    "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/ahs-staffing/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Surgical Technologist",
+   "employer": "Amergis Healthcare Staffing",
+   "kinds": [
+    "surgical-technologist"
+   ],
+   "where": "Lebanon, NH",
+   "states": [
+    "NH"
+   ],
+   "pay": "$2963/week",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/amergis/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Temp - Certified Surgical Tech (CST) - General (Days) Littleton, NH",
@@ -34870,6 +35091,20 @@
    "url": "https://carejobs.now/jobs/cookeville-regional-medical-center/certified-surgical-technologist-surgery-unit?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Travel - Certified Surgical Technician - Eagle Pass, TX",
+   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
+   "kinds": [
+    "surgical-technologist"
+   ],
+   "where": "Eagle Pass, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$2040-$2290/wk",
+   "posted_on": "2026-12-16",
+   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-certified-surgical-technician-eagle-pass-tx?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Surgical Technologist II - Austin LDRP, Per Diem Nights",
    "employer": "Texas Children's",
    "kinds": [
@@ -36798,58 +37033,6 @@
    "url": "https://carejobs.now/jobs/advocate-health/surgical-technologist-st-gi-lab?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
-   "title": "Surgical Technologist, Trauma OR",
-   "employer": "ThedaCare",
-   "kinds": [
-    "surgical-technologist"
-   ],
-   "where": "Neenah, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-10-14",
-   "url": "https://carejobs.now/jobs/thedacare/surgical-technologist-trauma-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Trauma OR Surgical Technologist",
-   "employer": "ThedaCare",
-   "kinds": [
-    "surgical-technologist"
-   ],
-   "where": "Neenah, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-10-14",
-   "url": "https://carejobs.now/jobs/thedacare/trauma-or-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Surgical Technologist - Full Time",
-   "employer": "ThedaCare",
-   "kinds": [
-    "surgical-technologist"
-   ],
-   "where": "Appleton, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-07-29",
-   "url": "https://carejobs.now/jobs/thedacare/surgical-technologist-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Surgical Technologist - Part Time",
-   "employer": "ThedaCare",
-   "kinds": [
-    "surgical-technologist"
-   ],
-   "where": "Appleton, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-07-29",
-   "url": "https://carejobs.now/jobs/thedacare/surgical-technologist-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
    "title": "Certified Surgical Technologist - CVOR",
    "employer": "AHS Staffing",
    "kinds": [
@@ -37497,6 +37680,20 @@
    "url": "https://carejobs.now/jobs/bluebird-staffing/travel-sterile-processing-technologist-sitka-ak?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Travel Sterile Processing Technician - Tucson, AZ",
+   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
+   "kinds": [
+    "sterile-processing-technician"
+   ],
+   "where": "Tucson, AZ",
+   "states": [
+    "AZ"
+   ],
+   "pay": "$1001-$1251/wk",
+   "posted_on": "2026-11-20",
+   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Sterile Processing Technician I - Rotating - Tucson, AZ",
    "employer": "Tucson Medical Center",
    "kinds": [
@@ -37759,20 +37956,6 @@
    ],
    "posted_on": "2026-11-25",
    "url": "https://carejobs.now/jobs/ansible-government-solutions/sterile-processing-technician-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Travel Sterile Processing Technician - Tucson, AZ",
-   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
-   "kinds": [
-    "sterile-processing-technician"
-   ],
-   "where": "Tucson, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$1001-$1251/wk",
-   "posted_on": "2026-11-20",
-   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "SPD Technician, Main SPD - Flagstaff, AZ",
@@ -40001,20 +40184,6 @@
    "url": "https://carejobs.now/jobs/northeast-georgia-health-system/certified-sterile-processing-tech-spd-tech-full-time-11-00-pm-7-30-am?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
-   "title": "Sterile Processing Tech - Rotating (40)",
-   "employer": "AHS Staffing",
-   "kinds": [
-    "sterile-processing-technician"
-   ],
-   "where": "Ewa Beach, HI",
-   "states": [
-    "HI"
-   ],
-   "pay": "$16/hr",
-   "posted_on": "2026-12-30",
-   "url": "https://carejobs.now/jobs/ahs-staffing/sterile-processing-tech-rotating-40?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
    "title": "Travel Sterile Processing Technician - Ewa Beach, HI",
    "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
    "kinds": [
@@ -40027,6 +40196,20 @@
    "pay": "$2261-$2511/wk",
    "posted_on": "2026-11-12",
    "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-ewa-beach-hi?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
+   "title": "Sterile Processing Tech - Rotating (40)",
+   "employer": "AHS Staffing",
+   "kinds": [
+    "sterile-processing-technician"
+   ],
+   "where": "Ewa Beach, HI",
+   "states": [
+    "HI"
+   ],
+   "pay": "$16/hr",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/ahs-staffing/sterile-processing-tech-rotating-40?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Sterile Processing Technician Lead",
@@ -41538,6 +41721,20 @@
    "url": "https://carejobs.now/jobs/adventhealth/certified-sterile-processing-technician-lenexa-city-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Travel Sterile Processing Technician - Prestonsburg, KY",
+   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
+   "kinds": [
+    "sterile-processing-technician"
+   ],
+   "where": "Prestonsburg, KY",
+   "states": [
+    "KY"
+   ],
+   "pay": "$1331-$1581/wk",
+   "posted_on": "2026-12-09",
+   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-prestonsburg-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Sterile Process Tech I, Jewish Hospital, 10:30p-7a - Louisville, KY",
    "employer": "UofL Health",
    "kinds": [
@@ -41728,20 +41925,6 @@
    "pay": "$1,226 - $1,290/week",
    "posted_on": "2026-12-09",
    "url": "https://carejobs.now/jobs/glc-on-the-go/sterile-processing-tech-prestonsburg-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Travel Sterile Processing Technician - Prestonsburg, KY",
-   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
-   "kinds": [
-    "sterile-processing-technician"
-   ],
-   "where": "Prestonsburg, KY",
-   "states": [
-    "KY"
-   ],
-   "pay": "$1331-$1581/wk",
-   "posted_on": "2026-12-09",
-   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-prestonsburg-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Sterile Processing Technican",
@@ -42042,20 +42225,6 @@
    ],
    "posted_on": "2026-06-23",
    "url": "https://carejobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/lead-sterile-processing-technician-kings-hwy?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Lead Sterile Processing Technician",
-   "employer": "University of Maryland Medical System",
-   "kinds": [
-    "sterile-processing-technician"
-   ],
-   "where": "Easton, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$20.47 - $28.64/hour",
-   "posted_on": "2026-07-27",
-   "url": "https://carejobs.now/jobs/university-of-maryland-medical-system/lead-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Travel Sterile Processing Tech Sterile Processing Tech — Towson, MD — $1105 Est. Wkly - Towson, MD",
@@ -43182,6 +43351,20 @@
    "url": "https://carejobs.now/jobs/munson-healthcare/sterile-processing-tech-i-hands-on-full-time-opportunities-no-patient-care-traverse-city?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Travel Sterile Processing Technician - Rochester, MN",
+   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
+   "kinds": [
+    "sterile-processing-technician"
+   ],
+   "where": "Rochester, MN",
+   "states": [
+    "MN"
+   ],
+   "pay": "$1,309–$1,672/wk",
+   "posted_on": "2026-12-11",
+   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-rochester-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Sterile Processing Tech I | Hospital Evenings",
    "employer": "CentraCare",
    "kinds": [
@@ -43292,20 +43475,6 @@
    ],
    "posted_on": "2026-12-14",
    "url": "https://carejobs.now/jobs/sanford-health/associate-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Travel Sterile Processing Technician - Rochester, MN",
-   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
-   "kinds": [
-    "sterile-processing-technician"
-   ],
-   "where": "Rochester, MN",
-   "states": [
-    "MN"
-   ],
-   "pay": "$1,309–$1,672/wk",
-   "posted_on": "2026-12-11",
-   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-rochester-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Sterile Processing Technician - Part Time Flex - Day Shift - Detroit Lakes, MN",
@@ -43576,6 +43745,20 @@
    "url": "https://carejobs.now/jobs/magnolia-regional-health-center/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Travel Sterile Processing Technician - Washington, MO",
+   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
+   "kinds": [
+    "sterile-processing-technician"
+   ],
+   "where": "Washington, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": "$1105-$1355/wk",
+   "posted_on": "2026-11-11",
+   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-washington-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Certified Sterile Processing Technician (Weekend)",
    "employer": "Mosaic Life Care",
    "kinds": [
@@ -43775,20 +43958,6 @@
    ],
    "posted_on": "2026-11-13",
    "url": "https://carejobs.now/jobs/mosaic-life-care/general-duty-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Travel Sterile Processing Technician - Washington, MO",
-   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
-   "kinds": [
-    "sterile-processing-technician"
-   ],
-   "where": "Washington, MO",
-   "states": [
-    "MO"
-   ],
-   "pay": "$1105-$1355/wk",
-   "posted_on": "2026-11-11",
-   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-washington-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Registered Sterile Processing Technician",
@@ -45614,6 +45783,20 @@
    "url": "https://carejobs.now/jobs/commonspirit-health/central-sterile-technician-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Travel Sterile Processing Technician - Columbus, OH",
+   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
+   "kinds": [
+    "sterile-processing-technician"
+   ],
+   "where": "Columbus, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": "$1171-$1421/wk",
+   "posted_on": "2026-12-17",
+   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-columbus-oh?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Sterile Processing Tech ~ Evening",
    "employer": "Cincinnati Children's Hospital Medical Center",
    "kinds": [
@@ -45905,20 +46088,6 @@
    ],
    "posted_on": "2026-12-18",
    "url": "https://carejobs.now/jobs/university-hospitals/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Travel Sterile Processing Technician - Columbus, OH",
-   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
-   "kinds": [
-    "sterile-processing-technician"
-   ],
-   "where": "Columbus, OH",
-   "states": [
-    "OH"
-   ],
-   "pay": "$1171-$1421/wk",
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-columbus-oh?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Travel Sterile Processing Tech Hospital - Columbus, OH",
@@ -47281,6 +47450,20 @@
    "url": "https://carejobs.now/jobs/avera-health/sterile-processing-technician-non-certified?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Travel Sterile Processing Technician - Knoxville, TN",
+   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
+   "kinds": [
+    "sterile-processing-technician"
+   ],
+   "where": "Knoxville, TN",
+   "states": [
+    "TN"
+   ],
+   "pay": "$852-$1102/wk",
+   "posted_on": "2026-12-07",
+   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-knoxville-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Travel Sterile Processing Tech - Knoxville, TN",
    "employer": "Gifted Healthcare",
    "kinds": [
@@ -47398,20 +47581,6 @@
    "pay": "$40/hour",
    "posted_on": "2026-12-08",
    "url": "https://carejobs.now/jobs/glc-on-the-go/central-sterile-processing-tech-farragut-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Travel Sterile Processing Technician - Knoxville, TN",
-   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
-   "kinds": [
-    "sterile-processing-technician"
-   ],
-   "where": "Knoxville, TN",
-   "states": [
-    "TN"
-   ],
-   "pay": "$852-$1102/wk",
-   "posted_on": "2026-12-07",
-   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-knoxville-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Sterile Processing Technician, FT40",
@@ -48774,6 +48943,20 @@
    "url": "https://carejobs.now/jobs/marshall-health-network/or-sterile-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
+   "title": "Travel Sterile Processing Technician - Madison, WI",
+   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
+   "kinds": [
+    "sterile-processing-technician"
+   ],
+   "where": "Madison, WI",
+   "states": [
+    "WI"
+   ],
+   "pay": "$1119-$1369/wk",
+   "posted_on": "2026-12-07",
+   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-madison-wi?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
+  },
+  {
    "title": "Travel Allied: Sterile Processing Tech - Madison, WI",
    "employer": "Wellspring One",
    "kinds": [
@@ -48936,20 +49119,6 @@
    "pay": "$19.79 - $28.69/hour",
    "posted_on": "2026-12-10",
    "url": "https://carejobs.now/jobs/mercyhealth/sterile-processing-technician-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
-  },
-  {
-   "title": "Travel Sterile Processing Technician - Madison, WI",
-   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
-   "kinds": [
-    "sterile-processing-technician"
-   ],
-   "where": "Madison, WI",
-   "states": [
-    "WI"
-   ],
-   "pay": "$1119-$1369/wk",
-   "posted_on": "2026-12-07",
-   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-madison-wi?utm_source=github&utm_medium=respiratory-surgical-jobs-list"
   },
   {
    "title": "Sterile Processing Tech non-cert (FT/Day)",

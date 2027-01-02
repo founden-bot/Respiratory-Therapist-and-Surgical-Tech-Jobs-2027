@@ -1,11 +1,11 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Springfield, MO (2027)"
-description: "21 open respiratory therapist and surgical tech jobs in Springfield, Missouri, with the pay each posting states. Updated every day."
+description: "22 open respiratory therapist and surgical tech jobs in Springfield, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Springfield, MO (2027)
 
-**21 open respiratory therapist and surgical tech jobs in Springfield, MO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Missouri: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**22 open respiratory therapist and surgical tech jobs in Springfield, MO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Missouri: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -16,6 +16,7 @@ description: "21 open respiratory therapist and surgical tech jobs in Springfiel
 | Mercy | [Registered Respiratory Therapist-Child/Nights/FT](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-child-nights-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 17 |
 | Mercy | [Registered Respiratory Therapist - $10K Sign on Bonus](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-10k-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Nov 19 |
 | Mercy | [Registered Respiratory Therapist - Full Time - Nights & Evenings](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-full-time-nights-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Oct 26 |
+| Mercy | [Registered Respiratory Therapist - Nights and Evenings](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-nights-and-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Oct 16 |
 | Mercy | [Respiratory Therapist- GIG/Flex/Per Diem/PRN - Springfield](https://carejobs.now/jobs/mercy/respiratory-therapist-gig-flex-per-diem-prn-springfield?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $35/hr | Jul 27 |
 | AHS Staffing | [Travel: Surg Tech Cardio OR - Days (4x10)](https://carejobs.now/jobs/ahs-staffing/travel-surg-tech-cardio-or-days-4x10?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $15/hr | Jan 1 |
 | Anders Group | [Travel Certified Surgical Tech](https://carejobs.now/jobs/anders-group/travel-certified-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |

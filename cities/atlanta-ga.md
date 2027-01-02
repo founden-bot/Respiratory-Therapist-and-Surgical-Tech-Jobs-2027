@@ -13,6 +13,7 @@ description: "27 open respiratory therapist and surgical tech jobs in Atlanta, G
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 31 |
 | Clear Choice Resources | [Travel Respiratory Therapy - RRT](https://carejobs.now/jobs/clear-choice-resources/travel-respiratory-therapy-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,425-$2,723/wk | Jan 1 |
 | Concentric Healthcare Solutions | [Respiratory Therapist](https://carejobs.now/jobs/concentric-healthcare-solutions/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
 | Convergence Medical Staffing | [Travel Registered Respiratory Therapist - Respiratory Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-registered-respiratory-therapist-respiratory-therapy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,410-$3,090/wk | Jan 1 |
@@ -22,7 +23,6 @@ description: "27 open respiratory therapist and surgical tech jobs in Atlanta, G
 | Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,470-$3,617/wk | Jan 1 |
 | Voca Healthcare | [Travel Respiratory Therapist](https://carejobs.now/jobs/voca-healthcare/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $43.48-$81.28/hr | Jan 1 |
 | Atlas MedStaff | [OR Tech: OR Tech](https://carejobs.now/jobs/atlas-medstaff/or-tech-or-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 31 |
-| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 31 |
 | Concentric Healthcare Solutions | [Cardiovascular Operating Room Technician](https://carejobs.now/jobs/concentric-healthcare-solutions/cardiovascular-operating-room-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
 | ARMStaffing | [Travel Surg Tech - OR Tech Surg Tech - OR Tech - Atlanta, GA - $1662 Est. Wkly - Atlanta, GA](https://carejobs.now/jobs/armstaffing/travel-surg-tech-or-tech-surg-tech-or-tech-atlanta-ga-1662-est-wkly-atlanta-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1662.38/wk | Dec 24 |
 | Revolution Healthcare Services | [Surgical Tech: Certified Surgical Tech - Atlanta, GA](https://carejobs.now/jobs/revolution-healthcare-services/surgical-tech-certified-surgical-tech-atlanta-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $16/hr | Dec 23 |

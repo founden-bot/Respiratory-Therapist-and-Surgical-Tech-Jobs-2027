@@ -64,10 +64,11 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (454), [Surgical tech
 
 ## Surgical technologists
 
-**285 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $28.85 and $41.68, with $33.84 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/texas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**285 open in Texas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $28.85 and $41.68, with $33.84 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/texas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - Certified Surgical Technician - Eagle Pass, TX](https://carejobs.now/jobs/epic-travel-staffing/travel-certified-surgical-technician-eagle-pass-tx?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Eagle Pass, TX | $2040-$2290/wk | Dec 16 |
 | Texas Children's | [Surgical Technologist II - Austin LDRP, Per Diem Nights](https://carejobs.now/jobs/texas-childrens/surgical-technologist-ii-austin-ldrp-per-diem-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Austin, TX |  | Nov 21 |
 | Texas Children's | [Surgical Technologist II](https://carejobs.now/jobs/texas-childrens/surgical-technologist-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Conroe, TX |  | Dec 27 |
 | Gifted Healthcare | [Travel Operating Room Certified Surgical Technologist (CST) - Austin, TX](https://carejobs.now/jobs/gifted-healthcare/travel-operating-room-certified-surgical-technologist-cst-austin-tx?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Austin, TX |  | Jan 1 |

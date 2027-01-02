@@ -13,6 +13,7 @@ description: "21 open respiratory therapist and surgical tech jobs in Tacoma, Wa
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - RRT - NICU - Tacoma, WA](https://carejobs.now/jobs/epic-travel-staffing/travel-rrt-nicu-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2559-$2809/wk | Dec 30 |
 | Anders Group | [Travel Respiratory Therapist](https://carejobs.now/jobs/anders-group/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
 | Converdia Health Staffing | [Travel Surgical Tech - CVOR](https://carejobs.now/jobs/converdia-health-staffing/travel-surgical-tech-cvor?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,548-$2,487/wk | Jan 1 |
 | Converdia Health Staffing | [Travel Surgical Tech - General Surg](https://carejobs.now/jobs/converdia-health-staffing/travel-surgical-tech-general-surg?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,061-$2,392/wk | Jan 1 |
@@ -26,7 +27,6 @@ description: "21 open respiratory therapist and surgical tech jobs in Tacoma, Wa
 | Advantis Medical | [Travel Registered Respiratory Therapist - Tacoma, WA](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2613/wk | Dec 30 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Tacoma, WA](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2752.2/wk | Dec 30 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - Pediatric Intensive Care Unit - Tacoma, WA](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-pediatric-intensive-care-unit-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2752.2/wk | Dec 30 |
-| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - RRT - NICU - Tacoma, WA](https://carejobs.now/jobs/epic-travel-staffing/travel-rrt-nicu-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2559-$2809/wk | Dec 30 |
 | Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - RRT - Peds - Tacoma, WA](https://carejobs.now/jobs/epic-travel-staffing/travel-rrt-peds-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2559-$2809/wk | Dec 30 |
 | Lucid Staffing Solutions | [Travel Surgical Tech (CST): CVOR - Tacoma, WA](https://carejobs.now/jobs/lucid-staffing-solutions/travel-surgical-tech-cst-cvor-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2447.00/week | Dec 29 |
 | Lucid Staffing Solutions | [Travel Surgical Tech (CST): OR - Tacoma, WA](https://carejobs.now/jobs/lucid-staffing-solutions/travel-surgical-tech-cst-or-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2057.89/week | Dec 29 |

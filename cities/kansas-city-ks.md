@@ -13,8 +13,8 @@ description: "5 open respiratory therapist and surgical tech jobs in Kansas City
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| The University of Kansas Health System | [Surgical Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
 | The University of Kansas Health System | [Respiratory Therapist](https://carejobs.now/jobs/the-university-of-kansas-health-system/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
+| The University of Kansas Health System | [Surgical Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
 | Prime Healthcare | [Certified Surgical Technologist](https://carejobs.now/jobs/prime-healthcare/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 15 |
 | Prime Healthcare | [Central Sterile Processing Technician](https://carejobs.now/jobs/prime-healthcare/central-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 1 |
 | The University of Kansas Health System | [Sterile Processing Technician](https://carejobs.now/jobs/the-university-of-kansas-health-system/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Nov 23 |

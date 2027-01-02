@@ -17,7 +17,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (315), [Surgical tech
 
 ## Respiratory therapists
 
-**315 open in Georgia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $35.00 and $41.33, with $38.38 in the middle. The 45 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/georgia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**315 open in Georgia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $35.00 and $41.33, with $38.38 in the middle. The 47 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/georgia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -26,6 +26,9 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (315), [Surgical tech
 | Advocate Health | [Registered Respiratory Therapist - Respiratory Department](https://carejobs.now/jobs/advocate-health/registered-respiratory-therapist-respiratory-department?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Macon, GA | $30.7-$46.05/hr | Oct 27 |
 | Advocate Health | [Critical Care Respiratory Therapist - FT Days (7a-7p) Atrium Health Navicent](https://carejobs.now/jobs/advocate-health/critical-care-respiratory-therapist-ft-days-7a-7p-atrium-health-navicent?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Macon, GA | $33.05-$49.6/hr | Jul 20 |
 | Advocate Health | [Registered Respiratory Therapist - Cardiology Department](https://carejobs.now/jobs/advocate-health/registered-respiratory-therapist-cardiology-department?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Milledgeville, GA | $30.7-$46.05/hr | Jan 11, 2026 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - RRT - NICU - Lawrenceville, GA](https://carejobs.now/jobs/epic-travel-staffing/travel-rrt-nicu-lawrenceville-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lawrenceville, GA | $1677-$1927/wk | Dec 10 |
+| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta, McDonough and 2 more, GA |  | Dec 31 |
+| Upson Regional Medical Center | [Registered Respiratory Therapist](https://carejobs.now/jobs/upson-regional-medical-center/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Thomaston, GA |  | Sep 26, 2025 |
 | Gifted Healthcare | [Travel Respiratory Registered Respiratory Therapist - Augusta, GA](https://carejobs.now/jobs/gifted-healthcare/travel-respiratory-registered-respiratory-therapist-augusta-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Augusta, GA |  | Jan 1 |
 | AHS Staffing | [RRT-NICU Respiratory / Neuro Diagnostics](https://carejobs.now/jobs/ahs-staffing/rrt-nicu-respiratory-neuro-diagnostics?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Macon, GA |  | Jan 1 |
 | Voca Healthcare | [Travel Respiratory Therapist](https://carejobs.now/jobs/voca-healthcare/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta, GA | $43.48-$81.28/hr | Jan 1 |
@@ -47,7 +50,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (315), [Surgical tech
 | Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta, Austell and 1 more, GA | $1,470-$3,617/wk | Jan 1 |
 | Anders Group | [Travel Respiratory Therapist](https://carejobs.now/jobs/anders-group/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Thomasville, Augusta and 2 more, GA |  | Jan 1 |
 | Coast Medical Service | [Allied: Respiratory Therapist](https://carejobs.now/jobs/coast-medical-service/allied-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Thomasville, Austell and 2 more, GA |  | Dec 31 |
-| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Atlanta, McDonough and 2 more, GA |  | Dec 31 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Thomasville, GA](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-thomasville-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Thomasville, GA | $1822/wk | Dec 31 |
 | Staff Relief, Inc. | [RRT - ALLIED - Travel - Thomasville, GA](https://carejobs.now/jobs/staff-relief-inc/rrt-allied-travel-thomasville-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Thomasville, GA | $1998/wk | Dec 31 |
 | ProCare USA | [Travel Registered Respiratory Therapist - Thomasville, GA](https://carejobs.now/jobs/procare-usa/travel-registered-respiratory-therapist-thomasville-ga?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Thomasville, GA | $1740.96/wk | Dec 31 |

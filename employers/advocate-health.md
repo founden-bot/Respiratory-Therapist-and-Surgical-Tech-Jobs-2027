@@ -5,7 +5,7 @@ description: "Open respiratory therapist and surgical tech jobs at Advocate Heal
 
 # Advocate Health: respiratory therapist and surgical tech jobs (2027)
 
-**83 open respiratory therapist and surgical tech jobs at Advocate Health on this list. Updated Jan 1, 2027.** [Advocate Health on CareJobs.Now](https://carejobs.now/employers/advocate-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**79 open respiratory therapist and surgical tech jobs at Advocate Health on this list. Updated Jan 1, 2027.** [Advocate Health on CareJobs.Now](https://carejobs.now/employers/advocate-health?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,14 +13,12 @@ description: "Open respiratory therapist and surgical tech jobs at Advocate Heal
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Respiratory Therapist (RT)](https://carejobs.now/jobs/advocate-health/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Downers Grove, Barrington and 2 more, IL | $33.05-$53.25/hr | Dec 23 |
+| [Respiratory Therapist (RT)](https://carejobs.now/jobs/advocate-health/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kenosha, Oshkosh and 4 more, WI | $33.05-$53.25/hr | Dec 23 |
 | [Respiratory Therapist (RT) Pulmonary Clinic](https://carejobs.now/jobs/advocate-health/respiratory-therapist-rt-pulmonary-clinic?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Milwaukee, WI | $33.05-$49.6/hr | Dec 16 |
 | [Surgical Technologist (ST) - Green Bay](https://carejobs.now/jobs/advocate-health/surgical-technologist-st-green-bay?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Green Bay, WI | $26.55-$39.85/hr | Dec 15 |
 | [Certified Surgical Technologist - Work On Weekend](https://carejobs.now/jobs/advocate-health/certified-surgical-technologist-work-on-weekend?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Macon, GA | $26.55-$39.85/hr | Dec 14 |
 | [Respiratory Therapist, (RRT)](https://carejobs.now/jobs/advocate-health/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Winston-Salem, North Wilkesboro and 2 more, NC | $30.70-$60/hr | Dec 14 |
-| [Respiratory therapist](https://carejobs.now/jobs/advocate-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Libertyville, Elgin and 1 more, IL | $33.05-$57.30/hr | Dec 14 |
 | [Registered Respiratory Therapist I, Stanly](https://carejobs.now/jobs/advocate-health/registered-respiratory-therapist-i-stanly?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Albemarle, NC | $33.05-$49.6/hr | Dec 9 |
-| [Respiratory Therapist- Pediatric Transport Team .9 7p](https://carejobs.now/jobs/advocate-health/respiratory-therapist-pediatric-transport-team-9-7p?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Elmhurst, IL | $38.2-$57.3/hr | Dec 9 |
 | [Registered Respiratory Therapist I Float, University City](https://carejobs.now/jobs/advocate-health/registered-respiratory-therapist-i-float-university-city?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Charlotte, NC | $30.70-$49.60/hr | Dec 7 |
 | [Registered Respiratory Therapist I, Mercy,](https://carejobs.now/jobs/advocate-health/registered-respiratory-therapist-i-mercy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Charlotte, NC | $30.70-$49.60/hr | Dec 7 |
 | [Registered Respiratory Therapist SE, Cleveland](https://carejobs.now/jobs/advocate-health/registered-respiratory-therapist-se-cleveland?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shelby, NC | $33.05-$49.6/hr | Dec 2 |
@@ -29,7 +27,6 @@ description: "Open respiratory therapist and surgical tech jobs at Advocate Heal
 | [Surgical Technologist I - University City](https://carejobs.now/jobs/advocate-health/surgical-technologist-i-university-city?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Charlotte, NC | $25.3-$37.95/hr | Dec 1 |
 | [Respiratory Therapist SE, Lincoln](https://carejobs.now/jobs/advocate-health/respiratory-therapist-se-lincoln?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lincolnton, NC | $33.05-$49.6/hr | Nov 23 |
 | [Surgical Technologist (ST) - Weekend Program](https://carejobs.now/jobs/advocate-health/surgical-technologist-st-weekend-program?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oconomowoc, WI | $26.55-$39.85/hr | Nov 23 |
-| [Lead Respiratory Therapist](https://carejobs.now/jobs/advocate-health/lead-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Elgin, IL | $38.2-$57.3/hr | Nov 20 |
 | [Respiratory Therapist - WI Regional Resource Team](https://carejobs.now/jobs/advocate-health/respiratory-therapist-wi-regional-resource-team?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Green Bay and Milwaukee, WI | $33.05-$49.6/hr | Nov 20 |
 | [Respiratory Therapist - WI Division Resource Team- Zone 1](https://carejobs.now/jobs/advocate-health/respiratory-therapist-wi-division-resource-team-zone-1?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Green Bay, WI | $33.05-$49.6/hr | Nov 19 |
 | [WI Resource Respiratory Therapist - Regional Float Pool](https://carejobs.now/jobs/advocate-health/wi-resource-respiratory-therapist-regional-float-pool?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Milwaukee, WI | $33.05-$49.6/hr | Nov 19 |
@@ -52,7 +49,6 @@ description: "Open respiratory therapist and surgical tech jobs at Advocate Heal
 | [Surgical Technologist I - General](https://carejobs.now/jobs/advocate-health/surgical-technologist-i-general?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cudahy and Milwaukee, WI | $26.55-$39.85/hr | Sep 28 |
 | [CVOR Surgical Technologist III - Operating Room](https://carejobs.now/jobs/advocate-health/cvor-surgical-technologist-iii-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Concord, NC | $26.55-$39.85/hr | Sep 24 |
 | [Respiratory Therapist II Mobile Medicine](https://carejobs.now/jobs/advocate-health/respiratory-therapist-ii-mobile-medicine?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Charlotte, NC | $33.05-$49.6/hr | Sep 23 |
-| [Resource Respiratory Therapist Float](https://carejobs.now/jobs/advocate-health/resource-respiratory-therapist-float?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Elgin, IL | $30.70-$53.25/hr | Sep 17 |
 | [Registered Respiratory Therapist SE, AH Cabarrus](https://carejobs.now/jobs/advocate-health/registered-respiratory-therapist-se-ah-cabarrus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Concord, NC | $30.7-$46.05/hr | Sep 16 |
 | [Registered Respiratory Therapist I, Atrium Health Levine Children's Hospital, FT Nights](https://carejobs.now/jobs/advocate-health/registered-respiratory-therapist-i-atrium-health-levine-children-s-hospital-ft-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Charlotte, NC | $30.7-$46.05/hr | Sep 12 |
 | [Surgical Technologist I - Ortho Specialty](https://carejobs.now/jobs/advocate-health/surgical-technologist-i-ortho-specialty?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Milwaukee, WI | $26.55-$39.85/hr | Sep 9 |

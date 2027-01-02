@@ -13,9 +13,9 @@ description: "Open respiratory therapist and surgical tech jobs at Amergis Healt
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Respiratory Therapist](https://carejobs.now/jobs/amergis/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Torrance, CA | $2802/week | Dec 30 |
-| [Surgical Technologist](https://carejobs.now/jobs/amergis/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lebanon, NH | $2963/week | Dec 30 |
 | [Respiratory Therapist (RT)](https://carejobs.now/jobs/amergis/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ |  | Jan 1 |
 | [Cardiovascular Surgical Technician](https://carejobs.now/jobs/amergis/cardiovascular-surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Danbury, CT | $2,231-$2,846/wk | Dec 30 |
+| [Respiratory Therapist](https://carejobs.now/jobs/amergis/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Torrance, CA | $2802/week | Dec 30 |
 | [Sterile Processing Technician](https://carejobs.now/jobs/amergis/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Towson, Easton and 1 more, MD | $1,200-$2,404/wk | Dec 30 |
 | [Surgical Technician](https://carejobs.now/jobs/amergis/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Petersburg, FL |  | Dec 30 |
+| [Surgical Technologist](https://carejobs.now/jobs/amergis/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lebanon, NH | $2963/week | Dec 30 |

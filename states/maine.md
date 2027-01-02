@@ -21,6 +21,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (59), [Surgical techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland and Bangor, ME |  | Dec 31 |
 | Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Biddeford and Portland, ME |  | Jan 1 |
 | Amergis Healthcare Staffing | [Respiratory Therapist (RT)](https://carejobs.now/jobs/amergis/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Carribou, ME |  | Jan 1 |
 | Converdia Health Staffing | [Travel Respiratory Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bangor and Ellsworth, ME | $1,298-$3,732/wk | Jan 1 |
@@ -28,7 +29,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (59), [Surgical techn
 | Anders Group | [Travel Respiratory Therapist](https://carejobs.now/jobs/anders-group/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bangor and Ellsworth, ME |  | Jan 1 |
 | Coast Medical Service | [Allied: Respiratory Therapist](https://carejobs.now/jobs/coast-medical-service/allied-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bangor and Ellsworth, ME |  | Dec 31 |
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - Bangor, ME](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-bangor-me?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bangor, ME | $2326/wk | Dec 31 |
-| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland and Bangor, ME |  | Dec 31 |
 | AdaptHealth | [Field Respiratory Therapist](https://carejobs.now/jobs/adapthealth/field-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portland, ME |  | Dec 31 |
 | Atlas MedStaff | [Respiratory Therapist: ER](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-er?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bangor, ME |  | Dec 31 |
 | Northern Light Health | [Respiratory Therapist- RTT](https://carejobs.now/jobs/northern-light-health/respiratory-therapist-rtt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ellsworth and Presque Isle, ME |  | Dec 31 |

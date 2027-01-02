@@ -13,8 +13,8 @@ description: "5 open respiratory therapist and surgical tech jobs in Rochester, 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Rochester, MN](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-rochester-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,309-$1,672/wk | Dec 11 |
 | Mayo Clinic | [Surgical Technologist](https://carejobs.now/jobs/mayo-clinic/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $32.53-$46.78/hr | Dec 30 |
 | Mayo Clinic | [Lab Processing Assistant - Central Processing Lab](https://carejobs.now/jobs/mayo-clinic/lab-processing-assistant-central-processing-lab?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $20-$26.44/hr | Dec 29 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Tech - Rochester, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-tech-rochester-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,311-$1,317/wk | Dec 21 |
-| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Rochester, MN](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-rochester-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,309-$1,672/wk | Dec 11 |
 | Mayo Clinic | [Sterile Processing Technician (Paid Training Provided)](https://carejobs.now/jobs/mayo-clinic/sterile-processing-technician-paid-training-provided?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $21.96-$29.02/hr | Dec 8 |

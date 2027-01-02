@@ -11,17 +11,16 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Rochester](../cities/rochester-ny.md) (17), [Syracuse](../cities/syracuse-ny.md) (15), [New York](../cities/new-york-ny.md) (14), [Ithaca](../cities/ithaca-ny.md) (8), [Albany](../cities/albany-ny.md) (7), [Batavia](../cities/batavia-ny.md) (6), [Brooklyn](../cities/brooklyn-ny.md) (6), [Geneva](../cities/geneva-ny.md) (6), [Bethpage](../cities/bethpage-ny.md) (5)
+By city: [Rochester](../cities/rochester-ny.md) (17), [Syracuse](../cities/syracuse-ny.md) (15), [New York](../cities/new-york-ny.md) (13), [Ithaca](../cities/ithaca-ny.md) (8), [Albany](../cities/albany-ny.md) (7), [Batavia](../cities/batavia-ny.md) (6), [Brooklyn](../cities/brooklyn-ny.md) (6), [Geneva](../cities/geneva-ny.md) (6), [Bethpage](../cities/bethpage-ny.md) (5)
 
 Jump to: [Respiratory therapists](#respiratory-therapists) (217), [Surgical technologists](#surgical-technologists) (186), [Sterile processing technicians](#sterile-processing-technicians) (67)
 
 ## Respiratory therapists
 
-**217 open in New York. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $41.50 and $55.00, with $45.50 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/new-york?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**217 open in New York. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $41.50 and $55.00, with $45.50 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/new-york?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| The Riverside Premier Rehabilitation and Healing Center | [Licensed Respiratory Therapist](https://carejobs.now/jobs/the-riverside-premier-rehabilitation-and-healing-center/licensed-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New York, NY | $45 - $50 hourly | Oct 29 |
 | Northwell Health | [Registered Respiratory Therapist (Sign-On Bonus Eligible)](https://carejobs.now/jobs/northwell-health/registered-respiratory-therapist-sign-on-bonus-eligible?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Riverhead, NY | $51.27-$65.83/hr | Oct 7 |
 | Voca Healthcare | [Travel Respiratory Therapist](https://carejobs.now/jobs/voca-healthcare/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Batavia, NY | $43.48-$81.28/hr | Jan 1 |
 | Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New York, Brooklyn and 1 more, NY |  | Jan 1 |

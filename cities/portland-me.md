@@ -13,11 +13,11 @@ description: "28 open respiratory therapist and surgical tech jobs in Portland, 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 31 |
 | AHS Staffing | [MMC-P - Travel: Operating Room Tech - Surgical Tech - Days](https://carejobs.now/jobs/ahs-staffing/mmc-p-travel-operating-room-tech-surgical-tech-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $16.75/hr | Jan 1 |
 | Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
 | Health Advocates Network | [Surgical Tech](https://carejobs.now/jobs/health-advocates-network/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
 | AdaptHealth | [Field Respiratory Therapist](https://carejobs.now/jobs/adapthealth/field-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 31 |
-| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 31 |
 | AHS Staffing | [MMC-P - Travel: Registered Respiratory Therapist - Backfill-Nights](https://carejobs.now/jobs/ahs-staffing/mmc-p-travel-registered-respiratory-therapist-backfill-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $24.33/hr | Dec 30 |
 | Concentric Healthcare Solutions | [Respiratory Therapist - ER](https://carejobs.now/jobs/concentric-healthcare-solutions/respiratory-therapist-er?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
 | Fastaff Travel Nursing | [Surgical Tech](https://carejobs.now/jobs/fastaff/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,428-$2,533/wk | Dec 30 |

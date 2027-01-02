@@ -13,6 +13,7 @@ description: "23 open respiratory therapist and surgical tech jobs in Tucson, Ar
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Tucson, AZ](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1001-$1251/wk | Nov 20 |
 | Anders Group | [Travel Respiratory Therapist](https://carejobs.now/jobs/anders-group/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
 | Convergence Medical Staffing | [Travel Registered Respiratory Therapist - Respiratory Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-registered-respiratory-therapist-respiratory-therapy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,410-$3,090/wk | Jan 1 |
 | Gifted Healthcare | [Local Respiratory Certified Respiratory Therapist - Tucson, AZ](https://carejobs.now/jobs/gifted-healthcare/local-respiratory-certified-respiratory-therapist-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
@@ -34,5 +35,4 @@ description: "23 open respiratory therapist and surgical tech jobs in Tucson, Ar
 | Lincare | [Respiratory Therapist](https://carejobs.now/jobs/lincare/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 22 |
 | Tucson Medical Center | [Surgical Technician - Ortho/Neuro Operating Room - Tucson, AZ](https://carejobs.now/jobs/tucson-medical-center/surgical-technician-ortho-neuro-operating-room-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 21 |
 | Tucson Medical Center | [Sterile Processing Tech - Coordinator - Tucson, AZ](https://carejobs.now/jobs/tucson-medical-center/sterile-processing-tech-coordinator-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 16 |
-| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Tucson, AZ](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1001-$1251/wk | Nov 20 |
 | Tenet Healthcare | [Certified Sterile Processing Tech](https://carejobs.now/jobs/tenet-healthcare/certified-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Nov 10 |

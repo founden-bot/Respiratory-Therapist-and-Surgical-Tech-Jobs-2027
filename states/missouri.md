@@ -11,18 +11,21 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [St. Louis](../cities/st-louis-mo.md) (41), [Springfield](../cities/springfield-mo.md) (21), [Kansas City](../cities/kansas-city-mo.md) (17), [Columbia](../cities/columbia-mo.md) (11), [St. Joseph](../cities/st-joseph-mo.md) (7), [Washington](../cities/washington-mo.md) (7)
+By city: [St. Louis](../cities/st-louis-mo.md) (43), [Springfield](../cities/springfield-mo.md) (22), [Kansas City](../cities/kansas-city-mo.md) (17), [Columbia](../cities/columbia-mo.md) (11), [St. Joseph](../cities/st-joseph-mo.md) (7), [Washington](../cities/washington-mo.md) (7)
 
 Jump to: [Respiratory therapists](#respiratory-therapists) (204), [Surgical technologists](#surgical-technologists) (101), [Sterile processing technicians](#sterile-processing-technicians) (33)
 
 ## Respiratory therapists
 
-**204 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $33.70 and $40.20, with $36.86 in the middle. The 56 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**204 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $33.70 and $40.20, with $36.86 in the middle. The 59 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/missouri?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [Registered Respiratory Therapist - Cardiopulmonary Rehab (Part-Time)](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-cardiopulmonary-rehab-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO |  | Dec 28 |
 | Mercy | [Registered Respiratory Therapist-Child/Nights/FT](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-child-nights-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis and Springfield, MO |  | Dec 17 |
+| Mercy | [Registered Respiratory Therapist/FT](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO |  | Dec 17 |
 | Mercy | [Registered Respiratory Therapist/FT Nights - Mercy STL](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-ft-nights-mercy-stl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO |  | Dec 17 |
+| Mercy | [Registered Respiratory Therapist-Child - Mercy Hospital STL](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-child-mercy-hospital-stl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO |  | Dec 3 |
 | Mercy | [Registered Respiratory Therapist/FT Nights Mercy Hospital STL](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-ft-nights-mercy-hospital-stl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO |  | Dec 3 |
 | Mercy | [Registered Respiratory Therapist (Part Time Cardiac Rehab- Carthage)](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-part-time-cardiac-rehab-carthage?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Carthage, MO |  | Nov 24 |
 | Mercy | [RRT/CRT - Respiratory Therapist - Full Time - Nights](https://carejobs.now/jobs/mercy/rrt-crt-respiratory-therapist-full-time-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Washington, MO |  | Nov 23 |
@@ -32,6 +35,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (204), [Surgical tech
 | Mercy | [Registered Respiratory Therapist (RRT)](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Joplin, MO |  | Nov 2 |
 | Mercy | [RRT/CRT - Respiratory Therapist - PRN - Days](https://carejobs.now/jobs/mercy/rrt-crt-respiratory-therapist-prn-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Washington, MO |  | Oct 27 |
 | Mercy | [Registered Respiratory Therapist - Full Time - Nights & Evenings](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-full-time-nights-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, MO |  | Oct 26 |
+| Mercy | [Registered Respiratory Therapist - Nights and Evenings](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-nights-and-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springfield, MO |  | Oct 16 |
 | Mercy | [Registered Respiratory Therapist/Days/Mercy Hospital STL](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-days-mercy-hospital-stl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO |  | Oct 7 |
 | Mercy | [Respiratory Therapist - Mercy Hospital Lebanon, Nights - Full Time, Part Time, PRN](https://carejobs.now/jobs/mercy/respiratory-therapist-mercy-hospital-lebanon-nights-full-time-part-time-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lebanon, MO |  | Oct 1 |
 | Mercy | [Respiratory Therapist- GIG/Flex/Per Diem/PRN - Mercy Washington and Surrounding Communities](https://carejobs.now/jobs/mercy/respiratory-therapist-gig-flex-per-diem-prn-mercy-washington-and-surrounding-communities?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Washington, MO | $35/hr | Jul 31 |
@@ -70,7 +74,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (204), [Surgical tech
 | Cross Country Healthcare | [Travel Respiratory Therapist Registered - St. Louis, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-respiratory-therapist-registered-st-louis-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO | $1862/wk | Dec 28 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Saint Louis, MO](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-saint-louis-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO | $1,940-$2,160/wk | Dec 28 |
 | iDEAL Hire | [Respiratory Therapist - Saint Louis, MO](https://carejobs.now/jobs/ideal-hire/respiratory-therapist-saint-louis-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO | $2078/wk | Dec 28 |
-| Mercy | [Registered Respiratory Therapist - Cardiopulmonary Rehab (Part-Time)](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-cardiopulmonary-rehab-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO |  | Dec 28 |
 | North Kansas City Hospital | [Respiratory Therapist (Reg) - Nights](https://carejobs.now/jobs/north-kansas-city-hospital/respiratory-therapist-reg-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | North Kansas City, MO |  | Dec 28 |
 | ScionHealth | [Respiratory Therapist PRN Nights](https://carejobs.now/jobs/scionhealth/respiratory-therapist-prn-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City and St. Louis, MO |  | Dec 28 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Cape Girardeau, MO](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-cape-girardeau-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cape Girardeau, MO | $1751/wk | Dec 27 |
@@ -131,6 +134,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (204), [Surgical tech
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Washington, MO](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-washington-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Washington, MO | $1105-$1355/wk | Nov 11 |
 | Health Advocates Network | [Sterile Processing Tech](https://carejobs.now/jobs/health-advocates-network/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Washington, MO |  | Jan 1 |
 | Trustaff | [Sterile Processing Tech](https://carejobs.now/jobs/trustaff/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis and Kansas City, MO | $1,068-$1,830/wk | Dec 31 |
 | Mosaic Life Care | [Certified Sterile Processing Technician (Weekend)](https://carejobs.now/jobs/mosaic-life-care/certified-sterile-processing-technician-weekend?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Joseph, MO |  | Dec 31 |
@@ -151,7 +155,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (204), [Surgical tech
 | The University of Kansas Health System | [Sterile Processing Technician](https://carejobs.now/jobs/the-university-of-kansas-health-system/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Liberty, MO |  | Nov 23 |
 | Mercy | [Sterile Processing Instrument Technician, Full Time](https://carejobs.now/jobs/mercy/sterile-processing-instrument-technician-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO |  | Nov 19 |
 | Mosaic Life Care | [General Duty Sterile Processing Technician](https://carejobs.now/jobs/mosaic-life-care/general-duty-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Joseph, MO |  | Nov 13 |
-| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Washington, MO](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-washington-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Washington, MO | $1105-$1355/wk | Nov 11 |
 | Mosaic Life Care | [Registered Sterile Processing Technician](https://carejobs.now/jobs/mosaic-life-care/registered-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Joseph, MO |  | Nov 4 |
 | Lake Regional Health System | [Sterile Processing Technician](https://carejobs.now/jobs/lake-regional-health-system/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Osage Beach, MO |  | Nov 3 |
 | Children's Mercy KC | [Sterile Processing Technician II](https://carejobs.now/jobs/childrens-mercy-kc/sterile-processing-technician-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, MO | $20.27/hr | Oct 19 |

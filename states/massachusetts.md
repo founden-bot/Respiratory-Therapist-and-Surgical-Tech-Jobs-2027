@@ -21,11 +21,11 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (206), [Surgical tech
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Amergis Healthcare Staffing | [Respiratory Therapist (RT)](https://carejobs.now/jobs/amergis/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston and Barnstable, MA |  | Jan 1 |
 | AHS Staffing | [Respiratory / Neuro Diagnostics - RRT @ UMass Memorial Medical Center - University Campus](https://carejobs.now/jobs/ahs-staffing/respiratory-neuro-diagnostics-rrt-umass-memorial-medical-center-university-campus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Worcester, MA | $36.94/hr | Jan 1 |
 | AHS Staffing | [RRT Respiratory / Neuro Diagnostics](https://carejobs.now/jobs/ahs-staffing/rrt-respiratory-neuro-diagnostics?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Groton, MA |  | Jan 1 |
 | Voca Healthcare | [Travel Respiratory Therapist](https://carejobs.now/jobs/voca-healthcare/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oak Bluffs, Salem and 1 more, MA | $43.48-$81.28/hr | Jan 1 |
 | Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston and Plymouth, MA |  | Jan 1 |
+| Amergis Healthcare Staffing | [Respiratory Therapist (RT)](https://carejobs.now/jobs/amergis/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston and Barnstable, MA |  | Jan 1 |
 | ADN Healthcare | [Travel Respiratory Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston, Oak Bluffs and 2 more, MA |  | Jan 1 |
 | Talent4Health | [Travel Allied Health Professional - RRT](https://carejobs.now/jobs/talent4health/travel-allied-health-professional-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston and Plymouth, MA | $1,714-$3,083/wk | Jan 1 |
 | Talent4Health | [Travel Respiratory Therapist (RRT)](https://carejobs.now/jobs/talent4health/travel-respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pittsfield, MA | $2,021-$2,550/wk | Jan 1 |

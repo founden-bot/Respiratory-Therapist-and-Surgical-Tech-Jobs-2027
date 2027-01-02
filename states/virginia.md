@@ -17,10 +17,12 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (246), [Surgical tech
 
 ## Respiratory therapists
 
-**246 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.09 and $46.50, with $42.47 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/virginia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**246 open in Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.09 and $46.50, with $42.47 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/virginia?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - Respiratory Therapy - PICU and NICU - Falls Church, VA](https://carejobs.now/jobs/epic-travel-staffing/travel-respiratory-therapy-picu-and-nicu-falls-church-va?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Falls Church, VA | $2158-$2408/wk | Nov 18 |
+| Ballad Health | [Respiratory Therapist](https://carejobs.now/jobs/ballad-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Abingdon and Marion, VA |  | Oct 29 |
 | White Glove Placement | [Respiratory Therapist - Charlottesville, VA](https://carejobs.now/jobs/white-glove-placement/respiratory-therapist-charlottesville-va?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Charlottesville, VA | $2323-$2417/wk | Jan 1 |
 | AHS Staffing | [Respiratory / Neuro Diagnostics - RRT-NICU @ VCU Medical Center](https://carejobs.now/jobs/ahs-staffing/respiratory-neuro-diagnostics-rrt-nicu-vcu-medical-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Richmond, VA | $25.42/hr | Jan 1 |
 | AHS Staffing | [Respiratory Therapist](https://carejobs.now/jobs/ahs-staffing/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Norfolk, VA |  | Jan 1 |

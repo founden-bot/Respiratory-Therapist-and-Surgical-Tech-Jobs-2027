@@ -21,6 +21,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (162), [Surgical tech
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - RRT - NICU - Tacoma, WA](https://carejobs.now/jobs/epic-travel-staffing/travel-rrt-nicu-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tacoma, WA | $2559-$2809/wk | Dec 30 |
 | Gifted Healthcare | [Travel Respiratory Registered Respiratory Therapist - Aberdeen, WA](https://carejobs.now/jobs/gifted-healthcare/travel-respiratory-registered-respiratory-therapist-aberdeen-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Aberdeen, WA |  | Jan 1 |
 | AHS Staffing | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/ahs-staffing/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spokane, WA | $18.92/hr | Jan 1 |
 | AHS Staffing | [RRT Pediatrics Respiratory / Neuro Diagnostics](https://carejobs.now/jobs/ahs-staffing/rrt-pediatrics-respiratory-neuro-diagnostics?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Seattle, WA | $22.14-$36.71/hr | Jan 1 |
@@ -47,7 +48,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (162), [Surgical tech
 | Atlas MedStaff | [Respiratory Therapist: NICU](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-nicu?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tacoma and Seattle, WA |  | Dec 31 |
 | Wellspring One | [Travel Allied: Respiratory Therapist - Peds - Tacoma, WA](https://carejobs.now/jobs/wellspring-one/travel-allied-respiratory-therapist-peds-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tacoma, WA | $2799/wk | Dec 31 |
 | Providence | [Respiratory Care Practitioner](https://carejobs.now/jobs/providence/respiratory-care-practitioner?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spokane, Edmonds and 2 more, WA | $31.58-$73.44/hr | Dec 30 |
-| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - RRT - NICU - Tacoma, WA](https://carejobs.now/jobs/epic-travel-staffing/travel-rrt-nicu-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tacoma, WA | $2559-$2809/wk | Dec 30 |
 | Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - RRT - Peds - Tacoma, WA](https://carejobs.now/jobs/epic-travel-staffing/travel-rrt-peds-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tacoma, WA | $2559-$2809/wk | Dec 30 |
 | Advantis Medical | [Travel NICU Respiratory Therapist - Tacoma, WA](https://carejobs.now/jobs/advantis-medical/travel-nicu-respiratory-therapist-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tacoma, WA | $2613/wk | Dec 30 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Tacoma, WA](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tacoma, WA | $2613/wk | Dec 30 |

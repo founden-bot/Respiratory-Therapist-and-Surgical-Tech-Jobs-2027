@@ -5,7 +5,7 @@ description: "Open respiratory therapist and surgical tech jobs at University of
 
 # University of Maryland Medical System: respiratory therapist and surgical tech jobs (2027)
 
-**10 open respiratory therapist and surgical tech jobs at University of Maryland Medical System on this list. Updated Jan 1, 2027.** [University of Maryland Medical System on CareJobs.Now](https://carejobs.now/employers/university-of-maryland-medical-system?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
+**9 open respiratory therapist and surgical tech jobs at University of Maryland Medical System on this list. Updated Jan 1, 2027.** [University of Maryland Medical System on CareJobs.Now](https://carejobs.now/employers/university-of-maryland-medical-system?utm_source=github&utm_medium=respiratory-surgical-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "Open respiratory therapist and surgical tech jobs at University of
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Lead Sterile Processing Technician](https://carejobs.now/jobs/university-of-maryland-medical-system/lead-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Easton, MD | $20.47 - $28.64/hour | Jul 27 |
 | [Respiratory Care Practitioner I CRT](https://carejobs.now/jobs/university-of-maryland-medical-system/respiratory-care-practitioner-i-crt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD |  | Dec 31 |
 | [Respiratory Care Practitioner II RRT PRN](https://carejobs.now/jobs/university-of-maryland-medical-system/respiratory-care-practitioner-ii-rrt-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, MD |  | Dec 31 |
 | [Certified Sterile Processing Tech II, Evening](https://carejobs.now/jobs/university-of-maryland-medical-system/certified-sterile-processing-tech-ii-evening?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Towson, MD |  | Dec 30 |

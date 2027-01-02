@@ -13,6 +13,7 @@ description: "27 open respiratory therapist and surgical tech jobs in Madison, W
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Madison, WI](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-madison-wi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1119-$1369/wk | Dec 7 |
 | ADN Healthcare | [Travel Respiratory Therapist - Neonatal ICU Respiratory Therapist](https://carejobs.now/jobs/adn-healthcare-llc/travel-respiratory-therapist-neonatal-icu-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,361-$3,307/wk | Jan 1 |
 | AHS Staffing | [RRT Pediatrics Respiratory / Neuro Diagnostics](https://carejobs.now/jobs/ahs-staffing/rrt-pediatrics-respiratory-neuro-diagnostics?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $22.14-$36.71/hr | Jan 1 |
 | Gifted Healthcare | [Travel Pediatric Registered Respiratory Therapist - Madison, WI](https://carejobs.now/jobs/gifted-healthcare/travel-pediatric-registered-respiratory-therapist-madison-wi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
@@ -39,4 +40,3 @@ description: "27 open respiratory therapist and surgical tech jobs in Madison, W
 | GLC Group (GLC On-The-Go) | [Sterile Processing Tech (SPT) - Madison, WI](https://carejobs.now/jobs/glc-on-the-go/sterile-processing-tech-spt-madison-wi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 18 |
 | UW Health | [Sterile Processing Tech I](https://carejobs.now/jobs/uw-health/sterile-processing-tech-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $21.7-$31.79/hr | Dec 16 |
 | CrossMed | [Allied Sterile Processing Tech](https://carejobs.now/jobs/crossmed/allied-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $890-$1,711/wk | Dec 10 |
-| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Madison, WI](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-madison-wi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1119-$1369/wk | Dec 7 |

@@ -13,7 +13,6 @@ description: "23 open respiratory therapist and surgical tech jobs in Lebanon, N
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Amergis Healthcare Staffing | [Surgical Technologist](https://carejobs.now/jobs/amergis/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2963/week | Dec 30 |
 | Amergis Healthcare Staffing | [Respiratory Therapist (RT)](https://carejobs.now/jobs/amergis/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
 | Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
 | Health Advocates Network | [Surgical Tech](https://carejobs.now/jobs/health-advocates-network/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
@@ -25,6 +24,7 @@ description: "23 open respiratory therapist and surgical tech jobs in Lebanon, N
 | AHS Staffing | [Surgical Technologist](https://carejobs.now/jobs/ahs-staffing/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
 | Amergis Healthcare Staffing | [Cardiovascular Surgical Technician](https://carejobs.now/jobs/amergis/cardiovascular-surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2,231-$2,846/wk | Dec 30 |
 | Amergis Healthcare Staffing | [Surgical Technician](https://carejobs.now/jobs/amergis/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
+| Amergis Healthcare Staffing | [Surgical Technologist](https://carejobs.now/jobs/amergis/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2963/week | Dec 30 |
 | Health Advocates Network | [Surgical Tech - Orthopedics](https://carejobs.now/jobs/health-advocates-network/surgical-tech-orthopedics?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Tech - Lebanon, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-tech-lebanon-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,350-$1,405/wk | Dec 22 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Lebanon, NH](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-lebanon-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2316/wk | Dec 16 |

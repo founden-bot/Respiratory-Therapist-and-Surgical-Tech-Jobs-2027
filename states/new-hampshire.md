@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Manchester](../cities/manchester-nh.md) (27), [Lebanon](../cities/lebanon-nh.md) (23), [Nashua](../cities/nashua-nh.md) (18), [Littleton](../cities/littleton-nh.md) (16), [Portsmouth](../cities/portsmouth-nh.md) (12), [Peterborough](../cities/peterborough-nh.md) (7)
+By city: [Manchester](../cities/manchester-nh.md) (27), [Lebanon](../cities/lebanon-nh.md) (23), [Nashua](../cities/nashua-nh.md) (18), [Littleton](../cities/littleton-nh.md) (17), [Portsmouth](../cities/portsmouth-nh.md) (12), [Peterborough](../cities/peterborough-nh.md) (7)
 
 Jump to: [Respiratory therapists](#respiratory-therapists) (95), [Surgical technologists](#surgical-technologists) (92), [Sterile processing technicians](#sterile-processing-technicians) (15)
 
@@ -64,11 +64,11 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (95), [Surgical techn
 
 ## Surgical technologists
 
-**92 open in New Hampshire. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.00 and $39.44, with $36.97 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/new-hampshire?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**92 open in New Hampshire. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $21.00 and $39.44, with $36.97 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/new-hampshire?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Amergis Healthcare Staffing | [Surgical Technologist](https://carejobs.now/jobs/amergis/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lebanon, NH | $2963/week | Dec 30 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - Certified Surgical Tech (CST) - Littleton, NH](https://carejobs.now/jobs/epic-travel-staffing/travel-certified-surgical-tech-cst-littleton-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Littleton, NH | $2105-$2355/wk | Dec 22 |
 | Voca Healthcare | [Travel Surgical Technologist](https://carejobs.now/jobs/voca-healthcare/travel-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lebanon, Littleton and 1 more, NH | $39.79-$68.05/hr | Jan 1 |
 | Health Advocates Network | [Surgical Tech](https://carejobs.now/jobs/health-advocates-network/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portsmouth, Lebanon and 2 more, NH |  | Jan 1 |
 | Talent4Health | [Travel Surgical Technologist](https://carejobs.now/jobs/talent4health/travel-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Peterborough, Lebanon and 2 more, NH | $1,532-$2,750/wk | Jan 1 |
@@ -92,6 +92,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (95), [Surgical techn
 | Fastaff Travel Nursing | [Surgical Tech](https://carejobs.now/jobs/fastaff/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Portsmouth, Manchester and 1 more, NH | $1,428-$2,533/wk | Dec 30 |
 | Amergis Healthcare Staffing | [Cardiovascular Surgical Technician](https://carejobs.now/jobs/amergis/cardiovascular-surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lebanon, NH | $2,231-$2,846/wk | Dec 30 |
 | Amergis Healthcare Staffing | [Surgical Technician](https://carejobs.now/jobs/amergis/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Littleton and Lebanon, NH |  | Dec 30 |
+| Amergis Healthcare Staffing | [Surgical Technologist](https://carejobs.now/jobs/amergis/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lebanon, NH | $2963/week | Dec 30 |
 | Concentric Healthcare Solutions | [Temp - Certified Surgical Tech (CST) - General (Days) Littleton, NH](https://carejobs.now/jobs/concentric-healthcare-solutions/temp-certified-surgical-tech-cst-general-days-littleton-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Littleton, NH |  | Dec 30 |
 | Concentric Healthcare Solutions | [Temp - Certified Surgical Tech (CST) - Operating Room (OR) (Days) Exeter, NH](https://carejobs.now/jobs/concentric-healthcare-solutions/temp-certified-surgical-tech-cst-operating-room-or-days-exeter-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Exeter, NH |  | Dec 30 |
 | Gifted Healthcare | [Travel Operating Room Certified Surgical Technologist (CST) - Nashua, NH](https://carejobs.now/jobs/gifted-healthcare/travel-operating-room-certified-surgical-technologist-cst-nashua-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashua, NH |  | Dec 30 |

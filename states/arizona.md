@@ -115,6 +115,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (153), [Surgical tech
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Tucson, AZ](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ | $1001-$1251/wk | Nov 20 |
 | Tucson Medical Center | [Sterile Processing Technician I - Rotating - Tucson, AZ](https://carejobs.now/jobs/tucson-medical-center/sterile-processing-technician-i-rotating-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ |  | Jan 1 |
 | Trustaff | [Sterile Processing Tech](https://carejobs.now/jobs/trustaff/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ | $1,068-$1,830/wk | Dec 31 |
 | CHS (Community Health Systems) | [Sterile Process Technician - Tucson Ambulatory Surgery Center - PRN](https://carejobs.now/jobs/chs-community-health-systems/sterile-process-technician-tucson-ambulatory-surgery-center-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ |  | Dec 31 |
@@ -133,7 +134,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (153), [Surgical tech
 | Specialty Dental Brands | [Sterile Technician at Wood Orthodontics](https://carejobs.now/jobs/specialty-dental-brands/sterile-technician-at-wood-orthodontics?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Anthem, AZ | $18 - $21/hour | Dec 1 |
 | Banner Health | [Sterile Processing Technician II](https://carejobs.now/jobs/banner-health/sterile-processing-technician-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mesa, AZ |  | Dec 1 |
 | Ansible Government Solutions | [Sterile Processing Technician (SPT)](https://carejobs.now/jobs/ansible-government-solutions/sterile-processing-technician-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix, AZ |  | Nov 25 |
-| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Tucson, AZ](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ | $1001-$1251/wk | Nov 20 |
 | Northern Arizona Healthcare | [SPD Technician, Main SPD - Flagstaff, AZ](https://carejobs.now/jobs/northern-arizona-healthcare/spd-technician-main-spd-flagstaff-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Flagstaff, AZ |  | Nov 12 |
 | Tenet Healthcare | [Certified Sterile Processing Tech](https://carejobs.now/jobs/tenet-healthcare/certified-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ |  | Nov 10 |
 | CVRMC | [Central Sterile Tech](https://carejobs.now/jobs/cvrmc/central-sterile-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Globe, AZ | $17.68/hr | Nov 2 |

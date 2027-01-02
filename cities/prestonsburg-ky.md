@@ -13,6 +13,7 @@ description: "11 open respiratory therapist and surgical tech jobs in Prestonsbu
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Prestonsburg, KY](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-prestonsburg-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1331-$1581/wk | Dec 9 |
 | Concentric Healthcare Solutions | [Certified OR Technician](https://carejobs.now/jobs/concentric-healthcare-solutions/certified-or-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
 | THP Healthcare Staffing | [Travel Surgical Services - Sterile Processing Tech (SPT)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-surgical-services-sterile-processing-tech-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,042-$1,420/wk | Jan 1 |
 | Concentric Healthcare Solutions | [Central Sterile Processor/ Technician](https://carejobs.now/jobs/concentric-healthcare-solutions/central-sterile-processor-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |
@@ -21,6 +22,5 @@ description: "11 open respiratory therapist and surgical tech jobs in Prestonsbu
 | GLC Group (GLC On-The-Go) | [Certified OR Tech - Surgical Tech (CST) - Operating Room (OR) - Prestonsburg, KY](https://carejobs.now/jobs/glc-on-the-go/certified-or-tech-surgical-tech-cst-operating-room-or-prestonsburg-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,856 - $1,953/week | Dec 14 |
 | GLC Group (GLC On-The-Go) | [Certified OR Tech - Surgical Tech (CST) - Prestonsburg, KY](https://carejobs.now/jobs/glc-on-the-go/certified-or-tech-surgical-tech-cst-prestonsburg-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,856 - $1,953/week | Dec 9 |
 | GLC Group (GLC On-The-Go) | [Sterile Processing Tech - Prestonsburg, KY](https://carejobs.now/jobs/glc-on-the-go/sterile-processing-tech-prestonsburg-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,226 - $1,290/week | Dec 9 |
-| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Prestonsburg, KY](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-prestonsburg-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1331-$1581/wk | Dec 9 |
 | Appalachian Regional Healthcare | [Surgical Technologist](https://carejobs.now/jobs/appalachian-regional-healthcare/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 2 |
 | Appalachian Regional Healthcare | [Central Sterile Technician](https://carejobs.now/jobs/appalachian-regional-healthcare/central-sterile-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Oct 19 |

@@ -11,19 +11,21 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Springdale](../cities/springdale-ar.md) (18), [Little Rock](../cities/little-rock-ar.md) (12), [Mountain Home](../cities/mountain-home-ar.md) (12), [Harrison](../cities/harrison-ar.md) (7), [Rogers](../cities/rogers-ar.md) (7), [Fort Smith](../cities/fort-smith-ar.md) (6), [Forrest City](../cities/forrest-city-ar.md) (5), [Jonesboro](../cities/jonesboro-ar.md) (5)
+By city: [Springdale](../cities/springdale-ar.md) (18), [Little Rock](../cities/little-rock-ar.md) (12), [Mountain Home](../cities/mountain-home-ar.md) (12), [Rogers](../cities/rogers-ar.md) (8), [Fort Smith](../cities/fort-smith-ar.md) (7), [Harrison](../cities/harrison-ar.md) (7), [Forrest City](../cities/forrest-city-ar.md) (5), [Jonesboro](../cities/jonesboro-ar.md) (5)
 
 Jump to: [Respiratory therapists](#respiratory-therapists) (99), [Surgical technologists](#surgical-technologists) (54), [Sterile processing technicians](#sterile-processing-technicians) (11)
 
 ## Respiratory therapists
 
-**99 open in Arkansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $35.55 and $42.39, with $38.63 in the middle. The 43 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/arkansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**99 open in Arkansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $35.55 and $42.39, with $38.63 in the middle. The 44 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/arkansas?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [Reg Respiratory Therapist - NICU](https://carejobs.now/jobs/mercy/reg-respiratory-therapist-nicu?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rogers and Fort Smith, AR |  | Dec 3 |
 | Mercy | [Certified Respiratory Therapist - Nights](https://carejobs.now/jobs/mercy/certified-respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Smith, AR |  | Nov 25 |
 | Mercy | [Certified Respiratory Therapist - PRN](https://carejobs.now/jobs/mercy/certified-respiratory-therapist-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Smith, AR |  | Nov 25 |
 | Mercy | [Reg Respiratory Therapist - Nights](https://carejobs.now/jobs/mercy/reg-respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Berryville, AR |  | Oct 7 |
+| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fayetteville and Jonesboro, AR |  | Dec 31 |
 | Gifted Healthcare | [Local Respiratory Registered Respiratory Therapist - Springdale, AR](https://carejobs.now/jobs/gifted-healthcare/local-respiratory-registered-respiratory-therapist-springdale-ar?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springdale, AR |  | Jan 1 |
 | Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springdale, Forrest City and 2 more, AR |  | Jan 1 |
 | Convergence Medical Staffing | [Travel Registered Respiratory Therapist - Respiratory Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-registered-respiratory-therapist-respiratory-therapy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Harrison, AR | $1,410-$3,090/wk | Jan 1 |
@@ -33,7 +35,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (99), [Surgical techn
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - New Orleans, AR - $1872 Est. Wkly - New Orleans, AR](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-new-orleans-ar-1872-est-wkly-new?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New Orleans, AR | $1872.16/wk | Jan 1 |
 | Ventura MedStaff | [Travel Respiratory Therapist - Springdale, AR](https://carejobs.now/jobs/ventura-medstaff/travel-respiratory-therapist-springdale-ar?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springdale, AR | $2,023-$2,167/wk | Jan 1 |
 | Advantis Medical | [Travel Registered Respiratory Therapist - Forrest City, AR](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-forrest-city-ar?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Forrest City, AR | $1885/wk | Dec 31 |
-| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fayetteville and Jonesboro, AR |  | Dec 31 |
 | White River Health | [Respiratory Therapist-Registered](https://carejobs.now/jobs/white-river-health/respiratory-therapist-registered?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mountain View, AR |  | Dec 31 |
 | TRS Healthcare | [Travel Registered Respiratory Therapist - General - Fort Smith, AR](https://carejobs.now/jobs/trs-healthcare/travel-registered-respiratory-therapist-general-fort-smith-ar?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Smith, AR | $1939.68/wk | Dec 31 |
 | ARMStaffing | [Travel Respiratory Therapist Respiratory Therapist - Springdale, AR - $1961 Est. Wkly - Springdale, AR](https://carejobs.now/jobs/armstaffing/travel-respiratory-therapist-respiratory-therapist-springdale-ar-1961-est-wkly-springdale?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Springdale, AR | $1961.8/wk | Dec 31 |

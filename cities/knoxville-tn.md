@@ -13,6 +13,7 @@ description: "18 open respiratory therapist and surgical tech jobs in Knoxville,
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Knoxville, TN](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-knoxville-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $852-$1102/wk | Dec 7 |
 | Convergence Medical Staffing | [Travel Registered Respiratory Therapist - Respiratory Therapy](https://carejobs.now/jobs/convergence-medical-staffing/travel-registered-respiratory-therapist-respiratory-therapy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,410-$3,090/wk | Jan 1 |
 | Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
 | Health Advocates Network | [Sterile Processing Tech](https://carejobs.now/jobs/health-advocates-network/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
@@ -29,5 +30,4 @@ description: "18 open respiratory therapist and surgical tech jobs in Knoxville,
 | Sono Bello | [Surgical Technician](https://carejobs.now/jobs/sono-bello/surgical-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 10 |
 | CHS (Community Health Systems) | [Certified Surgical Technologists](https://carejobs.now/jobs/chs-community-health-systems/certified-surgical-technologists?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 9 |
 | CHS (Community Health Systems) | [Sterile Processing Tech - Nights](https://carejobs.now/jobs/chs-community-health-systems/sterile-processing-tech-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 8 |
-| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Knoxville, TN](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-knoxville-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $852-$1102/wk | Dec 7 |
 | East Tennessee Children's Hospital | [Sterile Processing Technician (SPD) PRN](https://carejobs.now/jobs/east-tennessee-childrens-hospital/sterile-processing-technician-spd-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Oct 27 |

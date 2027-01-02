@@ -100,9 +100,9 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (46), [Surgical techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Ewa Beach, HI](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-ewa-beach-hi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ewa Beach, HI | $2261-$2511/wk | Nov 12 |
 | Kaiser Permanente | [Sterile Processing Technician I](https://carejobs.now/jobs/kaiser-permanente/sterile-processing-technician-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Honolulu, HI | $26.74-$32.86/hr | Dec 31 |
 | AHS Staffing | [Sterile Processing Tech - Rotating (40)](https://carejobs.now/jobs/ahs-staffing/sterile-processing-tech-rotating-40?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ewa Beach, HI | $16/hr | Dec 30 |
-| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Ewa Beach, HI](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-ewa-beach-hi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ewa Beach, HI | $2261-$2511/wk | Nov 12 |
 | Kaiser Permanente | [Sterile Processing Technician Lead](https://carejobs.now/jobs/kaiser-permanente/sterile-processing-technician-lead?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Honolulu, HI | $28.31-$31.46/hr | Sep 30 |
 | Shriners Children's | [Sterile Process Technician I - Per Diem](https://carejobs.now/jobs/shriners-childrens/sterile-process-technician-i-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Honolulu, HI | $19.56 - $24.45/hour | Sep 15 |
 | Kaiser Permanente | [Sterile Processing Technician I Honolulu - FT Evening Shift](https://carejobs.now/jobs/kaiser-permanente/sterile-processing-technician-i-honolulu-ft-evening-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Honolulu, HI | $26.74-$29.71/hr | Jul 14 |

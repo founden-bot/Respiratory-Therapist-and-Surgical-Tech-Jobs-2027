@@ -1,11 +1,11 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Littleton, NH (2027)"
-description: "16 open respiratory therapist and surgical tech jobs in Littleton, New Hampshire, with the pay each posting states. Updated every day."
+description: "17 open respiratory therapist and surgical tech jobs in Littleton, New Hampshire, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Littleton, NH (2027)
 
-**16 open respiratory therapist and surgical tech jobs in Littleton, NH, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in New Hampshire: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/new-hampshire?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/new-hampshire?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/new-hampshire?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**17 open respiratory therapist and surgical tech jobs in Littleton, NH, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in New Hampshire: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/new-hampshire?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/new-hampshire?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/new-hampshire?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "16 open respiratory therapist and surgical tech jobs in Littleton,
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - Certified Surgical Tech (CST) - Littleton, NH](https://carejobs.now/jobs/epic-travel-staffing/travel-certified-surgical-tech-cst-littleton-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $2105-$2355/wk | Dec 22 |
 | Converdia Health Staffing | [Travel Respiratory Therapist](https://carejobs.now/jobs/converdia-health-staffing/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,298-$3,732/wk | Jan 1 |
 | Modern Healthcare Solutions | [Travel Surgical Tech](https://carejobs.now/jobs/modern-healthcare-solutions/travel-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,265-$2,588/wk | Jan 1 |
 | Openwork Health | [Travel CST - OR](https://carejobs.now/jobs/openwork-health/travel-cst-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,127-$2,537/wk | Jan 1 |

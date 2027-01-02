@@ -1,6 +1,6 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Wisconsin (2027)"
-description: "337 open respiratory therapist and surgical tech jobs in Wisconsin, at Advocate Health, ThedaCare, AHS Staffing and others, with the pay each posting states. Updated every day."
+description: "337 open respiratory therapist and surgical tech jobs in Wisconsin, at Advocate Health, AHS Staffing, Alliance Services Inc (ASI) and others, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Wisconsin (2027)
@@ -17,7 +17,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (168), [Surgical tech
 
 ## Respiratory therapists
 
-**168 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.32 and $43.15, with $41.33 in the middle. The 51 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/wisconsin?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**168 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.32 and $43.15, with $41.33 in the middle. The 47 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/wisconsin?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -28,10 +28,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (168), [Surgical tech
 | Advocate Health | [WI Resource Respiratory Therapist - Regional Float Pool](https://carejobs.now/jobs/advocate-health/wi-resource-respiratory-therapist-regional-float-pool?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Milwaukee, WI | $33.05-$49.6/hr | Nov 19 |
 | Advocate Health | [Respiratory Therapist (RT) Float](https://carejobs.now/jobs/advocate-health/respiratory-therapist-rt-float?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oconomowoc, WI | $33.05-$49.6/hr | Nov 11 |
 | Advocate Health | [Charge Respiratory Therapist (RT) Nights](https://carejobs.now/jobs/advocate-health/charge-respiratory-therapist-rt-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Milwaukee, WI | $33.05-$49.6/hr | Oct 14 |
-| ThedaCare | [Respiratory Therapist - Day Shift](https://carejobs.now/jobs/thedacare/respiratory-therapist-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Shawano, WI |  | Nov 20 |
-| ThedaCare | [Respiratory Therapist - Nights](https://carejobs.now/jobs/thedacare/respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Neenah, WI |  | Oct 7 |
-| ThedaCare | [Respiratory Therapist - Nights Sign On Bonus Eligible!](https://carejobs.now/jobs/thedacare/respiratory-therapist-nights-sign-on-bonus-eligible?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Berlin and Shawano, WI |  | Sep 29 |
-| ThedaCare | [Respiratory Therapist - No weekends Sign On Bonus Eligible!](https://carejobs.now/jobs/thedacare/respiratory-therapist-no-weekends-sign-on-bonus-eligible?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Waupaca, WI |  | Sep 7 |
 | Gifted Healthcare | [Travel Pediatric Registered Respiratory Therapist - Madison, WI](https://carejobs.now/jobs/gifted-healthcare/travel-pediatric-registered-respiratory-therapist-madison-wi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Madison, WI |  | Jan 1 |
 | Gifted Healthcare | [Travel Respiratory Registered Respiratory Therapist - Milwaukee, WI](https://carejobs.now/jobs/gifted-healthcare/travel-respiratory-registered-respiratory-therapist-milwaukee-wi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Milwaukee, WI |  | Jan 1 |
 | AHS Staffing | [Registered Respiratory Therapist - General](https://carejobs.now/jobs/ahs-staffing/registered-respiratory-therapist-general?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Stevens Point, WI |  | Jan 1 |
@@ -75,7 +71,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (168), [Surgical tech
 
 ## Surgical technologists
 
-**140 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $31.44 and $36.90, with $33.20 in the middle. The 59 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/wisconsin?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**140 open in Wisconsin. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $31.44 and $36.90, with $33.20 in the middle. The 55 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/wisconsin?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -94,10 +90,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (168), [Surgical tech
 | Advocate Health | [Surgical Technologist I - Cardiothoracic Specialty](https://carejobs.now/jobs/advocate-health/surgical-technologist-i-cardiothoracic-specialty?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Milwaukee, WI | $26.55-$39.85/hr | Jul 14 |
 | Advocate Health | [Surgical Technologist (ST) - Green Bay](https://carejobs.now/jobs/advocate-health/surgical-technologist-st-green-bay?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Green Bay, WI | $26.55-$39.85/hr | Dec 15 |
 | Advocate Health | [Surgical Technologist (ST) - GI Lab](https://carejobs.now/jobs/advocate-health/surgical-technologist-st-gi-lab?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Grafton, WI | $26.55-$39.85/hr | Jun 23 |
-| ThedaCare | [Surgical Technologist, Trauma OR](https://carejobs.now/jobs/thedacare/surgical-technologist-trauma-or?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Neenah, WI |  | Oct 14 |
-| ThedaCare | [Trauma OR Surgical Technologist](https://carejobs.now/jobs/thedacare/trauma-or-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Neenah, WI |  | Oct 14 |
-| ThedaCare | [Surgical Technologist - Full Time](https://carejobs.now/jobs/thedacare/surgical-technologist-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Appleton, WI |  | Jul 29 |
-| ThedaCare | [Surgical Technologist - Part Time](https://carejobs.now/jobs/thedacare/surgical-technologist-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Appleton, WI |  | Jul 29 |
 | AHS Staffing | [Certified Surgical Technologist - CVOR](https://carejobs.now/jobs/ahs-staffing/certified-surgical-technologist-cvor?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wausau, WI | $29.38/hr | Jan 1 |
 | Health Advocates Network | [Surgical Tech](https://carejobs.now/jobs/health-advocates-network/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Janesville and Milwaukee, WI |  | Jan 1 |
 | Talent4Health | [Travel Surgical Technologist](https://carejobs.now/jobs/talent4health/travel-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wausau, WI | $1,532-$2,750/wk | Jan 1 |
@@ -145,6 +137,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (168), [Surgical tech
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Madison, WI](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-madison-wi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Madison, WI | $1119-$1369/wk | Dec 7 |
 | TGL MedStaff | [Travel Sterile Processing Tech (SPT)](https://carejobs.now/jobs/tgl-medstaff/travel-sterile-processing-tech-spt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Madison, WI | $528-$1,312/wk | Jan 1 |
 | Trustaff | [Sterile Processing Tech](https://carejobs.now/jobs/trustaff/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Madison, WI | $1,068-$1,830/wk | Dec 31 |
 | SSM Health | [Sterile Processing Technician](https://carejobs.now/jobs/ssm-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Madison, WI |  | Dec 31 |
@@ -166,7 +159,6 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (168), [Surgical tech
 | Children's Wisconsin | [Sterile Processing Specialist - 2nd shift](https://carejobs.now/jobs/childrens-wisconsin/sterile-processing-specialist-2nd-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Milwaukee, WI |  | Dec 11 |
 | CrossMed | [Allied Sterile Processing Tech](https://carejobs.now/jobs/crossmed/allied-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Madison, WI | $890-$1,711/wk | Dec 10 |
 | Mercyhealth | [Sterile Processing Technician - Nights](https://carejobs.now/jobs/mercyhealth/sterile-processing-technician-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Janesville, WI | $19.79 - $28.69/hour | Dec 10 |
-| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Madison, WI](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-madison-wi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Madison, WI | $1119-$1369/wk | Dec 7 |
 | ScionHealth | [Sterile Processing Tech non-cert (FT/Day)](https://carejobs.now/jobs/scionhealth/sterile-processing-tech-non-cert-ft-day?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Watertown, WI |  | Dec 4 |
 | Sanford Health | [Sterile Processing Technician](https://carejobs.now/jobs/sanford-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Eau Claire, WI |  | Nov 27 |
 | Advocate Health | [Sterile Processing Technician (SPD) Lead](https://carejobs.now/jobs/advocate-health/sterile-processing-technician-spd-lead?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Green Bay, WI | $22.9-$34.35/hr | Oct 6 |

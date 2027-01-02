@@ -1,11 +1,11 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in New York, NY (2027)"
-description: "14 open respiratory therapist and surgical tech jobs in New York, New York, with the pay each posting states. Updated every day."
+description: "13 open respiratory therapist and surgical tech jobs in New York, New York, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in New York, NY (2027)
 
-**14 open respiratory therapist and surgical tech jobs in New York, NY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in New York: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/new-york?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/new-york?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/new-york?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**13 open respiratory therapist and surgical tech jobs in New York, NY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in New York: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/new-york?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/new-york?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/new-york?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "14 open respiratory therapist and surgical tech jobs in New York, 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| The Riverside Premier Rehabilitation and Healing Center | [Licensed Respiratory Therapist](https://carejobs.now/jobs/the-riverside-premier-rehabilitation-and-healing-center/licensed-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $45 - $50 hourly | Oct 29 |
 | Health Advocates Network | [Respiratory Therapist - Registered Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Jan 1 |
 | Voca Healthcare | [Travel Surgical Technologist](https://carejobs.now/jobs/voca-healthcare/travel-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $39.79-$68.05/hr | Jan 1 |
 | Amare Medical Network | [Sterile Processing Technician (SPD)](https://carejobs.now/jobs/amare-medical-network/sterile-processing-technician-spd?utm_source=github&utm_medium=respiratory-surgical-jobs-list) |  | Dec 30 |

@@ -1,11 +1,11 @@
 ---
 title: "Respiratory Therapist and Surgical Tech Jobs in Charlotte, NC (2027)"
-description: "44 open respiratory therapist and surgical tech jobs in Charlotte, North Carolina, with the pay each posting states. Updated every day."
+description: "45 open respiratory therapist and surgical tech jobs in Charlotte, North Carolina, with the pay each posting states. Updated every day."
 ---
 
 # Respiratory Therapist and Surgical Tech Jobs in Charlotte, NC (2027)
 
-**44 open respiratory therapist and surgical tech jobs in Charlotte, NC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in North Carolina: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/north-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/north-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/north-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**45 open respiratory therapist and surgical tech jobs in Charlotte, NC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in North Carolina: [respiratory therapists](https://carejobs.now/occupations/respiratory-therapist/north-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [surgical technologists](https://carejobs.now/occupations/surgical-technologist/north-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list), [sterile processing technicians](https://carejobs.now/occupations/sterile-processing-technician/north-carolina?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "44 open respiratory therapist and surgical tech jobs in Charlotte,
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Supplemental Health Care | [Registered Respiratory Therapist](https://carejobs.now/jobs/supplemental-health-care/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $1,188-$2,557/wk | Jan 1 |
 | Advocate Health | [Registered Respiratory Therapist I Float, University City](https://carejobs.now/jobs/advocate-health/registered-respiratory-therapist-i-float-university-city?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $30.70-$49.60/hr | Dec 7 |
 | Advocate Health | [Registered Respiratory Therapist I, Mercy,](https://carejobs.now/jobs/advocate-health/registered-respiratory-therapist-i-mercy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $30.70-$49.60/hr | Dec 7 |
 | Advocate Health | [Respiratory Therapist Cabarrus ED/FSED Float](https://carejobs.now/jobs/advocate-health/respiratory-therapist-cabarrus-ed-fsed-float?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | $33.05-$49.6/hr | Dec 1 |

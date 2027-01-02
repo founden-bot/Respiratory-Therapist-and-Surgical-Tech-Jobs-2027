@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All respiratory therapist and surgical tech jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Baltimore](../cities/baltimore-md.md) (45), [Towson](../cities/towson-md.md) (20), [Bethesda](../cities/bethesda-md.md) (10), [Annapolis](../cities/annapolis-md.md) (8), [Columbia](../cities/columbia-md.md) (8), [Easton](../cities/easton-md.md) (6), [Rockville](../cities/rockville-md.md) (5)
+By city: [Baltimore](../cities/baltimore-md.md) (45), [Towson](../cities/towson-md.md) (20), [Bethesda](../cities/bethesda-md.md) (10), [Annapolis](../cities/annapolis-md.md) (8), [Columbia](../cities/columbia-md.md) (8), [Easton](../cities/easton-md.md) (5), [Rockville](../cities/rockville-md.md) (5)
 
 Jump to: [Respiratory therapists](#respiratory-therapists) (108), [Surgical technologists](#surgical-technologists) (67), [Sterile processing technicians](#sterile-processing-technicians) (36)
 
@@ -114,11 +114,10 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (108), [Surgical tech
 
 ## Sterile processing technicians
 
-**36 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.83 and $25.85, with $24.56 in the middle. The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/maryland?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**36 open in Maryland. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $22.83 and $25.85, with $24.56 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sterile-processing-technician/maryland?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| University of Maryland Medical System | [Lead Sterile Processing Technician](https://carejobs.now/jobs/university-of-maryland-medical-system/lead-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Easton, MD | $20.47 - $28.64/hour | Jul 27 |
 | Health Advocates Network | [Sterile Processing Tech](https://carejobs.now/jobs/health-advocates-network/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore and Easton, MD |  | Jan 1 |
 | Talent4Health | [Travel Sterile Processing Technician](https://carejobs.now/jobs/talent4health/travel-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore and Easton, MD | $1,156-$1,622/wk | Jan 1 |
 | Trustaff | [Sterile Processing Tech](https://carejobs.now/jobs/trustaff/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Baltimore, Bethesda and 1 more, MD | $1,068-$1,830/wk | Dec 31 |

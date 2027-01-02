@@ -2,7 +2,7 @@
 
 Open jobs for respiratory therapists (RRT, CRT), surgical technologists (CST) and sterile processing technicians at US hospitals, surgery centers and staffing agencies, by state, with the pay each posting states.
 
-**12,084 open respiratory therapist and surgical tech jobs in 50 states and Washington, DC. Updated Jan 1, 2027.** This list holds 3,489 of them, 2,031 with the pay in the posting: open your state for its jobs.
+**12,084 open respiratory therapist and surgical tech jobs in 50 states and Washington, DC. Updated Jan 1, 2027.** This list holds 3,501 of them, 2,045 with the pay in the posting: open your state for its jobs.
 
 [CareJobs.Now](https://carejobs.now/?utm_source=github&utm_medium=respiratory-surgical-jobs-list) reads the job sites of hospitals, clinics, care companies and staffing agencies every night, and this list follows twice a day. A job leaves it when its employer takes it down.
 
@@ -82,13 +82,13 @@ Open jobs in each state. Its page has the jobs, and the pay for each kind.
 
 ## By city
 
-[Anchorage, AK](cities/anchorage-ak.md) (46), [Baltimore, MD](cities/baltimore-md.md) (45), [Washington, DC](cities/washington-dc.md) (45), [Charlotte, NC](cities/charlotte-nc.md) (44), [St. Louis, MO](cities/st-louis-mo.md) (41), [Boston, MA](cities/boston-ma.md) (40), [Portland, OR](cities/portland-or.md) (40), [Omaha, NE](cities/omaha-ne.md) (38), [Indianapolis, IN](cities/indianapolis-in.md) (37), [Charleston, SC](cities/charleston-sc.md) (35), [Tulsa, OK](cities/tulsa-ok.md) (34), [Milwaukee, WI](cities/milwaukee-wi.md) (33), [San Antonio, TX](cities/san-antonio-tx.md) (32), [Bozeman, MT](cities/bozeman-mt.md) (31), [Louisville, KY](cities/louisville-ky.md) (30), [Cleveland, OH](cities/cleveland-oh.md) (28), [Columbus, OH](cities/columbus-oh.md) (28), [Fargo, ND](cities/fargo-nd.md) (28), [Jackson, MS](cities/jackson-ms.md) (28), [Phoenix, AZ](cities/phoenix-az.md) (28), [Portland, ME](cities/portland-me.md) (28), [Rapid City, SD](cities/rapid-city-sd.md) (28), [Atlanta, GA](cities/atlanta-ga.md) (27), [Madison, WI](cities/madison-wi.md) (27), [Manchester, NH](cities/manchester-nh.md) (27), [Hartford, CT](cities/hartford-ct.md) (26), [Minneapolis, MN](cities/minneapolis-mn.md) (26), [Waimea, HI](cities/waimea-hi.md) (26), [Oklahoma City, OK](cities/oklahoma-city-ok.md) (25), [Reno, NV](cities/reno-nv.md) (25), [Bismarck, ND](cities/bismarck-nd.md) (24), [Boise, ID](cities/boise-id.md) (24), [Denver, CO](cities/denver-co.md) (24), [Salt Lake City, UT](cities/salt-lake-city-ut.md) (24), [Florence, SC](cities/florence-sc.md) (23), [Lebanon, NH](cities/lebanon-nh.md) (23), [Overland Park, KS](cities/overland-park-ks.md) (23), [Richmond, VA](cities/richmond-va.md) (23), [Tucson, AZ](cities/tucson-az.md) (23), [Wichita, KS](cities/wichita-ks.md) (23), [Birmingham, AL](cities/birmingham-al.md) (21), [Seattle, WA](cities/seattle-wa.md) (21), [Springfield, MO](cities/springfield-mo.md) (21), [Tacoma, WA](cities/tacoma-wa.md) (21), [Wausau, WI](cities/wausau-wi.md) (21), [Des Moines, IA](cities/des-moines-ia.md) (20), [Fort Wayne, IN](cities/fort-wayne-in.md) (20), [Sitka, AK](cities/sitka-ak.md) (20), [Towson, MD](cities/towson-md.md) (20), [Albuquerque, NM](cities/albuquerque-nm.md) (19), [Charleston, WV](cities/charleston-wv.md) (19), [Hilo, HI](cities/hilo-hi.md) (19), [Ottumwa, IA](cities/ottumwa-ia.md) (19), [Asheville, NC](cities/asheville-nc.md) (18), [Bridgeport, CT](cities/bridgeport-ct.md) (18), [Knoxville, TN](cities/knoxville-tn.md) (18), [Nashua, NH](cities/nashua-nh.md) (18), [Springdale, AR](cities/springdale-ar.md) (18), [Austin, TX](cities/austin-tx.md) (17), [Englewood, CO](cities/englewood-co.md) (17)
+[Anchorage, AK](cities/anchorage-ak.md) (46), [Baltimore, MD](cities/baltimore-md.md) (45), [Charlotte, NC](cities/charlotte-nc.md) (45), [Washington, DC](cities/washington-dc.md) (45), [St. Louis, MO](cities/st-louis-mo.md) (43), [Boston, MA](cities/boston-ma.md) (40), [Portland, OR](cities/portland-or.md) (40), [Omaha, NE](cities/omaha-ne.md) (38), [Indianapolis, IN](cities/indianapolis-in.md) (37), [Charleston, SC](cities/charleston-sc.md) (35), [Tulsa, OK](cities/tulsa-ok.md) (34), [Milwaukee, WI](cities/milwaukee-wi.md) (33), [San Antonio, TX](cities/san-antonio-tx.md) (32), [Bozeman, MT](cities/bozeman-mt.md) (31), [Louisville, KY](cities/louisville-ky.md) (30), [Cleveland, OH](cities/cleveland-oh.md) (28), [Columbus, OH](cities/columbus-oh.md) (28), [Fargo, ND](cities/fargo-nd.md) (28), [Jackson, MS](cities/jackson-ms.md) (28), [Phoenix, AZ](cities/phoenix-az.md) (28), [Portland, ME](cities/portland-me.md) (28), [Rapid City, SD](cities/rapid-city-sd.md) (28), [Atlanta, GA](cities/atlanta-ga.md) (27), [Madison, WI](cities/madison-wi.md) (27), [Manchester, NH](cities/manchester-nh.md) (27), [Hartford, CT](cities/hartford-ct.md) (26), [Minneapolis, MN](cities/minneapolis-mn.md) (26), [Waimea, HI](cities/waimea-hi.md) (26), [Oklahoma City, OK](cities/oklahoma-city-ok.md) (25), [Reno, NV](cities/reno-nv.md) (25), [Bismarck, ND](cities/bismarck-nd.md) (24), [Boise, ID](cities/boise-id.md) (24), [Denver, CO](cities/denver-co.md) (24), [Salt Lake City, UT](cities/salt-lake-city-ut.md) (24), [Florence, SC](cities/florence-sc.md) (23), [Lebanon, NH](cities/lebanon-nh.md) (23), [Overland Park, KS](cities/overland-park-ks.md) (23), [Richmond, VA](cities/richmond-va.md) (23), [Tucson, AZ](cities/tucson-az.md) (23), [Wichita, KS](cities/wichita-ks.md) (23), [Springfield, MO](cities/springfield-mo.md) (22), [Birmingham, AL](cities/birmingham-al.md) (21), [Seattle, WA](cities/seattle-wa.md) (21), [Tacoma, WA](cities/tacoma-wa.md) (21), [Wausau, WI](cities/wausau-wi.md) (21), [Des Moines, IA](cities/des-moines-ia.md) (20), [Fort Wayne, IN](cities/fort-wayne-in.md) (20), [Sitka, AK](cities/sitka-ak.md) (20), [Towson, MD](cities/towson-md.md) (20), [Albuquerque, NM](cities/albuquerque-nm.md) (19), [Charleston, WV](cities/charleston-wv.md) (19), [Hilo, HI](cities/hilo-hi.md) (19), [Ottumwa, IA](cities/ottumwa-ia.md) (19), [Asheville, NC](cities/asheville-nc.md) (18), [Bridgeport, CT](cities/bridgeport-ct.md) (18), [Knoxville, TN](cities/knoxville-tn.md) (18), [Nashua, NH](cities/nashua-nh.md) (18), [Springdale, AR](cities/springdale-ar.md) (18), [Austin, TX](cities/austin-tx.md) (17), [Englewood, CO](cities/englewood-co.md) (17)
 
 260 more cities have a page: each state's page names its own.
 
 ## By employer
 
-[Cross Country Healthcare](employers/cross-country-healthcare.md) (186), [Advantis Medical](employers/advantis-medical.md) (154), [TRS Healthcare](employers/trs-healthcare.md) (122), [Malone Healthcare](employers/malone-healthcare.md) (113), [ARMStaffing](employers/armstaffing.md) (112), [AHS Staffing](employers/ahs-staffing.md) (108), [Advocate Health](employers/advocate-health.md) (83), [Concentric Healthcare Solutions](employers/concentric-healthcare-solutions.md) (79), [Gifted Healthcare](employers/gifted-healthcare.md) (71), [Ventura MedStaff](employers/ventura-medstaff.md) (66), [Revolution Healthcare Services](employers/revolution-healthcare-services.md) (60), [GLC Group (GLC On-The-Go)](employers/glc-on-the-go.md) (57), [Tidepoint Healthcare Staffing (Stone Harbor)](employers/epic-travel-staffing.md) (54), [iDEAL Hire](employers/ideal-hire.md) (46), [Mercy](employers/mercy.md) (43), [Lucid Staffing Solutions](employers/lucid-staffing-solutions.md) (41), [Wellspring One](employers/wellspring-one.md) (41), [Trinity Health](employers/trinity-health.md) (36), [ProCare USA](employers/procare-usa.md) (35), [CHS (Community Health Systems)](employers/chs-community-health-systems.md) (31), [Favorite Staffing](employers/favorite-staffing.md) (26), [Providence](employers/providence.md) (25), [ScionHealth](employers/scionhealth.md) (25), [Surgery Partners](employers/surgery-partners.md) (25), [LifePoint Health](employers/lifepoint-health.md) (24), [AdventHealth](employers/adventhealth.md) (22), [CommonSpirit Health](employers/commonspirit-health.md) (22), [Geisinger](employers/geisinger.md) (22), [Ascension](employers/ascension.md) (19), [Endeavor Health](employers/endeavor-health.md) (17), [Sanford Health](employers/sanford-health.md) (17), [Mayo Clinic](employers/mayo-clinic.md) (16), [Prime Healthcare](employers/prime-healthcare.md) (16), [Universal Health Services](employers/universal-health-services.md) (16), [Johns Hopkins Medicine](employers/johns-hopkins-medicine.md) (15), [Ardent Health](employers/ardent-health.md) (14), [Kaiser Permanente](employers/kaiser-permanente.md) (14), [Avera Health](employers/avera-health.md) (13), [Baptist Memorial Health Care](employers/baptist-memorial-health-care.md) (13), [Northwell Health](employers/northwell-health.md) (13), [TLC Nursing Associates](employers/tlc-nursing-associates.md) (13), [All Med Search](employers/all-med-search.md) (12), [Banner Health](employers/banner-health.md) (12), [Brown University Health](employers/brown-university-health.md) (12), [CHRISTUS Health](employers/christus-health.md) (12), [GHR Healthcare](employers/ghr-healthcare-llc.md) (12), [Ochsner Health](employers/ochsner-health.md) (11), [Prolink Staffing](employers/prolink-staffing.md) (11), [Staff Relief, Inc.](employers/staff-relief-inc.md) (11), [Atlas MedStaff](employers/atlas-medstaff.md) (10), [Jefferson Health](employers/jefferson-health.md) (10), [University of Maryland Medical System](employers/university-of-maryland-medical-system.md) (10), [UPMC](employers/upmc.md) (10), [Yale New Haven Health](employers/yale-new-haven-health.md) (10), [Baptist Health (Kentucky)](employers/baptist-health-kentucky.md) (9), [Converdia Health Staffing](employers/converdia-health-staffing.md) (9), [FMOL Health](employers/fmol-health.md) (9), [Hartford HealthCare](employers/hartford-healthcare.md) (9), [Health Advocates Network](employers/health-advocates-network.md) (9), [MedStar Health](employers/medstar-health.md) (9), [Pioneer Healthcare Services](employers/pioneer-healthcare-services.md) (9), [UofL Health](employers/uofl-health.md) (9), [Wellstar Health System](employers/wellstar-health-system.md) (9), [Amare Medical Network](employers/amare-medical-network.md) (8), [Aspirus Health](employers/aspirus.md) (8), [Clear Choice Resources](employers/clear-choice-resources.md) (8), [Convergence Medical Staffing](employers/convergence-medical-staffing.md) (8), [Fairview Health Services](employers/fairview-health-services.md) (8), [McLeod Health](employers/mcleod-health.md) (8), [Renown Health](employers/renown-health.md) (8), [RWJBarnabas Health](employers/rwjbarnabas-health.md) (8), [Select Medical](employers/select-medical.md) (8), [SSM Health](employers/ssm-health.md) (8), [Talent4Health](employers/talent4health.md) (8), [The University of Kansas Health System](employers/the-university-of-kansas-health-system.md) (8), [ThedaCare](employers/thedacare.md) (8), [Adventist Health](employers/adventist-health.md) (7), [Bon Secours](employers/bon-secours.md) (7), [CentraCare](employers/centracare.md) (7), [CharterCARE Health Partners](employers/chartercare-health-partners.md) (7)
+[Cross Country Healthcare](employers/cross-country-healthcare.md) (186), [Advantis Medical](employers/advantis-medical.md) (154), [TRS Healthcare](employers/trs-healthcare.md) (122), [Malone Healthcare](employers/malone-healthcare.md) (113), [ARMStaffing](employers/armstaffing.md) (112), [AHS Staffing](employers/ahs-staffing.md) (108), [Advocate Health](employers/advocate-health.md) (79), [Concentric Healthcare Solutions](employers/concentric-healthcare-solutions.md) (79), [Gifted Healthcare](employers/gifted-healthcare.md) (71), [Ventura MedStaff](employers/ventura-medstaff.md) (66), [Tidepoint Healthcare Staffing (Stone Harbor)](employers/epic-travel-staffing.md) (61), [Revolution Healthcare Services](employers/revolution-healthcare-services.md) (60), [GLC Group (GLC On-The-Go)](employers/glc-on-the-go.md) (57), [Mercy](employers/mercy.md) (47), [iDEAL Hire](employers/ideal-hire.md) (46), [Lucid Staffing Solutions](employers/lucid-staffing-solutions.md) (41), [Wellspring One](employers/wellspring-one.md) (41), [Trinity Health](employers/trinity-health.md) (36), [ProCare USA](employers/procare-usa.md) (35), [CHS (Community Health Systems)](employers/chs-community-health-systems.md) (31), [Endeavor Health](employers/endeavor-health.md) (27), [Favorite Staffing](employers/favorite-staffing.md) (26), [Providence](employers/providence.md) (25), [ScionHealth](employers/scionhealth.md) (25), [Surgery Partners](employers/surgery-partners.md) (25), [LifePoint Health](employers/lifepoint-health.md) (24), [AdventHealth](employers/adventhealth.md) (22), [CommonSpirit Health](employers/commonspirit-health.md) (22), [Geisinger](employers/geisinger.md) (22), [Ascension](employers/ascension.md) (19), [Sanford Health](employers/sanford-health.md) (17), [Mayo Clinic](employers/mayo-clinic.md) (16), [Prime Healthcare](employers/prime-healthcare.md) (16), [Universal Health Services](employers/universal-health-services.md) (16), [Johns Hopkins Medicine](employers/johns-hopkins-medicine.md) (15), [Ardent Health](employers/ardent-health.md) (14), [Kaiser Permanente](employers/kaiser-permanente.md) (14), [Avera Health](employers/avera-health.md) (13), [Baptist Memorial Health Care](employers/baptist-memorial-health-care.md) (13), [Northwell Health](employers/northwell-health.md) (13), [TLC Nursing Associates](employers/tlc-nursing-associates.md) (13), [All Med Search](employers/all-med-search.md) (12), [Banner Health](employers/banner-health.md) (12), [Brown University Health](employers/brown-university-health.md) (12), [CHRISTUS Health](employers/christus-health.md) (12), [GHR Healthcare](employers/ghr-healthcare-llc.md) (12), [Ochsner Health](employers/ochsner-health.md) (11), [Prolink Staffing](employers/prolink-staffing.md) (11), [Staff Relief, Inc.](employers/staff-relief-inc.md) (11), [Atlas MedStaff](employers/atlas-medstaff.md) (10), [Jefferson Health](employers/jefferson-health.md) (10), [UPMC](employers/upmc.md) (10), [Yale New Haven Health](employers/yale-new-haven-health.md) (10), [Adventist Health](employers/adventist-health.md) (9), [Baptist Health (Kentucky)](employers/baptist-health-kentucky.md) (9), [Converdia Health Staffing](employers/converdia-health-staffing.md) (9), [FMOL Health](employers/fmol-health.md) (9), [Hartford HealthCare](employers/hartford-healthcare.md) (9), [Health Advocates Network](employers/health-advocates-network.md) (9), [MedStar Health](employers/medstar-health.md) (9), [Pioneer Healthcare Services](employers/pioneer-healthcare-services.md) (9), [University of Maryland Medical System](employers/university-of-maryland-medical-system.md) (9), [UofL Health](employers/uofl-health.md) (9), [Wellstar Health System](employers/wellstar-health-system.md) (9), [Amare Medical Network](employers/amare-medical-network.md) (8), [Aspirus Health](employers/aspirus.md) (8), [Clear Choice Resources](employers/clear-choice-resources.md) (8), [Convergence Medical Staffing](employers/convergence-medical-staffing.md) (8), [Fairview Health Services](employers/fairview-health-services.md) (8), [McLeod Health](employers/mcleod-health.md) (8), [Renown Health](employers/renown-health.md) (8), [RWJBarnabas Health](employers/rwjbarnabas-health.md) (8), [Select Medical](employers/select-medical.md) (8), [SSM Health](employers/ssm-health.md) (8), [Talent4Health](employers/talent4health.md) (8), [The University of Kansas Health System](employers/the-university-of-kansas-health-system.md) (8), [Bon Secours](employers/bon-secours.md) (7), [CentraCare](employers/centracare.md) (7), [CharterCARE Health Partners](employers/chartercare-health-partners.md) (7), [Intermountain Health](employers/intermountain-health.md) (7)
 
 ## Before you apply
 
@@ -147,30 +147,30 @@ A few from every state: one of each employer, each kind of job in turn, first th
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Tucson, AZ](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ | $1001-$1251/wk | Nov 20 |
 | Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Avondale, Scottsdale and 1 more, AZ |  | Dec 31 |
 | CHS (Community Health Systems) | [Surgical Tech Full Time Day Shift](https://carejobs.now/jobs/chs-community-health-systems/surgical-tech-full-time-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ |  | Dec 29 |
 | Tucson Medical Center | [Sterile Processing Technician I - Rotating - Tucson, AZ](https://carejobs.now/jobs/tucson-medical-center/sterile-processing-technician-i-rotating-tucson-az?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tucson, AZ |  | Jan 1 |
 | HonorHealth | [13 Week Travel Contract - Respiratory Therapist - Nights - Four Peaks](https://carejobs.now/jobs/honorhealth/13-week-travel-contract-respiratory-therapist-nights-four-peaks?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Phoenix and Mesa, AZ | up to $2943.00/week | Dec 31 |
-| LifePoint Health | [Respiratory Therapist (RRT), PRN](https://carejobs.now/jobs/lifepoint-health/respiratory-therapist-rrt-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Mohave, AZ |  | Dec 30 |
 
 ### Arkansas
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Mercy | [Certified Respiratory Therapist - Nights](https://carejobs.now/jobs/mercy/certified-respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Smith, AR |  | Nov 25 |
+| Mercy | [Reg Respiratory Therapist - NICU](https://carejobs.now/jobs/mercy/reg-respiratory-therapist-nicu?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rogers and Fort Smith, AR |  | Dec 3 |
 | Baptist Memorial Health Care | [Technologist-Surgical II](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-surgical-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jonesboro, AR |  | Dec 30 |
 | LifePoint Health | [Central Sterile Technician](https://carejobs.now/jobs/lifepoint-health/central-sterile-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Benton, AR |  | Dec 30 |
 | Jefferson Regional | [Sterile Processing Tech - Evening Shift-FT](https://carejobs.now/jobs/jefferson-regional/sterile-processing-tech-evening-shift-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Arkansas |  | Dec 10 |
-| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fayetteville and Jonesboro, AR |  | Dec 31 |
+| Mississippi County Hospital System | [OR Tech](https://carejobs.now/jobs/mississippi-county-hospital-system/or-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Blytheville, AR |  | Dec 28 |
 
 ### California
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Amergis Healthcare Staffing | [Respiratory Therapist](https://carejobs.now/jobs/amergis/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Torrance, CA | $2802/week | Dec 30 |
-| Providence | [Surgical Technician - Operating Room FT Night](https://carejobs.now/jobs/providence/surgical-technician-operating-room-ft-night?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Orange, CA | $34.58-$52.89/hr | Dec 31 |
+| Adventist Health | [Surgical Technologist (Full-Time, Day Shift)](https://carejobs.now/jobs/adventist-health/surgical-technologist-full-time-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hanford and St. Helena, CA | $32.50-$58.69/hr | Nov 17 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - Respiratory Therapist - ICU - Loma Linda, CA](https://carejobs.now/jobs/epic-travel-staffing/travel-respiratory-therapist-icu-loma-linda-ca?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Loma Linda, CA | $1932-$2182/wk | Dec 15 |
+| Providence | [Sterile Processing Technician FT Night](https://carejobs.now/jobs/providence/sterile-processing-technician-ft-night?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Orange, CA | $25-$35.06/hr | Jan 1 |
 | Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bakersfield, CA |  | Dec 31 |
-| Surgery Partners | [Surgical Tech - Per Diem - SSC Bvrly Hills Brighton](https://carejobs.now/jobs/surgery-partners/surgical-tech-per-diem-ssc-bvrly-hills-brighton?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Beverly Hills, CA |  | Dec 31 |
 | Kaiser Permanente | [Sterile Processing Technician I](https://carejobs.now/jobs/kaiser-permanente/sterile-processing-technician-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Los Angeles, CA | $26.74-$32.86/hr | Dec 31 |
 
 ### Colorado
@@ -219,9 +219,9 @@ A few from every state: one of each employer, each kind of job in turn, first th
 |---|---|---|---|---|
 | Quick Care Med | [Medical Assistant /CRT- R Sign on Bonus $2,000 FL STATE Certified Only](https://carejobs.now/jobs/quick-care-med/medical-assistant-crt-r-sign-on-bonus-2-000-fl-state-certified-only?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Chiefland and Inverness, FL |  | Oct 20 |
 | Mayo Clinic | [Surgical Technologist - Various Operating Room Specialties- ST](https://carejobs.now/jobs/mayo-clinic/surgical-technologist-various-operating-room-specialties-st?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jacksonville, FL |  | Nov 2 |
-| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pensacola, Miami and 7 more, FL |  | Dec 31 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - Registered Respiratory Therapist - Adult - Ocala, FL](https://carejobs.now/jobs/epic-travel-staffing/travel-registered-respiratory-therapist-adult-ocala-fl?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ocala, FL | $1488-$1738/wk | Dec 30 |
 | AdventHealth | [Certified Surgical Technologist - Labor and Delivery](https://carejobs.now/jobs/adventhealth/certified-surgical-technologist-labor-and-delivery?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Orlando, FL | $21.77 - $40.48/hour | Dec 31 |
-| AdaptHealth | [Field Respiratory Therapist](https://carejobs.now/jobs/adapthealth/field-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jacksonville, FL |  | Dec 31 |
+| Baptist Health (Jacksonville) | [Sterile Processing Technician, Central Sterile, Evenings, Baptist South](https://carejobs.now/jobs/baptist-health-jacksonville/sterile-processing-technician-central-sterile-evenings-baptist-south?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Jacksonville, FL |  | Dec 31 |
 
 ### Georgia
 
@@ -237,11 +237,11 @@ A few from every state: one of each employer, each kind of job in turn, first th
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Ewa Beach, HI](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-ewa-beach-hi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ewa Beach, HI | $2261-$2511/wk | Nov 12 |
 | Hawaii Health Systems | [Respiratory Therapist II](https://carejobs.now/jobs/hawaii-health-systems/respiratory-therapist-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Big Island, HI | $58,944 - $63,765/year | Dec 29 |
 | Kaiser Permanente | [Surgical Tech II](https://carejobs.now/jobs/kaiser-permanente/surgical-tech-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Wailuku, HI | $35.87-$41.26/hr | Dec 30 |
 | Adventist Health | [Surgical Technician, Full-time, Variable shift](https://carejobs.now/jobs/adventist-health/surgical-technician-full-time-variable-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kailua, HI | $37.5-$48.93/hr | Oct 16 |
 | Shriners Children's | [Sterile Process Technician I - Per Diem](https://carejobs.now/jobs/shriners-childrens/sterile-process-technician-i-per-diem?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Honolulu, HI | $19.56 - $24.45/hour | Sep 15 |
-| Health Advocates Network | [Surgical Tech](https://carejobs.now/jobs/health-advocates-network/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Honolulu and Waimea, HI |  | Jan 1 |
 
 ### Idaho
 
@@ -259,8 +259,8 @@ A few from every state: one of each employer, each kind of job in turn, first th
 |---|---|---|---|---|
 | Endeavor Health | [Respiratory Care Technician - EDH - Per Diem - Shifts Vary](https://carejobs.now/jobs/endeavor-health/respiratory-care-technician-edh-per-diem-shifts-vary?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Naperville, IL | $19.71 - $28.58/hour | Dec 18 |
 | SSM Health | [Sterile Processing Technician](https://carejobs.now/jobs/ssm-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Mount Vernon, IL |  | Dec 31 |
-| Northwestern Medicine | [Certified OR Scrub Tech Float Internal Agency Full-time Days](https://carejobs.now/jobs/northwestern-medicine/certified-or-scrub-tech-float-internal-agency-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Winfield, IL |  | Dec 31 |
 | Hospital Sisters Health System | [Sterile Processing Technician - Ambulatory Surgery Center - Part-time](https://carejobs.now/jobs/hospital-sisters-health-system/sterile-processing-technician-ambulatory-surgery-center-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | O'Fallon, IL | $19-$28.28/hr | Dec 23 |
+| Northwestern Medicine | [Resource Coordinator - Sterile Process Full Time Days](https://carejobs.now/jobs/northwestern-medicine/resource-coordinator-sterile-process-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lake Forest, IL |  | Dec 23 |
 | Ascension | [Certified Sterile Processing Tech](https://carejobs.now/jobs/ascension/certified-sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Elk Grove Village, IL | $19.21-$29.59/hr | Dec 22 |
 
 ### Indiana
@@ -270,7 +270,7 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Franciscan Health | [Travel Respiratory Therapist](https://carejobs.now/jobs/franciscan-health/travel-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Indianapolis, Rensselaer and 4 more, IN |  | May 27 |
 | Deaconess Health System | [Certified Surgical Technologist - CST (Inpatient/Endoscopy)](https://carejobs.now/jobs/deaconess-health-system/certified-surgical-technologist-cst-inpatient-endoscopy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newburgh, IN |  | Dec 31 |
 | Parkview Health | [Sterile Processing Technician](https://carejobs.now/jobs/parkview-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, IN |  | Dec 31 |
-| IU Health | [Registered Respiratory Therapist-Nights](https://carejobs.now/jobs/iu-health/registered-respiratory-therapist-nights?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Roanoke and Indianapolis, IN |  | Dec 31 |
+| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newburgh, IN |  | Dec 31 |
 | CHS (Community Health Systems) | [Surgical Tech First Asst](https://carejobs.now/jobs/chs-community-health-systems/surgical-tech-first-asst?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fort Wayne, IN |  | Dec 31 |
 
 ### Iowa
@@ -287,10 +287,10 @@ A few from every state: one of each employer, each kind of job in turn, first th
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| The University of Kansas Health System | [Surgical Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, Olathe and 1 more, KS |  | Jan 1 |
+| The University of Kansas Health System | [Respiratory Therapist](https://carejobs.now/jobs/the-university-of-kansas-health-system/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kansas City, KS |  | Jan 1 |
 | Ascension | [Sterile Processing Technician](https://carejobs.now/jobs/ascension/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Manhattan, KS | $17.71-$24.85/hr | Dec 28 |
-| Surgery Partners | [Surgical Technician- FT- Overland Park KS ASC](https://carejobs.now/jobs/surgery-partners/surgical-technician-ft-overland-park-ks-asc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Overland Park, KS |  | Dec 31 |
 | Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Overland Park, KS |  | Dec 31 |
+| Surgery Partners | [Surgical Technician- FT- Overland Park KS ASC](https://carejobs.now/jobs/surgery-partners/surgical-technician-ft-overland-park-ks-asc?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Overland Park, KS |  | Dec 31 |
 | AdventHealth | [OR Instrument/Sterile Processing Tech - Prairie Star Ambulatory Surgery Center](https://carejobs.now/jobs/adventhealth/or-instrument-sterile-processing-tech-prairie-star-ambulatory-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lenexa, KS | $17.70 - $28.31/hour | Dec 11 |
 
 ### Kentucky
@@ -298,10 +298,10 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Amergis Healthcare Staffing | [Respiratory Therapist (RT)](https://carejobs.now/jobs/amergis/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Jan 1 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Prestonsburg, KY](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-prestonsburg-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Prestonsburg, KY | $1331-$1581/wk | Dec 9 |
 | Med Center Health | [Surgical Technologist](https://carejobs.now/jobs/med-center-health/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Bowling Green and Russellville, KY |  | Dec 30 |
-| UofL Health | [Sterile Process Tech I, Jewish Hospital, 10:30p-7a - Louisville, KY](https://carejobs.now/jobs/uofl-health/sterile-process-tech-i-jewish-hospital-10-30p-7a-louisville-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Dec 31 |
 | Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Edgewood, KY |  | Dec 31 |
-| UK St. Claire | [Surgical Technologist I (Full Time)](https://carejobs.now/jobs/uk-st-claire/surgical-technologist-i-full-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Morehead, KY |  | Dec 30 |
+| UofL Health | [Sterile Process Tech I, Jewish Hospital, 10:30p-7a - Louisville, KY](https://carejobs.now/jobs/uofl-health/sterile-process-tech-i-jewish-hospital-10-30p-7a-louisville-ky?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Louisville, KY |  | Dec 31 |
 
 ### Louisiana
 
@@ -328,8 +328,8 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Johns Hopkins Medicine | [Certified Respiratory Therapist - Columbia, MD](https://carejobs.now/jobs/johns-hopkins-medicine/certified-respiratory-therapist-columbia-md?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbia, MD |  | Dec 21 |
-| University of Maryland Medical System | [Lead Sterile Processing Technician](https://carejobs.now/jobs/university-of-maryland-medical-system/lead-sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Easton, MD | $20.47 - $28.64/hour | Jul 27 |
 | Trinity Health | [Travel Surgical Technologist, CST](https://carejobs.now/jobs/trinity-health/travel-surgical-technologist-cst?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Silver Spring, MD | $50-$55/hr | Dec 29 |
+| University of Maryland Medical System | [Certified Sterile Processing Tech II, Evening](https://carejobs.now/jobs/university-of-maryland-medical-system/certified-sterile-processing-tech-ii-evening?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Towson, MD |  | Dec 30 |
 | MedStar Health | [Sterile Processing Tech](https://carejobs.now/jobs/medstar-health/sterile-processing-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Olney, Baltimore and 1 more, MD | $18-$33.70/hr | Dec 11 |
 | Luminis Health | [Team Coordinator - Surgical Technologist](https://carejobs.now/jobs/luminis-health/team-coordinator-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Annapolis, MD | $30 - $45/hour | Dec 18 |
 
@@ -337,11 +337,11 @@ A few from every state: one of each employer, each kind of job in turn, first th
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Amergis Healthcare Staffing | [Respiratory Therapist (RT)](https://carejobs.now/jobs/amergis/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston and Barnstable, MA |  | Jan 1 |
 | Tufts Medicine | [Cardiac Surgical Technologist](https://carejobs.now/jobs/tufts-medicine/cardiac-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Boston, MA | $36.00 - $43.49/hour | May 27 |
-| UMass Memorial Health | [Sterile Processing Tech - Milford Regional 40 hours, Evenings](https://carejobs.now/jobs/umass-memorial-health/sterile-processing-tech-milford-regional-40-hours-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Milford, MA | $16.99 - $32.12/hour | Dec 31 |
 | Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Ludlow and Woburn, MA |  | Dec 31 |
+| UMass Memorial Health | [Sterile Processing Tech - Milford Regional 40 hours, Evenings](https://carejobs.now/jobs/umass-memorial-health/sterile-processing-tech-milford-regional-40-hours-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Milford, MA | $16.99 - $32.12/hour | Dec 31 |
 | New England Donor Services | [Tissue Recovery Specialist - (EMT, Surg Techs and Funeral Professional apply here)](https://carejobs.now/jobs/new-england-donor-services/tissue-recovery-specialist-emt-surg-techs-and-funeral-professional-apply-here?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Waltham, MA | $31.93/hour | Dec 30 |
+| AHS Staffing | [Respiratory / Neuro Diagnostics - RRT @ UMass Memorial Medical Center - University Campus](https://carejobs.now/jobs/ahs-staffing/respiratory-neuro-diagnostics-rrt-umass-memorial-medical-center-university-campus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Worcester, MA | $36.94/hr | Jan 1 |
 
 ### Michigan
 
@@ -357,11 +357,11 @@ A few from every state: one of each employer, each kind of job in turn, first th
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Rochester, MN](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-rochester-mn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rochester, MN | $1,309-$1,672/wk | Dec 11 |
 | Children's Minnesota | [Respiratory Therapist](https://carejobs.now/jobs/childrens-minnesota/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Paul, MN | $44-$56.62/hr | Dec 29 |
 | Mayo Clinic | [Surgical Technologist](https://carejobs.now/jobs/mayo-clinic/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Rochester, MN | $32.53-$46.78/hr | Dec 30 |
 | CentraCare | [Sterile Processing Tech I / Hospital Evenings](https://carejobs.now/jobs/centracare/sterile-processing-tech-i-hospital-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Cloud, MN | $21.12-$31.68/hr | Dec 30 |
 | HealthPartners | [Certified Surgical Technologist (CST), Ambulatory Surgery Center](https://carejobs.now/jobs/healthpartners/certified-surgical-technologist-cst-ambulatory-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Maple Grove, MN | $37.43-$50.65/hr | Dec 29 |
-| Sanford Health | [Surgical Technologist - Detroit Lakes Same Day Surgery Center](https://carejobs.now/jobs/sanford-health/surgical-technologist-detroit-lakes-same-day-surgery-center?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Detroit Lakes, MN | $24/hour | Dec 29 |
 
 ### Mississippi
 
@@ -377,11 +377,11 @@ A few from every state: one of each employer, each kind of job in turn, first th
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Mercy | [Registered Respiratory Therapist-Child/Nights/FT](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-child-nights-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis and Springfield, MO |  | Dec 17 |
+| Mercy | [Registered Respiratory Therapist - Cardiopulmonary Rehab (Part-Time)](https://carejobs.now/jobs/mercy/registered-respiratory-therapist-cardiopulmonary-rehab-part-time?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Louis, MO |  | Dec 28 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Washington, MO](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-washington-mo?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Washington, MO | $1105-$1355/wk | Nov 11 |
 | Phelps Health | [Surgical Technologist - OB/Nursery / 0.1 IPT](https://carejobs.now/jobs/phelps-health/surgical-technologist-ob-nursery-0-1-ipt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Missouri |  | Dec 31 |
 | Mosaic Life Care | [Certified Sterile Processing Technician (Weekend)](https://carejobs.now/jobs/mosaic-life-care/certified-sterile-processing-technician-weekend?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | St. Joseph, MO |  | Dec 31 |
 | CHS (Community Health Systems) | [Surgical Tech](https://carejobs.now/jobs/chs-community-health-systems/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Poplar Bluff, MO |  | Dec 29 |
-| SSM Health | [Sterile Processing Technician](https://carejobs.now/jobs/ssm-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lake St. Louis, MO |  | Dec 31 |
 
 ### Montana
 
@@ -417,7 +417,7 @@ A few from every state: one of each employer, each kind of job in turn, first th
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Amergis Healthcare Staffing | [Surgical Technologist](https://carejobs.now/jobs/amergis/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lebanon, NH | $2963/week | Dec 30 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - Certified Surgical Tech (CST) - Littleton, NH](https://carejobs.now/jobs/epic-travel-staffing/travel-certified-surgical-tech-cst-littleton-nh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Littleton, NH | $2105-$2355/wk | Dec 22 |
 | SolutionHealth | [Respiratory Therapist- Home Medical Equipment- Full time (40 hrs/wk)](https://carejobs.now/jobs/solutionhealth/respiratory-therapist-home-medical-equipment-full-time-40-hrs-wk?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Manchester, NH |  | Dec 29 |
 | Concord Hospital | [Central Sterile Supply Technician / Full Time / Evenings](https://carejobs.now/jobs/concord-hospital/central-sterile-supply-technician-full-time-evenings?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Concord, NH |  | Dec 1 |
 | Cheshire Medical Center | [Surgical Technician- Operating Room](https://carejobs.now/jobs/cheshire-medical-center/surgical-technician-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Keene, NH | $30.50 - $42.70/hour | Dec 29 |
@@ -447,9 +447,9 @@ A few from every state: one of each employer, each kind of job in turn, first th
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| The Riverside Premier Rehabilitation and Healing Center | [Licensed Respiratory Therapist](https://carejobs.now/jobs/the-riverside-premier-rehabilitation-and-healing-center/licensed-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New York, NY | $45 - $50 hourly | Oct 29 |
+| Northwell Health | [Registered Respiratory Therapist (Sign-On Bonus Eligible)](https://carejobs.now/jobs/northwell-health/registered-respiratory-therapist-sign-on-bonus-eligible?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Riverhead, NY | $51.27-$65.83/hr | Oct 7 |
 | Fresenius Medical Care | [Per Diem Surgical Technologist - Brooklyn, NY](https://carejobs.now/jobs/fresenius-medical-care/per-diem-surgical-technologist-brooklyn-ny?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Brooklyn, NY | $25.10 - $38.27/hour | Dec 31 |
-| Northwell Health | [Sterile Processing Technician](https://carejobs.now/jobs/northwell-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Port Jefferson, Huntington and 1 more, NY | $29.08-$41.41/hr | Dec 30 |
+| AdaptHealth | [Respiratory Therapist](https://carejobs.now/jobs/adapthealth/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Middletown, Bronx and 1 more, NY |  | Dec 31 |
 | University of Rochester Medical Center | [Sawgrass OR Surgical Tech 2, Outpatient](https://carejobs.now/jobs/university-of-rochester-medical-center/sawgrass-or-surgical-tech-2-outpatient?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New York | $28.00 - $37.80/hour | Dec 31 |
 | Montefiore Einstein | [Central Services Technician](https://carejobs.now/jobs/montefiore-einstein/central-services-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | New York |  | Dec 30 |
 
@@ -477,11 +477,11 @@ A few from every state: one of each employer, each kind of job in turn, first th
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Columbus, OH](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-columbus-oh?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Columbus, OH | $1171-$1421/wk | Dec 17 |
 | Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Toledo and Westerville, OH |  | Dec 31 |
 | UC Health (Cincinnati) | [Certified Surgical Tech (CST), Operating Room - Outpatient, Full-time, First Shift](https://carejobs.now/jobs/uc-health-cincinnati/certified-surgical-tech-cst-operating-room-outpatient-full-time-first-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | West Chester Township, OH | $23.10-$29.20 per hour | Dec 31 |
 | Cincinnati Children's Hospital Medical Center | [Sterile Processing Tech \~ Evening](https://carejobs.now/jobs/cincinnati-childrens/sterile-processing-tech-evening?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Cincinnati, OH |  | Dec 31 |
 | AdaptHealth | [Field Respiratory Therapist](https://carejobs.now/jobs/adapthealth/field-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Akron, OH |  | Dec 31 |
-| Mercy Health (Ohio and Kentucky) | [Surgical Certified Technologist (CST) - St. Rita's Medical Center - PRN](https://carejobs.now/jobs/mercy-health-ohio-kentucky/surgical-certified-technologist-cst-st-rita-s-medical-center-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Lima, OH |  | Dec 31 |
 
 ### Oklahoma
 
@@ -548,10 +548,10 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Methodist Le Bonheur Healthcare | [Registered Respiratory Therapist Senior / RRT/CRT / Le Bonheur Children's / FT](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/registered-respiratory-therapist-senior-rrt-crt-le-bonheur-children-s-ft?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Memphis, TN |  | Nov 11 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Knoxville, TN](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-knoxville-tn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knoxville, TN | $852-$1102/wk | Dec 7 |
 | CHS (Community Health Systems) | [Certified Surgical Technologist - Middlebrook Surgery Center - PRN](https://carejobs.now/jobs/chs-community-health-systems/certified-surgical-technologist-middlebrook-surgery-center-prn?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Knoxville, TN |  | Dec 31 |
 | Baptist Memorial Health Care | [Technologist-Surgical II](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-surgical-ii?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Memphis, TN |  | Dec 30 |
 | Vanderbilt University Medical Center | [Sterile Processing Tech 2-Weekend-3rd Shift-VUH-$5000 Sign on Bonus](https://carejobs.now/jobs/vanderbilt-university-medical-center/sterile-processing-tech-2-weekend-3rd-shift-vuh-5000-sign-on-bonus?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Nashville, TN |  | Dec 29 |
-| Ascension | [Certified Surgical Tech](https://carejobs.now/jobs/ascension/certified-surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Smithville, TN | $23.84-$38.78/hr | Dec 29 |
 
 ### Texas
 
@@ -587,20 +587,20 @@ A few from every state: one of each employer, each kind of job in turn, first th
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| VCU Health | [Registered Respiratory Therapist - 12 Week Contract (TTWP) - Tappahannock Hospital](https://carejobs.now/jobs/vcu-health/registered-respiratory-therapist-12-week-contract-ttwp-tappahannock-hospital?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tappahannock, VA |  | Jan 1 |
+| Ballad Health | [Respiratory Therapist](https://carejobs.now/jobs/ballad-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Abingdon and Marion, VA |  | Oct 29 |
 | Fresenius Medical Care | [Per Diem Surgical Technologist - Arlington, VA](https://carejobs.now/jobs/fresenius-medical-care/per-diem-surgical-technologist-arlington-va?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Arlington, VA | $26.00 - $41.00/hour | Dec 31 |
 | Mary Washington Healthcare | [Sterile Processing Technician-Full Time Days](https://carejobs.now/jobs/mary-washington-healthcare/sterile-processing-technician-full-time-days?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fredericksburg, VA | $20.91 - $29.28/hour | Dec 30 |
-| Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Petersburg and Aldie, VA |  | Dec 31 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - Respiratory Therapy - PICU and NICU - Falls Church, VA](https://carejobs.now/jobs/epic-travel-staffing/travel-respiratory-therapy-picu-and-nicu-falls-church-va?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Falls Church, VA | $2158-$2408/wk | Nov 18 |
 | Bon Secours | [Certified Surgical Technician (CST) - Labor and Delivery - Mary Immaculate](https://carejobs.now/jobs/bon-secours/certified-surgical-technician-cst-labor-and-delivery-mary-immaculate?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Newport News, VA | $24.94 - $38.68/hour | Dec 31 |
 
 ### Washington
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Providence | [Respiratory Care Practitioner](https://carejobs.now/jobs/providence/respiratory-care-practitioner?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Spokane, Edmonds and 2 more, WA | $31.58-$73.44/hr | Dec 30 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - RRT - NICU - Tacoma, WA](https://carejobs.now/jobs/epic-travel-staffing/travel-rrt-nicu-tacoma-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Tacoma, WA | $2559-$2809/wk | Dec 30 |
+| Providence | [Senior Surgical Technician - Labor and Delivery/Triage/Postpartum](https://carejobs.now/jobs/providence/senior-surgical-technician-labor-and-delivery-triage-postpartum?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Everett, WA | $38.36-$62.33/hr | Dec 31 |
 | LifePoint Health | [Central Sterile Technician](https://carejobs.now/jobs/lifepoint-health/central-sterile-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kennewick, WA |  | Dec 30 |
 | MultiCare Health System | [Certified Surgical Technologist](https://carejobs.now/jobs/multicare-health-system/certified-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Olympia, Covington and 3 more, WA | $32.11-$65.76/hr | Dec 29 |
-| Gifted Healthcare | [Travel Respiratory Registered Respiratory Therapist - Aberdeen, WA](https://carejobs.now/jobs/gifted-healthcare/travel-respiratory-registered-respiratory-therapist-aberdeen-wa?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Aberdeen, WA |  | Jan 1 |
 | UnitedHealth Group | [Surgical Technologist](https://carejobs.now/jobs/unitedhealth-group/surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Everett, WA | $20-$37/hr | Dec 29 |
 
 ### West Virginia
@@ -619,9 +619,9 @@ A few from every state: one of each employer, each kind of job in turn, first th
 |---|---|---|---|---|
 | Advocate Health | [Respiratory Therapist (RT)](https://carejobs.now/jobs/advocate-health/respiratory-therapist-rt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Kenosha, Oshkosh and 4 more, WI | $33.05-$53.25/hr | Dec 23 |
 | Mayo Clinic | [Surgical Technologist - Operating Room](https://carejobs.now/jobs/mayo-clinic/surgical-technologist-operating-room?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Eau Claire, WI | $29.69-$44.55/hr | Oct 15 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Sterile Processing Technician - Madison, WI](https://carejobs.now/jobs/epic-travel-staffing/travel-sterile-processing-technician-madison-wi?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Madison, WI | $1119-$1369/wk | Dec 7 |
 | SSM Health | [Sterile Processing Technician](https://carejobs.now/jobs/ssm-health/sterile-processing-technician?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Madison, WI |  | Dec 31 |
 | Ascension | [Technician Certified Sterile Processing](https://carejobs.now/jobs/ascension/technician-certified-sterile-processing?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Milwaukee, WI | $20.22-$28.18/hr | Dec 30 |
-| UW Health | [Sterile Processing Tech I](https://carejobs.now/jobs/uw-health/sterile-processing-tech-i?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Madison, WI | $21.7-$31.79/hr | Dec 16 |
 
 ### Wyoming
 

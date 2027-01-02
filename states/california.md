@@ -17,11 +17,11 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (268), [Surgical tech
 
 ## Respiratory therapists
 
-**268 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $41.79 and $54.94, with $48.10 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/california?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**268 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $41.79 and $54.94, with $48.10 in the middle. The 41 below are some of them: [all of them, with filters](https://carejobs.now/occupations/respiratory-therapist/california?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Amergis Healthcare Staffing | [Respiratory Therapist](https://carejobs.now/jobs/amergis/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Torrance, CA | $2802/week | Dec 30 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - Respiratory Therapist - ICU - Loma Linda, CA](https://carejobs.now/jobs/epic-travel-staffing/travel-respiratory-therapist-icu-loma-linda-ca?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Loma Linda, CA | $1932-$2182/wk | Dec 15 |
 | AHS Staffing | [RRT 121-77200 GH 12D](https://carejobs.now/jobs/ahs-staffing/rrt-121-77200-gh-12d?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | La Mesa, CA | $24/hr | Jan 1 |
 | Health Advocates Network | [Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Pleasanton and Vacaville, CA |  | Jan 1 |
 | Health Advocates Network | [Respiratory Therapist - Certified Respiratory Therapist](https://carejobs.now/jobs/health-advocates-network/respiratory-therapist-certified-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Soledad, CA |  | Jan 1 |
@@ -47,6 +47,7 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (268), [Surgical tech
 | Advantis Medical | [Travel Registered Respiratory Therapist - Inglewood, CA](https://carejobs.now/jobs/advantis-medical/travel-registered-respiratory-therapist-inglewood-ca?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Inglewood, CA | $1565/wk | Dec 30 |
 | Staff Relief, Inc. | [RRT - ALLIED - Travel - Inglewood, CA](https://carejobs.now/jobs/staff-relief-inc/rrt-allied-travel-inglewood-ca?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Inglewood, CA | $1712/wk | Dec 30 |
 | Scripps Health | [Respiratory Therapist (RCP) - Part time - Encinitas](https://carejobs.now/jobs/scripps-health/respiratory-therapist-rcp-part-time-encinitas?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Encinitas, CA | $43.36-$62.85/hr | Dec 30 |
+| Amergis Healthcare Staffing | [Respiratory Therapist](https://carejobs.now/jobs/amergis/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Torrance, CA | $2802/week | Dec 30 |
 | Providence | [Respiratory Care Practitioner - Respiratory Therapy](https://carejobs.now/jobs/providence/respiratory-care-practitioner-respiratory-therapy?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Fullerton, Santa Monica and 1 more, CA | $29.92-$67.61/hr | Dec 30 |
 | Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Registered Respiratory Therapist - Oceanside, CA](https://carejobs.now/jobs/epic-travel-staffing/travel-registered-respiratory-therapist-oceanside-ca?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Oceanside, CA | $2354-$2604/wk | Dec 30 |
 | Concentric Healthcare Solutions | [Respiratory Therapist II - Traveler](https://carejobs.now/jobs/concentric-healthcare-solutions/respiratory-therapist-ii-traveler?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Redding, CA |  | Dec 30 |
@@ -64,10 +65,12 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (268), [Surgical tech
 
 ## Surgical technologists
 
-**342 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.80 and $49.44, with $42.31 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/california?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
+**342 open in California. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.80 and $49.44, with $42.31 in the middle. The 42 below are some of them: [all of them, with filters](https://carejobs.now/occupations/surgical-technologist/california?utm_source=github&utm_medium=respiratory-surgical-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Adventist Health | [Surgical Technologist (Full-Time, Day Shift)](https://carejobs.now/jobs/adventist-health/surgical-technologist-full-time-day-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Hanford and St. Helena, CA | $32.50-$58.69/hr | Nov 17 |
+| Adventist Health | [Surgical Technologist - CVOR, Full Time, Variable Shift](https://carejobs.now/jobs/adventist-health/surgical-technologist-cvor-full-time-variable-shift?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Marysville, CA | $36.91-$50.62/hr | Feb 27, 2026 |
 | Voca Healthcare | [Travel Surgical Technologist](https://carejobs.now/jobs/voca-healthcare/travel-surgical-technologist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Santa Rosa, Palo Alto and 2 more, CA | $39.79-$68.05/hr | Jan 1 |
 | Health Advocates Network | [Surgical Tech](https://carejobs.now/jobs/health-advocates-network/surgical-tech?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Riverside, Santa Rosa and 4 more, CA |  | Jan 1 |
 | Health Advocates Network | [Surgical Tech - CVOR](https://carejobs.now/jobs/health-advocates-network/surgical-tech-cvor?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Los Angeles, CA |  | Jan 1 |

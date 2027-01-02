@@ -21,8 +21,8 @@ Jump to: [Respiratory therapists](#respiratory-therapists) (116), [Surgical tech
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Dothan, AL | $1,470-$3,617/wk | Jan 1 |
 | Encompass Health | [Respiratory Therapist](https://carejobs.now/jobs/encompass-health/respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Gadsden, Huntsville and 1 more, AL |  | Dec 31 |
+| Trustaff | [Respiratory Therapist (RRT)](https://carejobs.now/jobs/trustaff/respiratory-therapist-rrt?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Dothan, AL | $1,470-$3,617/wk | Jan 1 |
 | Southeast Health | [Registered Respiratory Therapist](https://carejobs.now/jobs/southeast-health/registered-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Alabama |  | Dec 31 |
 | Atlas MedStaff | [Respiratory Therapist: Respiratory Therapist](https://carejobs.now/jobs/atlas-medstaff/respiratory-therapist-respiratory-therapist?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Dothan, AL |  | Dec 30 |
 | Gifted Healthcare | [PRN Respiratory Registered Respiratory Therapist - Birmingham, AL](https://carejobs.now/jobs/gifted-healthcare/prn-respiratory-registered-respiratory-therapist-birmingham-al?utm_source=github&utm_medium=respiratory-surgical-jobs-list) | Birmingham, AL |  | Dec 30 |
